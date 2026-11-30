@@ -120,61 +120,21 @@
   ]
  },
  {
-  "sym": "MATCH_CUT",
+  "sym": "MATCH_ORB",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1779.0,
+  "price": 1505.0,
   "src": "paper",
   "moons": [
    {
-    "label": "QQQ 658.0C 11-30",
-    "kind": "call",
+    "label": "TSLA 402.5P 11-30",
+    "kind": "put",
     "exp": "2026-11-30",
     "dte": 0,
-    "strike": 658.0,
-    "qty": 2,
-    "cost": 190.0,
-    "value": 190.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_FIL",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1674.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 733.0C 11-30",
-    "kind": "call",
-    "exp": "2026-11-30",
-    "dte": 0,
-    "strike": 733.0,
-    "qty": 2,
-    "cost": 138.0,
-    "value": 138.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_RUN",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1518.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "QQQ 658.0C 11-30",
-    "kind": "call",
-    "exp": "2026-11-30",
-    "dte": 0,
-    "strike": 658.0,
+    "strike": 402.5,
     "qty": 1,
-    "cost": 95.0,
-    "value": 95.0,
+    "cost": 110.0,
+    "value": 110.0,
     "pnl": 0.0
    }
   ]
@@ -184,6 +144,22 @@
   "shares": 1,
   "cost": 6250.0,
   "price": 6794.0,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "BFLY·QQQ",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6342.5,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "IC_0DTE_S",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6311.0,
   "src": "paper",
   "moons": []
  }
