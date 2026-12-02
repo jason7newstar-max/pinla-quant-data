@@ -100,6 +100,26 @@
   ]
  },
  {
+  "sym": "MATCH_NEA",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 2474.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "NVDA 148.0P 12-02",
+    "kind": "put",
+    "exp": "2026-12-02",
+    "dte": 0,
+    "strike": 148.0,
+    "qty": 4,
+    "cost": 256.0,
+    "value": 256.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_FAR",
   "shares": 1,
   "cost": 2000.0,
@@ -115,26 +135,6 @@
     "qty": 19,
     "cost": 247.0,
     "value": 247.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_NEA",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2280.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 149.0P 12-02",
-    "kind": "put",
-    "exp": "2026-12-02",
-    "dte": 0,
-    "strike": 149.0,
-    "qty": 5,
-    "cost": 225.0,
-    "value": 225.0,
     "pnl": 0.0
    }
   ]
@@ -183,18 +183,18 @@
   "sym": "MATCH_BE3",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1846.0,
+  "price": 1843.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 743.0C 12-02",
-    "kind": "call",
+    "label": "NVDA 148.0P 12-02",
+    "kind": "put",
     "exp": "2026-12-02",
     "dte": 0,
-    "strike": 743.0,
+    "strike": 148.0,
     "qty": 3,
-    "cost": 195.0,
-    "value": 195.0,
+    "cost": 198.0,
+    "value": 198.0,
     "pnl": 0.0
    }
   ]
