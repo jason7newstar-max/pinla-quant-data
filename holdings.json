@@ -40,26 +40,6 @@
   ]
  },
  {
-  "sym": "MATCH_TEA",
-  "shares": 1,
-  "cost": 5000.0,
-  "price": 4055.5,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 149.0P 12-02",
-    "kind": "put",
-    "exp": "2026-12-02",
-    "dte": 0,
-    "strike": 149.0,
-    "qty": 2,
-    "cost": 71.0,
-    "value": 71.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -100,46 +80,6 @@
   ]
  },
  {
-  "sym": "MATCH_NEA",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2474.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 148.0P 12-02",
-    "kind": "put",
-    "exp": "2026-12-02",
-    "dte": 0,
-    "strike": 148.0,
-    "qty": 4,
-    "cost": 256.0,
-    "value": 256.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_FAR",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2335.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 146.0P 12-02",
-    "kind": "put",
-    "exp": "2026-12-02",
-    "dte": 0,
-    "strike": 146.0,
-    "qty": 19,
-    "cost": 247.0,
-    "value": 247.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_LAD",
   "shares": 1,
   "cost": 2000.0,
@@ -163,27 +103,47 @@
   "sym": "MATCH_CUT",
   "shares": 1,
   "cost": 2000.0,
-  "price": 2171.0,
+  "price": 2067.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 743.0C 12-02",
-    "kind": "call",
+    "label": "NVDA 148.0P 12-02",
+    "kind": "put",
     "exp": "2026-12-02",
     "dte": 0,
-    "strike": 743.0,
-    "qty": 3,
-    "cost": 195.0,
-    "value": 195.0,
+    "strike": 148.0,
+    "qty": 4,
+    "cost": 200.0,
+    "value": 200.0,
     "pnl": 0.0
    }
   ]
  },
  {
-  "sym": "MATCH_BE3",
+  "sym": "MATCH_FIL",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1843.0,
+  "price": 1866.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "NVDA 148.0P 12-02",
+    "kind": "put",
+    "exp": "2026-12-02",
+    "dte": 0,
+    "strike": 148.0,
+    "qty": 4,
+    "cost": 204.0,
+    "value": 204.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_RUN",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1595.0,
   "src": "paper",
   "moons": [
    {
@@ -193,10 +153,38 @@
     "dte": 0,
     "strike": 148.0,
     "qty": 3,
-    "cost": 198.0,
-    "value": 198.0,
+    "cost": 135.0,
+    "value": 135.0,
     "pnl": 0.0
    }
   ]
+ },
+ {
+  "sym": "MATCH_ORB",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1332.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "TSLA 427.5C 12-02",
+    "kind": "call",
+    "exp": "2026-12-02",
+    "dte": 0,
+    "strike": 427.5,
+    "qty": 1,
+    "cost": 94.0,
+    "value": 94.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "BC·SPY",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6794.0,
+  "src": "paper",
+  "moons": []
  }
 ]
