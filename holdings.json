@@ -60,6 +60,26 @@
   ]
  },
  {
+  "sym": "MATCH_FAR",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 2699.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "QQQ 681.0C 12-03",
+    "kind": "call",
+    "exp": "2026-12-03",
+    "dte": 0,
+    "strike": 681.0,
+    "qty": 11,
+    "cost": 297.0,
+    "value": 297.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -75,46 +95,6 @@
     "qty": 4,
     "cost": 176.0,
     "value": 176.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_FAR",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2268.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "QQQ 678.0C 12-03",
-    "kind": "call",
-    "exp": "2026-12-03",
-    "dte": 0,
-    "strike": 678.0,
-    "qty": 14,
-    "cost": 238.0,
-    "value": 238.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_NEA",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2260.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 732.0P 12-03",
-    "kind": "put",
-    "exp": "2026-12-03",
-    "dte": 0,
-    "strike": 732.0,
-    "qty": 4,
-    "cost": 248.0,
-    "value": 248.0,
     "pnl": 0.0
    }
   ]
@@ -160,43 +140,39 @@
   ]
  },
  {
-  "sym": "MATCH_FIL",
+  "sym": "MATCH_ORB",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1654.0,
+  "price": 1285.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 732.0P 12-03",
-    "kind": "put",
+    "label": "SPY 739.0C 12-03",
+    "kind": "call",
     "exp": "2026-12-03",
     "dte": 0,
-    "strike": 732.0,
-    "qty": 2,
-    "cost": 126.0,
-    "value": 126.0,
+    "strike": 739.0,
+    "qty": 1,
+    "cost": 92.0,
+    "value": 92.0,
     "pnl": 0.0
    }
   ]
  },
  {
-  "sym": "MATCH_RUN",
+  "sym": "BC·SPY",
   "shares": 1,
-  "cost": 2000.0,
-  "price": 1620.0,
+  "cost": 6250.0,
+  "price": 6794.0,
   "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 732.0P 12-03",
-    "kind": "put",
-    "exp": "2026-12-03",
-    "dte": 0,
-    "strike": 732.0,
-    "qty": 2,
-    "cost": 126.0,
-    "value": 126.0,
-    "pnl": 0.0
-   }
-  ]
+  "moons": []
+ },
+ {
+  "sym": "BFLY·QQQ",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6342.5,
+  "src": "paper",
+  "moons": []
  }
 ]
