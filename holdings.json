@@ -40,26 +40,6 @@
   ]
  },
  {
-  "sym": "MATCH_FAR",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2990.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 720.0P 12-04",
-    "kind": "put",
-    "exp": "2026-12-04",
-    "dte": 0,
-    "strike": 720.0,
-    "qty": 13,
-    "cost": 325.0,
-    "value": 325.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -75,6 +55,26 @@
     "qty": 2,
     "cost": 92.0,
     "value": 92.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_FAR",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 2775.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 723.0P 12-04",
+    "kind": "put",
+    "exp": "2026-12-04",
+    "dte": 0,
+    "strike": 723.0,
+    "qty": 18,
+    "cost": 306.0,
+    "value": 306.0,
     "pnl": 0.0
    }
   ]
@@ -120,26 +120,6 @@
   ]
  },
  {
-  "sym": "MATCH_FIL",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1822.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 726.0P 12-04",
-    "kind": "put",
-    "exp": "2026-12-04",
-    "dte": 0,
-    "strike": 726.0,
-    "qty": 1,
-    "cost": 97.0,
-    "value": 97.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "BC·SPY",
   "shares": 1,
   "cost": 6250.0,
@@ -160,6 +140,14 @@
   "shares": 1,
   "cost": 6250.0,
   "price": 6311.0,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "BOUNCE",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6250.0,
   "src": "paper",
   "moons": []
  }
