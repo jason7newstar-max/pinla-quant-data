@@ -40,6 +40,26 @@
   ]
  },
  {
+  "sym": "MATCH_FAR",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 2990.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 720.0P 12-04",
+    "kind": "put",
+    "exp": "2026-12-04",
+    "dte": 0,
+    "strike": 720.0,
+    "qty": 13,
+    "cost": 325.0,
+    "value": 325.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -55,26 +75,6 @@
     "qty": 2,
     "cost": 92.0,
     "value": 92.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_FAR",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2541.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "QQQ 648.0P 12-04",
-    "kind": "put",
-    "exp": "2026-12-04",
-    "dte": 0,
-    "strike": 648.0,
-    "qty": 6,
-    "cost": 246.0,
-    "value": 246.0,
     "pnl": 0.0
    }
   ]
@@ -100,61 +100,61 @@
   ]
  },
  {
-  "sym": "MATCH_TRA",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2290.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "QQQ 655.0P 12-04",
-    "kind": "put",
-    "exp": "2026-12-04",
-    "dte": 0,
-    "strike": 655.0,
-    "qty": 1,
-    "cost": 136.0,
-    "value": 136.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_LAD",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1711.0,
+  "price": 2097.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 724.0P 12-04",
+    "label": "SPY 723.0P 12-04",
     "kind": "put",
     "exp": "2026-12-04",
     "dte": 0,
-    "strike": 724.0,
-    "qty": 11,
-    "cost": 495.0,
-    "value": 495.0,
+    "strike": 723.0,
+    "qty": 10,
+    "cost": 500.0,
+    "value": 500.0,
     "pnl": 0.0
    }
   ]
  },
  {
-  "sym": "MATCH_RUN",
+  "sym": "MATCH_FIL",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1706.0,
+  "price": 1822.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 730.0P 12-04",
+    "label": "SPY 726.0P 12-04",
     "kind": "put",
     "exp": "2026-12-04",
     "dte": 0,
-    "strike": 730.0,
+    "strike": 726.0,
     "qty": 1,
-    "cost": 107.0,
-    "value": 107.0,
+    "cost": 97.0,
+    "value": 97.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_ORB",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1629.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 726.0P 12-04",
+    "kind": "put",
+    "exp": "2026-12-04",
+    "dte": 0,
+    "strike": 726.0,
+    "qty": 1,
+    "cost": 104.0,
+    "value": 104.0,
     "pnl": 0.0
    }
   ]
