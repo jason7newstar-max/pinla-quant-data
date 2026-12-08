@@ -1,23 +1,23 @@
 {
-  "as_of": "2026-12-08T17:10:46.205044+00:00",
+  "as_of": "2026-12-08T17:40:42.860163+00:00",
   "market_open": true,
   "spy": {
     "symbol": "SPY",
-    "last": 722.0757,
-    "bid": 722.07,
-    "ask": 722.09,
-    "volume": 12014852,
-    "mark": 722.08,
-    "change_pct": 0.29804286527857343,
+    "last": 722.1206,
+    "bid": 722.11,
+    "ask": 722.13,
+    "volume": 13219529,
+    "mark": 722.12,
+    "change_pct": 0.30427958273721306,
     "close": 719.93
   },
   "qqq": {
     "symbol": "QQQ",
     "last": 647.08,
-    "bid": 647.09,
-    "ask": 647.13,
-    "volume": 15702947,
-    "mark": 647.11,
+    "bid": 647.03,
+    "ask": 647.06,
+    "volume": 17320960,
+    "mark": 647.045,
     "change_pct": 0.6126193363808898,
     "close": 643.14
   },
@@ -504,18 +504,18 @@
         "expiration": "2026-12-08",
         "open_ts": "2026-12-08T15:00:56.514681+00:00",
         "peak_bid": 1.04,
-        "current_mid": 0.08,
-        "unrealized_pnl_dollar": -130.5,
-        "unrealized_pnl_pct": -0.853
+        "current_mid": 0.04,
+        "unrealized_pnl_dollar": -139.5,
+        "unrealized_pnl_pct": -0.912
       },
       "closed_trades_total": 17,
       "closed_trades_today": 0,
       "wins": 3,
       "win_rate": 0.176,
-      "today_pnl": -129.0,
+      "today_pnl": -141.0,
       "cumulative_pnl": 213.0,
-      "portfolio_value": 2084.0,
-      "roi_pct": 0.042
+      "portfolio_value": 2072.0,
+      "roi_pct": 0.036
     },
     "match_ridehalf": {
       "name": null,
@@ -533,18 +533,18 @@
         "expiration": "2026-12-08",
         "open_ts": "2026-12-08T15:01:01.174001+00:00",
         "peak_bid": 1.04,
-        "current_mid": 0.08,
-        "unrealized_pnl_dollar": -160.0,
-        "unrealized_pnl_pct": -0.833
+        "current_mid": 0.04,
+        "unrealized_pnl_dollar": -174.0,
+        "unrealized_pnl_pct": -0.906
       },
       "closed_trades_total": 23,
       "closed_trades_today": 0,
       "wins": 8,
       "win_rate": 0.348,
-      "today_pnl": -160.0,
+      "today_pnl": -176.0,
       "cumulative_pnl": 649.0,
-      "portfolio_value": 2489.0,
-      "roi_pct": 0.2445
+      "portfolio_value": 2473.0,
+      "roi_pct": 0.2365
     },
     "match_orb": {
       "name": null,
@@ -902,8 +902,8 @@
     },
     {
       "name": "match_ridehalf",
-      "roi_pct": 0.2445,
-      "portfolio_value": 2489.0
+      "roi_pct": 0.2365,
+      "portfolio_value": 2473.0
     },
     {
       "name": "match_trail10",
@@ -926,14 +926,14 @@
       "portfolio_value": 6794.0
     },
     {
-      "name": "match_ride",
-      "roi_pct": 0.042,
-      "portfolio_value": 2084.0
-    },
-    {
       "name": "match_ladder",
       "roi_pct": 0.0405,
       "portfolio_value": 2081.0
+    },
+    {
+      "name": "match_ride",
+      "roi_pct": 0.036,
+      "portfolio_value": 2072.0
     },
     {
       "name": "match_early",
@@ -1038,11 +1038,35 @@
   ],
   "events": [
     {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.05,
+      "ask": 0.06,
+      "pnl_pct": -0.896,
+      "reason": "holding -90%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:40:41.607082+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.05,
+      "ask": 0.06,
+      "pnl_pct": -0.902,
+      "reason": "holding -90%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:40:41.606441+00:00",
+      "_strategy": "match_ride"
+    },
+    {
       "action": "no_signal",
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 722.12,
+          "underlying_price": 722.0709,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1050,7 +1074,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 647.12,
+          "underlying_price": 647.0,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1058,7 +1082,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.16,
+          "underlying_price": 356.46,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1067,15 +1091,543 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 130.0,
+          "underlying_price": 130.23,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:10:41.648780+00:00",
+      "ts": "2026-12-08T17:40:41.251403+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.1,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.0399,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.505,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.2,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:40:38.997244+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.13,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 646.985,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.63,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.1499,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:40:14.384833+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.26,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.2,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.745,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.215,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:40:01.845056+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.2906,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.21,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.83,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "filtered": "put: SPY not on the same side"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.185,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:50.940043+00:00",
+      "_strategy": "match_filt"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.32,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.2,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.8128,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.165,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:42.860714+00:00",
+      "_strategy": "match_trail30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.917,
+      "reason": "holding -92%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:39:40.698838+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.922,
+      "reason": "holding -92%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:39:40.698438+00:00",
+      "_strategy": "match_ride"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.4095,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.35,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.83,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.175,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:38.174004+00:00",
       "_strategy": "match_runner"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.47,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.34,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.87,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.175,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:32.972262+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.47,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.37,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.87,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.19,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:31.386989+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.41,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.32,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.87,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.1995,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:28.648683+00:00",
+      "_strategy": "match_far"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.251,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.1,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.3498,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.16,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:39:05.814684+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.24,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.0971,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.4101,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.12,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:38:54.198969+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.917,
+      "reason": "holding -92%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:38:40.618970+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.922,
+      "reason": "holding -92%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:38:40.618422+00:00",
+      "_strategy": "match_ride"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.15,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 647.025,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.3818,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 130.0993,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:38:38.459145+00:00",
+      "_strategy": "match_trail30"
     },
     {
       "action": "no_signal",
@@ -1090,7 +1642,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 647.065,
+          "underlying_price": 646.95,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1098,7 +1650,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.21,
+          "underlying_price": 356.2808,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1107,15 +1659,15 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.97,
+          "underlying_price": 130.03,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:10:36.505516+00:00",
-      "_strategy": "match_near"
+      "ts": "2026-12-08T17:38:31.300233+00:00",
+      "_strategy": "match_runner"
     },
     {
       "action": "no_signal",
@@ -1130,7 +1682,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 647.18,
+          "underlying_price": 646.8947,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1138,7 +1690,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.3,
+          "underlying_price": 356.25,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1147,46 +1699,22 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 130.0001,
+          "underlying_price": 130.03,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:10:26.517358+00:00",
+      "ts": "2026-12-08T17:38:25.056177+00:00",
       "_strategy": "match_ladder"
     },
     {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.07,
-      "ask": 0.08,
-      "pnl_pct": -0.854,
-      "reason": "holding -85%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:10:25.619350+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.07,
-      "ask": 0.08,
-      "pnl_pct": -0.863,
-      "reason": "holding -86%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:10:25.618980+00:00",
-      "_strategy": "match_ride"
-    },
-    {
       "action": "no_signal",
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 722.06,
+          "underlying_price": 722.095,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1194,7 +1722,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 647.09,
+          "underlying_price": 646.885,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1202,7 +1730,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.245,
+          "underlying_price": 356.27,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1211,94 +1739,14 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 130.04,
+          "underlying_price": 130.005,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:10:18.580429+00:00",
-      "_strategy": "match_trail30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 722.01,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 647.1199,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.295,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.95,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:10:00.529907+00:00",
-      "_strategy": "match_cut230"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.99,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 647.03,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.32,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.985,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:09:59.032471+00:00",
+      "ts": "2026-12-08T17:38:22.817103+00:00",
       "_strategy": "match_be30"
     },
     {
@@ -1306,7 +1754,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.73,
+          "underlying_price": 722.135,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1314,7 +1762,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.85,
+          "underlying_price": 646.7894,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1322,7 +1770,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.29,
+          "underlying_price": 356.015,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1331,22 +1779,22 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.945,
+          "underlying_price": 129.87,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:09:33.342292+00:00",
-      "_strategy": "match_runner"
+      "ts": "2026-12-08T17:37:56.919784+00:00",
+      "_strategy": "match_cut230"
     },
     {
       "action": "no_signal",
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.77,
+          "underlying_price": 722.14,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1354,7 +1802,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.805,
+          "underlying_price": 646.8099,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1362,7 +1810,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.24,
+          "underlying_price": 356.03,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1371,38 +1819,38 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.8874,
+          "underlying_price": 129.915,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:09:31.953842+00:00",
+      "ts": "2026-12-08T17:37:47.827974+00:00",
       "_strategy": "match_near"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.07,
-      "ask": 0.08,
-      "pnl_pct": -0.854,
-      "reason": "holding -85%",
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.917,
+      "reason": "holding -92%",
       "peak_bid": 1.04,
-      "ts": "2026-12-08T17:09:25.615216+00:00",
+      "ts": "2026-12-08T17:37:40.609240+00:00",
       "_strategy": "match_ridehalf"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.07,
-      "ask": 0.08,
-      "pnl_pct": -0.863,
-      "reason": "holding -86%",
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.922,
+      "reason": "holding -92%",
       "peak_bid": 1.04,
-      "ts": "2026-12-08T17:09:25.614764+00:00",
+      "ts": "2026-12-08T17:37:40.608596+00:00",
       "_strategy": "match_ride"
     },
     {
@@ -1410,7 +1858,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.73,
+          "underlying_price": 722.26,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1418,7 +1866,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.688,
+          "underlying_price": 646.94,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1426,47 +1874,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.305,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "filtered": "put: SPY not on the same side"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.8176,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:09:21.921714+00:00",
-      "_strategy": "match_filt"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.74,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.695,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.305,
+          "underlying_price": 356.225,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1475,22 +1883,22 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.81,
+          "underlying_price": 129.955,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:09:21.062712+00:00",
-      "_strategy": "match_ladder"
+      "ts": "2026-12-08T17:37:30.356627+00:00",
+      "_strategy": "match_trail30"
     },
     {
       "action": "no_signal",
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.72,
+          "underlying_price": 722.29,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1498,7 +1906,127 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.655,
+          "underlying_price": 647.015,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.225,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 129.995,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:37:26.012281+00:00",
+      "_strategy": "match_runner"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.22,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 646.89,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.1108,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 129.92,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:37:18.681571+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.09,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 646.84,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.03,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 129.92,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:37:17.519940+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.1316,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 646.76175,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1515,94 +2043,14 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.83,
+          "underlying_price": 129.865,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:09:12.717881+00:00",
-      "_strategy": "match_trail30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.57,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.58,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.32,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.815,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:54.591691+00:00",
-      "_strategy": "match_be30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.61,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.615,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.39,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.8,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:50.595779+00:00",
+      "ts": "2026-12-08T17:36:46.559074+00:00",
       "_strategy": "match_cut230"
     },
     {
@@ -1610,7 +2058,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.67,
+          "underlying_price": 722.1,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -1618,7 +2066,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.65,
+          "underlying_price": 646.75,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -1626,7 +2074,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 356.3721,
+          "underlying_price": 356.445,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -1635,543 +2083,15 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.8,
+          "underlying_price": 129.865,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:08:41.110929+00:00",
-      "_strategy": "match_far"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.05,
-      "ask": 0.06,
-      "pnl_pct": -0.896,
-      "reason": "holding -90%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:08:25.605022+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.05,
-      "ask": 0.06,
-      "pnl_pct": -0.902,
-      "reason": "holding -90%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:08:25.604385+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.5,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.44,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.3499,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.74,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:24.633424+00:00",
-      "_strategy": "match_runner"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.5125,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.4283,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.315,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.75,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:20.823407+00:00",
+      "ts": "2026-12-08T17:36:42.290536+00:00",
       "_strategy": "match_near"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.44,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.35,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.2,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.71,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:17.472914+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.5516,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.4331,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.2,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.735,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:08:09.521796+00:00",
-      "_strategy": "match_trail30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.61,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.59,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.2637,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.79,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:46.307734+00:00",
-      "_strategy": "match_cut230"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.61,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.59,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 356.2637,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.797,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:46.099208+00:00",
-      "_strategy": "match_be30"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.05,
-      "ask": 0.06,
-      "pnl_pct": -0.896,
-      "reason": "holding -90%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:07:24.684166+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.05,
-      "ask": 0.06,
-      "pnl_pct": -0.902,
-      "reason": "holding -90%",
-      "peak_bid": 1.04,
-      "ts": "2026-12-08T17:07:24.683588+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.25,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.1,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.745,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.6444,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:18.054955+00:00",
-      "_strategy": "match_runner"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.29,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 646.0797,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.79,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.66,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:13.667021+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.17,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 645.95,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.785,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.635,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:11.072708+00:00",
-      "_strategy": "match_near"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.18,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 645.98,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.81,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.6,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:07:04.867569+00:00",
-      "_strategy": "match_trail30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.12,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 645.89,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.595,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.6828,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:06:42.815484+00:00",
-      "_strategy": "match_be30"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 721.09,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 725.64,
-          "prior_low": 718.92
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 645.86,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 648.66,
-          "prior_low": 641.28
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 355.595,
-          "signal": "put",
-          "level_kind": "prior_day",
-          "prior_high": 371.6,
-          "prior_low": 357.695,
-          "error": "no same-day put contract with a quote"
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 129.6729,
-          "signal": null,
-          "level_kind": "prior_day",
-          "prior_high": 132.46,
-          "prior_low": 126.54
-        }
-      ],
-      "ts": "2026-12-08T17:06:41.177625+00:00",
-      "_strategy": "match_cut230"
     },
     {
       "action": "monitor",
@@ -2182,7 +2102,7 @@
       "pnl_pct": -0.917,
       "reason": "holding -92%",
       "peak_bid": 1.04,
-      "ts": "2026-12-08T17:06:24.680303+00:00",
+      "ts": "2026-12-08T17:36:38.741483+00:00",
       "_strategy": "match_ridehalf"
     },
     {
@@ -2194,7 +2114,7 @@
       "pnl_pct": -0.922,
       "reason": "holding -92%",
       "peak_bid": 1.04,
-      "ts": "2026-12-08T17:06:24.679988+00:00",
+      "ts": "2026-12-08T17:36:38.741051+00:00",
       "_strategy": "match_ride"
     },
     {
@@ -2202,7 +2122,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.215,
+          "underlying_price": 722.1,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -2210,7 +2130,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 646.04,
+          "underlying_price": 646.77,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -2218,7 +2138,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 355.83,
+          "underlying_price": 356.55,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -2227,14 +2147,54 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.6795,
+          "underlying_price": 129.86,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:06:13.777974+00:00",
+      "ts": "2026-12-08T17:36:24.846612+00:00",
+      "_strategy": "match_trail30"
+    },
+    {
+      "action": "no_signal",
+      "scanned": [
+        {
+          "symbol": "SPY",
+          "underlying_price": 722.09,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 725.64,
+          "prior_low": 718.92
+        },
+        {
+          "symbol": "QQQ",
+          "underlying_price": 646.77,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 648.66,
+          "prior_low": 641.28
+        },
+        {
+          "symbol": "TSLA",
+          "underlying_price": 356.6,
+          "signal": "put",
+          "level_kind": "prior_day",
+          "prior_high": 371.6,
+          "prior_low": 357.695,
+          "error": "no same-day put contract with a quote"
+        },
+        {
+          "symbol": "NVDA",
+          "underlying_price": 129.855,
+          "signal": null,
+          "level_kind": "prior_day",
+          "prior_high": 132.46,
+          "prior_low": 126.54
+        }
+      ],
+      "ts": "2026-12-08T17:36:21.378879+00:00",
       "_strategy": "match_runner"
     },
     {
@@ -2242,7 +2202,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.09,
+          "underlying_price": 722.25,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -2250,7 +2210,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 645.9,
+          "underlying_price": 646.849,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -2258,7 +2218,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 355.619,
+          "underlying_price": 356.63,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -2267,14 +2227,14 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.64,
+          "underlying_price": 129.94,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:06:08.838492+00:00",
+      "ts": "2026-12-08T17:36:08.860000+00:00",
       "_strategy": "match_ladder"
     },
     {
@@ -2282,7 +2242,7 @@
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.12,
+          "underlying_price": 722.25,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -2290,7 +2250,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 645.785,
+          "underlying_price": 646.76,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -2298,7 +2258,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 355.6206,
+          "underlying_price": 356.53,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -2307,22 +2267,22 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.62,
+          "underlying_price": 129.93,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:06:04.474290+00:00",
-      "_strategy": "match_near"
+      "ts": "2026-12-08T17:36:07.141959+00:00",
+      "_strategy": "match_be30"
     },
     {
       "action": "no_signal",
       "scanned": [
         {
           "symbol": "SPY",
-          "underlying_price": 721.07,
+          "underlying_price": 722.26,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 725.64,
@@ -2330,7 +2290,7 @@
         },
         {
           "symbol": "QQQ",
-          "underlying_price": 645.79,
+          "underlying_price": 646.81,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 648.66,
@@ -2338,7 +2298,7 @@
         },
         {
           "symbol": "TSLA",
-          "underlying_price": 355.6,
+          "underlying_price": 356.38,
           "signal": "put",
           "level_kind": "prior_day",
           "prior_high": 371.6,
@@ -2347,1188 +2307,30 @@
         },
         {
           "symbol": "NVDA",
-          "underlying_price": 129.65,
+          "underlying_price": 129.93,
           "signal": null,
           "level_kind": "prior_day",
           "prior_high": 132.46,
           "prior_low": 126.54
         }
       ],
-      "ts": "2026-12-08T17:06:00.973507+00:00",
-      "_strategy": "match_trail30"
+      "ts": "2026-12-08T17:35:42.781840+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.04,
+      "ask": 0.05,
+      "pnl_pct": -0.917,
+      "reason": "holding -92%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T17:35:38.640263+00:00",
+      "_strategy": "match_ridehalf"
     }
   ],
   "chart_data": {
-    "QQQ": [
-      {
-        "t": 1796740200000,
-        "o": 646.23,
-        "h": 647.11,
-        "l": 645.625,
-        "c": 645.69,
-        "v": 215052
-      },
-      {
-        "t": 1796740260000,
-        "o": 645.62,
-        "h": 647.09,
-        "l": 645.5,
-        "c": 646.99,
-        "v": 75142
-      },
-      {
-        "t": 1796740320000,
-        "o": 647.17,
-        "h": 647.82,
-        "l": 646.56,
-        "c": 647.4005,
-        "v": 66998
-      },
-      {
-        "t": 1796740380000,
-        "o": 647.386,
-        "h": 647.59,
-        "l": 646.63,
-        "c": 647.058,
-        "v": 42729
-      },
-      {
-        "t": 1796740440000,
-        "o": 647.13,
-        "h": 648.24,
-        "l": 647.13,
-        "c": 647.375,
-        "v": 76072
-      },
-      {
-        "t": 1796740500000,
-        "o": 647.31,
-        "h": 648.5,
-        "l": 647.1,
-        "c": 648.36,
-        "v": 70124
-      },
-      {
-        "t": 1796740560000,
-        "o": 648.38,
-        "h": 649.08,
-        "l": 647.81,
-        "c": 648.55,
-        "v": 71616
-      },
-      {
-        "t": 1796740620000,
-        "o": 648.48,
-        "h": 648.88,
-        "l": 648.27,
-        "c": 648.5801,
-        "v": 54435
-      },
-      {
-        "t": 1796740680000,
-        "o": 648.63,
-        "h": 648.945,
-        "l": 648.23,
-        "c": 648.29,
-        "v": 62147
-      },
-      {
-        "t": 1796740740000,
-        "o": 648.28,
-        "h": 649.37,
-        "l": 648.17,
-        "c": 649.2,
-        "v": 57728
-      },
-      {
-        "t": 1796740800000,
-        "o": 649.19,
-        "h": 649.21,
-        "l": 648.12,
-        "c": 648.39,
-        "v": 62860
-      },
-      {
-        "t": 1796740860000,
-        "o": 648.42,
-        "h": 648.8,
-        "l": 648.07,
-        "c": 648.69,
-        "v": 50878
-      },
-      {
-        "t": 1796740920000,
-        "o": 648.835,
-        "h": 649.25,
-        "l": 648.74,
-        "c": 648.9501,
-        "v": 50900
-      },
-      {
-        "t": 1796740980000,
-        "o": 649.0,
-        "h": 649.92,
-        "l": 649.0,
-        "c": 649.24,
-        "v": 53313
-      },
-      {
-        "t": 1796741040000,
-        "o": 649.1801,
-        "h": 649.81,
-        "l": 649.16,
-        "c": 649.765,
-        "v": 38180
-      },
-      {
-        "t": 1796741100000,
-        "o": 649.83,
-        "h": 650.18,
-        "l": 649.56,
-        "c": 649.85,
-        "v": 61005
-      },
-      {
-        "t": 1796741160000,
-        "o": 649.93,
-        "h": 650.56,
-        "l": 649.76,
-        "c": 650.09,
-        "v": 62592
-      },
-      {
-        "t": 1796741220000,
-        "o": 650.06,
-        "h": 650.1,
-        "l": 649.34,
-        "c": 649.415,
-        "v": 85925
-      },
-      {
-        "t": 1796741280000,
-        "o": 649.49,
-        "h": 650.56,
-        "l": 649.49,
-        "c": 649.68,
-        "v": 100828
-      },
-      {
-        "t": 1796741340000,
-        "o": 649.63,
-        "h": 651.03,
-        "l": 649.6,
-        "c": 650.92,
-        "v": 60074
-      },
-      {
-        "t": 1796741400000,
-        "o": 650.955,
-        "h": 652.18,
-        "l": 650.91,
-        "c": 651.82,
-        "v": 76453
-      },
-      {
-        "t": 1796741460000,
-        "o": 651.8128,
-        "h": 651.93,
-        "l": 651.3,
-        "c": 651.63,
-        "v": 72108
-      },
-      {
-        "t": 1796741520000,
-        "o": 651.68,
-        "h": 651.8,
-        "l": 651.04,
-        "c": 651.105,
-        "v": 61059
-      },
-      {
-        "t": 1796741580000,
-        "o": 651.105,
-        "h": 651.51,
-        "l": 650.98,
-        "c": 651.24,
-        "v": 38493
-      },
-      {
-        "t": 1796741640000,
-        "o": 651.2,
-        "h": 651.59,
-        "l": 651.09,
-        "c": 651.1614,
-        "v": 43558
-      },
-      {
-        "t": 1796741700000,
-        "o": 651.13,
-        "h": 651.58,
-        "l": 651.04,
-        "c": 651.1379,
-        "v": 56799
-      },
-      {
-        "t": 1796741760000,
-        "o": 651.09,
-        "h": 651.1999,
-        "l": 649.561,
-        "c": 649.6,
-        "v": 64983
-      },
-      {
-        "t": 1796741820000,
-        "o": 649.6,
-        "h": 649.7451,
-        "l": 648.97,
-        "c": 649.43,
-        "v": 62954
-      },
-      {
-        "t": 1796741880000,
-        "o": 649.45,
-        "h": 649.48,
-        "l": 648.04,
-        "c": 648.05,
-        "v": 84885
-      },
-      {
-        "t": 1796741940000,
-        "o": 648.01,
-        "h": 648.23,
-        "l": 647.45,
-        "c": 647.45,
-        "v": 99577
-      },
-      {
-        "t": 1796742000000,
-        "o": 647.46,
-        "h": 648.46,
-        "l": 647.42,
-        "c": 647.9,
-        "v": 89339
-      },
-      {
-        "t": 1796742060000,
-        "o": 647.9,
-        "h": 648.2,
-        "l": 647.16,
-        "c": 647.22,
-        "v": 102372
-      },
-      {
-        "t": 1796742120000,
-        "o": 647.26,
-        "h": 647.53,
-        "l": 646.405,
-        "c": 646.755,
-        "v": 92227
-      },
-      {
-        "t": 1796742180000,
-        "o": 646.7,
-        "h": 647.0,
-        "l": 646.435,
-        "c": 646.88,
-        "v": 75742
-      },
-      {
-        "t": 1796742240000,
-        "o": 646.83,
-        "h": 647.55,
-        "l": 646.83,
-        "c": 647.275,
-        "v": 69351
-      },
-      {
-        "t": 1796742300000,
-        "o": 647.3368,
-        "h": 647.58,
-        "l": 646.97,
-        "c": 647.33,
-        "v": 54815
-      },
-      {
-        "t": 1796742360000,
-        "o": 647.39,
-        "h": 647.845,
-        "l": 647.29,
-        "c": 647.38,
-        "v": 42968
-      },
-      {
-        "t": 1796742420000,
-        "o": 647.395,
-        "h": 647.655,
-        "l": 646.88,
-        "c": 647.56,
-        "v": 39613
-      },
-      {
-        "t": 1796742480000,
-        "o": 647.58,
-        "h": 647.98,
-        "l": 647.4,
-        "c": 647.62,
-        "v": 49644
-      },
-      {
-        "t": 1796742540000,
-        "o": 647.5,
-        "h": 648.13,
-        "l": 647.49,
-        "c": 647.94,
-        "v": 45235
-      },
-      {
-        "t": 1796742600000,
-        "o": 647.89,
-        "h": 647.93,
-        "l": 647.35,
-        "c": 647.63,
-        "v": 54714
-      },
-      {
-        "t": 1796742660000,
-        "o": 647.69,
-        "h": 647.8,
-        "l": 647.05,
-        "c": 647.64,
-        "v": 53261
-      },
-      {
-        "t": 1796742720000,
-        "o": 647.71,
-        "h": 647.73,
-        "l": 647.08,
-        "c": 647.13,
-        "v": 40987
-      },
-      {
-        "t": 1796742780000,
-        "o": 647.21,
-        "h": 647.47,
-        "l": 646.59,
-        "c": 647.01,
-        "v": 46543
-      },
-      {
-        "t": 1796742840000,
-        "o": 647.06,
-        "h": 647.08,
-        "l": 646.49,
-        "c": 646.4991,
-        "v": 29186
-      },
-      {
-        "t": 1796742900000,
-        "o": 646.49,
-        "h": 646.59,
-        "l": 645.9192,
-        "c": 646.5484,
-        "v": 44877
-      },
-      {
-        "t": 1796742960000,
-        "o": 646.55,
-        "h": 647.61,
-        "l": 646.55,
-        "c": 647.28,
-        "v": 66906
-      },
-      {
-        "t": 1796743020000,
-        "o": 647.384,
-        "h": 647.768,
-        "l": 646.98,
-        "c": 647.67,
-        "v": 63865
-      },
-      {
-        "t": 1796743080000,
-        "o": 647.78,
-        "h": 647.8685,
-        "l": 647.280551,
-        "c": 647.86,
-        "v": 35873
-      },
-      {
-        "t": 1796743140000,
-        "o": 647.84,
-        "h": 648.5,
-        "l": 647.68,
-        "c": 648.02,
-        "v": 55585
-      },
-      {
-        "t": 1796743200000,
-        "o": 648.09,
-        "h": 648.29,
-        "l": 647.93,
-        "c": 647.97,
-        "v": 40035
-      },
-      {
-        "t": 1796743260000,
-        "o": 647.9,
-        "h": 647.91,
-        "l": 646.93,
-        "c": 647.0,
-        "v": 54289
-      },
-      {
-        "t": 1796743320000,
-        "o": 646.94,
-        "h": 647.31,
-        "l": 646.8,
-        "c": 646.92,
-        "v": 45192
-      },
-      {
-        "t": 1796743380000,
-        "o": 646.85,
-        "h": 647.08,
-        "l": 646.5,
-        "c": 646.58,
-        "v": 38337
-      },
-      {
-        "t": 1796743440000,
-        "o": 646.68,
-        "h": 647.62,
-        "l": 646.55,
-        "c": 647.19,
-        "v": 38505
-      },
-      {
-        "t": 1796743500000,
-        "o": 647.3,
-        "h": 647.8,
-        "l": 647.19,
-        "c": 647.416,
-        "v": 42326
-      },
-      {
-        "t": 1796743560000,
-        "o": 647.39,
-        "h": 647.72,
-        "l": 647.07,
-        "c": 647.18,
-        "v": 36039
-      },
-      {
-        "t": 1796743620000,
-        "o": 647.16,
-        "h": 647.25,
-        "l": 646.68,
-        "c": 647.12,
-        "v": 38030
-      },
-      {
-        "t": 1796743680000,
-        "o": 647.1477,
-        "h": 647.42,
-        "l": 646.94,
-        "c": 647.32,
-        "v": 22173
-      },
-      {
-        "t": 1796743740000,
-        "o": 647.38,
-        "h": 647.49,
-        "l": 646.74,
-        "c": 646.75,
-        "v": 29447
-      },
-      {
-        "t": 1796743800000,
-        "o": 646.97,
-        "h": 647.5905,
-        "l": 646.89,
-        "c": 647.39,
-        "v": 34162
-      },
-      {
-        "t": 1796743860000,
-        "o": 647.445,
-        "h": 647.445,
-        "l": 646.84,
-        "c": 647.1807,
-        "v": 43495
-      },
-      {
-        "t": 1796743920000,
-        "o": 647.18,
-        "h": 647.51,
-        "l": 647.08,
-        "c": 647.3,
-        "v": 35862
-      },
-      {
-        "t": 1796743980000,
-        "o": 647.28,
-        "h": 647.56,
-        "l": 647.15,
-        "c": 647.32,
-        "v": 57631
-      },
-      {
-        "t": 1796744040000,
-        "o": 647.3001,
-        "h": 647.445,
-        "l": 646.76,
-        "c": 647.03,
-        "v": 33438
-      },
-      {
-        "t": 1796744100000,
-        "o": 647.0,
-        "h": 647.07,
-        "l": 646.5,
-        "c": 646.5,
-        "v": 51087
-      },
-      {
-        "t": 1796744160000,
-        "o": 646.59,
-        "h": 646.59,
-        "l": 645.645,
-        "c": 645.86,
-        "v": 71173
-      },
-      {
-        "t": 1796744220000,
-        "o": 645.9,
-        "h": 646.3197,
-        "l": 645.9,
-        "c": 646.2687,
-        "v": 35696
-      },
-      {
-        "t": 1796744280000,
-        "o": 646.32,
-        "h": 646.75,
-        "l": 645.901,
-        "c": 646.3424,
-        "v": 33160
-      },
-      {
-        "t": 1796744340000,
-        "o": 646.25,
-        "h": 646.315,
-        "l": 645.79,
-        "c": 646.0701,
-        "v": 43859
-      },
-      {
-        "t": 1796744400000,
-        "o": 646.11,
-        "h": 646.33,
-        "l": 645.63,
-        "c": 645.88,
-        "v": 49986
-      },
-      {
-        "t": 1796744460000,
-        "o": 645.88,
-        "h": 646.0195,
-        "l": 644.81,
-        "c": 644.84,
-        "v": 63534
-      },
-      {
-        "t": 1796744520000,
-        "o": 644.88,
-        "h": 644.985,
-        "l": 644.285,
-        "c": 644.64,
-        "v": 114299
-      },
-      {
-        "t": 1796744580000,
-        "o": 644.65,
-        "h": 645.275,
-        "l": 644.28,
-        "c": 645.1993,
-        "v": 47540
-      },
-      {
-        "t": 1796744640000,
-        "o": 645.24,
-        "h": 645.785,
-        "l": 645.07,
-        "c": 645.14,
-        "v": 83379
-      },
-      {
-        "t": 1796744700000,
-        "o": 645.15,
-        "h": 645.39,
-        "l": 644.51,
-        "c": 645.39,
-        "v": 93804
-      },
-      {
-        "t": 1796744760000,
-        "o": 645.34,
-        "h": 645.73,
-        "l": 645.02,
-        "c": 645.23,
-        "v": 65913
-      },
-      {
-        "t": 1796744820000,
-        "o": 645.29,
-        "h": 646.27,
-        "l": 645.19,
-        "c": 646.1899,
-        "v": 60626
-      },
-      {
-        "t": 1796744880000,
-        "o": 646.13,
-        "h": 646.64,
-        "l": 646.08,
-        "c": 646.22,
-        "v": 77914
-      },
-      {
-        "t": 1796744940000,
-        "o": 646.2214,
-        "h": 646.38,
-        "l": 645.9,
-        "c": 646.14,
-        "v": 60922
-      },
-      {
-        "t": 1796745000000,
-        "o": 646.1,
-        "h": 646.12,
-        "l": 645.71,
-        "c": 645.931881,
-        "v": 34681
-      },
-      {
-        "t": 1796745060000,
-        "o": 645.9602,
-        "h": 646.4,
-        "l": 645.82,
-        "c": 646.0963,
-        "v": 43273
-      },
-      {
-        "t": 1796745120000,
-        "o": 646.12,
-        "h": 646.5246,
-        "l": 646.12,
-        "c": 646.31,
-        "v": 25504
-      },
-      {
-        "t": 1796745180000,
-        "o": 646.34,
-        "h": 647.09,
-        "l": 646.3,
-        "c": 646.68,
-        "v": 40951
-      },
-      {
-        "t": 1796745240000,
-        "o": 646.74,
-        "h": 646.9599,
-        "l": 646.26,
-        "c": 646.35,
-        "v": 31155
-      },
-      {
-        "t": 1796745300000,
-        "o": 646.39,
-        "h": 646.695,
-        "l": 645.976,
-        "c": 646.3,
-        "v": 29089
-      },
-      {
-        "t": 1796745360000,
-        "o": 646.21,
-        "h": 646.33,
-        "l": 645.75,
-        "c": 645.7705,
-        "v": 15501
-      },
-      {
-        "t": 1796745420000,
-        "o": 645.76,
-        "h": 645.88,
-        "l": 645.46,
-        "c": 645.48,
-        "v": 32715
-      },
-      {
-        "t": 1796745480000,
-        "o": 645.48,
-        "h": 645.5,
-        "l": 645.12,
-        "c": 645.29,
-        "v": 26743
-      },
-      {
-        "t": 1796745540000,
-        "o": 645.34,
-        "h": 645.4,
-        "l": 644.83,
-        "c": 644.8378,
-        "v": 21766
-      },
-      {
-        "t": 1796745600000,
-        "o": 644.77,
-        "h": 645.15,
-        "l": 644.59,
-        "c": 644.72,
-        "v": 51207
-      },
-      {
-        "t": 1796745660000,
-        "o": 644.82,
-        "h": 645.09,
-        "l": 644.61,
-        "c": 644.62,
-        "v": 33470
-      },
-      {
-        "t": 1796745720000,
-        "o": 644.74,
-        "h": 644.92,
-        "l": 644.56,
-        "c": 644.69,
-        "v": 60806
-      },
-      {
-        "t": 1796745780000,
-        "o": 644.65,
-        "h": 644.88,
-        "l": 644.4106,
-        "c": 644.7,
-        "v": 28142
-      },
-      {
-        "t": 1796745840000,
-        "o": 644.65,
-        "h": 644.65,
-        "l": 643.972,
-        "c": 644.23,
-        "v": 75543
-      },
-      {
-        "t": 1796745900000,
-        "o": 644.29,
-        "h": 644.67,
-        "l": 644.16,
-        "c": 644.23,
-        "v": 34852
-      },
-      {
-        "t": 1796745960000,
-        "o": 644.18,
-        "h": 645.15,
-        "l": 644.0737,
-        "c": 645.12,
-        "v": 80135
-      },
-      {
-        "t": 1796746020000,
-        "o": 645.16,
-        "h": 645.5299,
-        "l": 645.11,
-        "c": 645.45,
-        "v": 39165
-      },
-      {
-        "t": 1796746080000,
-        "o": 645.43,
-        "h": 645.565,
-        "l": 645.1601,
-        "c": 645.3,
-        "v": 20904
-      },
-      {
-        "t": 1796746140000,
-        "o": 645.38,
-        "h": 645.43,
-        "l": 645.0,
-        "c": 645.3794,
-        "v": 29341
-      },
-      {
-        "t": 1796746200000,
-        "o": 645.36,
-        "h": 645.36,
-        "l": 644.83,
-        "c": 644.87,
-        "v": 38903
-      },
-      {
-        "t": 1796746260000,
-        "o": 644.81,
-        "h": 644.95,
-        "l": 644.62,
-        "c": 644.69,
-        "v": 32532
-      },
-      {
-        "t": 1796746320000,
-        "o": 644.6855,
-        "h": 645.2,
-        "l": 644.61,
-        "c": 644.9801,
-        "v": 26573
-      },
-      {
-        "t": 1796746380000,
-        "o": 644.855,
-        "h": 645.02,
-        "l": 644.48,
-        "c": 644.86,
-        "v": 26195
-      },
-      {
-        "t": 1796746440000,
-        "o": 644.895,
-        "h": 645.299,
-        "l": 644.6,
-        "c": 645.2501,
-        "v": 32102
-      },
-      {
-        "t": 1796746500000,
-        "o": 645.17,
-        "h": 645.27,
-        "l": 644.66,
-        "c": 644.73,
-        "v": 26728
-      },
-      {
-        "t": 1796746560000,
-        "o": 644.72,
-        "h": 644.95,
-        "l": 644.525,
-        "c": 644.7,
-        "v": 33652
-      },
-      {
-        "t": 1796746620000,
-        "o": 644.7,
-        "h": 645.18,
-        "l": 644.63,
-        "c": 645.03,
-        "v": 40442
-      },
-      {
-        "t": 1796746680000,
-        "o": 645.1,
-        "h": 645.2799,
-        "l": 644.83,
-        "c": 645.205,
-        "v": 19147
-      },
-      {
-        "t": 1796746740000,
-        "o": 645.29,
-        "h": 645.35,
-        "l": 644.79,
-        "c": 644.95,
-        "v": 24911
-      },
-      {
-        "t": 1796746800000,
-        "o": 644.88,
-        "h": 645.2,
-        "l": 644.39,
-        "c": 644.4591,
-        "v": 22614
-      },
-      {
-        "t": 1796746860000,
-        "o": 644.476,
-        "h": 644.92,
-        "l": 644.43,
-        "c": 644.88,
-        "v": 40620
-      },
-      {
-        "t": 1796746920000,
-        "o": 644.9,
-        "h": 645.38,
-        "l": 644.805,
-        "c": 645.0,
-        "v": 39747
-      },
-      {
-        "t": 1796746980000,
-        "o": 644.945,
-        "h": 645.25,
-        "l": 644.945,
-        "c": 645.14,
-        "v": 25407
-      },
-      {
-        "t": 1796747040000,
-        "o": 645.06,
-        "h": 645.21,
-        "l": 644.91,
-        "c": 644.91,
-        "v": 16294
-      },
-      {
-        "t": 1796747100000,
-        "o": 644.88,
-        "h": 645.26,
-        "l": 644.78,
-        "c": 644.83,
-        "v": 21720
-      },
-      {
-        "t": 1796747160000,
-        "o": 644.775,
-        "h": 645.16,
-        "l": 644.63,
-        "c": 644.875,
-        "v": 17421
-      },
-      {
-        "t": 1796747220000,
-        "o": 644.9,
-        "h": 645.42,
-        "l": 644.86,
-        "c": 645.12,
-        "v": 48706
-      },
-      {
-        "t": 1796747280000,
-        "o": 645.1,
-        "h": 645.4,
-        "l": 644.88,
-        "c": 645.23,
-        "v": 49488
-      },
-      {
-        "t": 1796747340000,
-        "o": 645.29,
-        "h": 645.29,
-        "l": 644.81,
-        "c": 644.93,
-        "v": 37354
-      },
-      {
-        "t": 1796747400000,
-        "o": 644.91,
-        "h": 645.015054,
-        "l": 644.71,
-        "c": 644.76,
-        "v": 23413
-      },
-      {
-        "t": 1796747460000,
-        "o": 644.77,
-        "h": 644.88,
-        "l": 644.3687,
-        "c": 644.455,
-        "v": 19179
-      },
-      {
-        "t": 1796747520000,
-        "o": 644.4599,
-        "h": 644.6,
-        "l": 644.33,
-        "c": 644.4899,
-        "v": 17255
-      },
-      {
-        "t": 1796747580000,
-        "o": 644.499,
-        "h": 644.91,
-        "l": 644.42,
-        "c": 644.7,
-        "v": 45122
-      },
-      {
-        "t": 1796747640000,
-        "o": 644.63,
-        "h": 644.78,
-        "l": 644.37,
-        "c": 644.385,
-        "v": 14473
-      },
-      {
-        "t": 1796747700000,
-        "o": 644.35,
-        "h": 644.7576,
-        "l": 644.33,
-        "c": 644.705,
-        "v": 16521
-      },
-      {
-        "t": 1796747760000,
-        "o": 644.73,
-        "h": 645.17,
-        "l": 644.73,
-        "c": 644.915,
-        "v": 23714
-      },
-      {
-        "t": 1796747820000,
-        "o": 644.93,
-        "h": 645.13,
-        "l": 644.76,
-        "c": 645.13,
-        "v": 39296
-      },
-      {
-        "t": 1796747880000,
-        "o": 645.1199,
-        "h": 645.53,
-        "l": 644.9301,
-        "c": 645.46,
-        "v": 65404
-      },
-      {
-        "t": 1796747940000,
-        "o": 645.461,
-        "h": 645.64,
-        "l": 645.39,
-        "c": 645.4,
-        "v": 57710
-      },
-      {
-        "t": 1796748000000,
-        "o": 645.395,
-        "h": 645.69,
-        "l": 645.12,
-        "c": 645.68,
-        "v": 57949
-      },
-      {
-        "t": 1796748060000,
-        "o": 645.69,
-        "h": 645.875,
-        "l": 645.5,
-        "c": 645.53,
-        "v": 31054
-      },
-      {
-        "t": 1796748120000,
-        "o": 645.58,
-        "h": 645.82,
-        "l": 645.37,
-        "c": 645.816,
-        "v": 40472
-      },
-      {
-        "t": 1796748180000,
-        "o": 645.79,
-        "h": 645.79,
-        "l": 645.337,
-        "c": 645.43,
-        "v": 26057
-      },
-      {
-        "t": 1796748240000,
-        "o": 645.599,
-        "h": 646.0,
-        "l": 645.599,
-        "c": 645.86,
-        "v": 21614
-      },
-      {
-        "t": 1796748300000,
-        "o": 645.88,
-        "h": 645.91,
-        "l": 645.52,
-        "c": 645.6195,
-        "v": 19247
-      },
-      {
-        "t": 1796748360000,
-        "o": 645.635,
-        "h": 645.73,
-        "l": 645.3342,
-        "c": 645.34,
-        "v": 22322
-      },
-      {
-        "t": 1796748420000,
-        "o": 645.28,
-        "h": 645.28,
-        "l": 644.74,
-        "c": 645.195,
-        "v": 33158
-      },
-      {
-        "t": 1796748480000,
-        "o": 645.2,
-        "h": 645.3065,
-        "l": 645.02,
-        "c": 645.3,
-        "v": 10959
-      },
-      {
-        "t": 1796748540000,
-        "o": 645.38,
-        "h": 645.82,
-        "l": 645.38,
-        "c": 645.74,
-        "v": 19615
-      },
-      {
-        "t": 1796748600000,
-        "o": 645.69,
-        "h": 645.94,
-        "l": 645.6505,
-        "c": 645.79,
-        "v": 30032
-      },
-      {
-        "t": 1796748660000,
-        "o": 645.8178,
-        "h": 646.11,
-        "l": 645.775,
-        "c": 645.915,
-        "v": 17870
-      },
-      {
-        "t": 1796748720000,
-        "o": 645.96,
-        "h": 646.63,
-        "l": 645.94,
-        "c": 646.34,
-        "v": 27124
-      },
-      {
-        "t": 1796748780000,
-        "o": 646.3963,
-        "h": 646.75,
-        "l": 646.35,
-        "c": 646.75,
-        "v": 34775
-      },
-      {
-        "t": 1796748840000,
-        "o": 646.76,
-        "h": 647.29,
-        "l": 646.57,
-        "c": 647.115,
-        "v": 35387
-      },
-      {
-        "t": 1796748900000,
-        "o": 647.13,
-        "h": 647.23,
-        "l": 646.97,
-        "c": 647.09,
-        "v": 8716
-      }
-    ],
     "SPY": [
       {
         "t": 1796740200000,
@@ -4695,8 +3497,1658 @@
         "o": 722.04,
         "h": 722.138,
         "l": 721.96,
+        "c": 722.02,
+        "v": 29255
+      },
+      {
+        "t": 1796748960000,
+        "o": 721.97,
+        "h": 722.01,
+        "l": 721.735,
+        "c": 721.935,
+        "v": 27551
+      },
+      {
+        "t": 1796749020000,
+        "o": 721.925,
+        "h": 721.97,
+        "l": 721.72,
+        "c": 721.965,
+        "v": 22900
+      },
+      {
+        "t": 1796749080000,
+        "o": 721.98,
+        "h": 722.01,
+        "l": 721.73,
+        "c": 721.82,
+        "v": 17315
+      },
+      {
+        "t": 1796749140000,
+        "o": 721.7804,
+        "h": 721.86,
+        "l": 721.6001,
+        "c": 721.82,
+        "v": 23290
+      },
+      {
+        "t": 1796749200000,
+        "o": 721.8,
+        "h": 722.58,
+        "l": 721.76,
+        "c": 722.41,
+        "v": 40968
+      },
+      {
+        "t": 1796749260000,
+        "o": 722.34,
+        "h": 722.8,
+        "l": 722.31,
+        "c": 722.77,
+        "v": 17737
+      },
+      {
+        "t": 1796749320000,
+        "o": 722.775,
+        "h": 722.8,
+        "l": 722.46,
+        "c": 722.46,
+        "v": 28895
+      },
+      {
+        "t": 1796749380000,
+        "o": 722.4301,
+        "h": 722.435,
+        "l": 722.1304,
+        "c": 722.235,
+        "v": 35595
+      },
+      {
+        "t": 1796749440000,
+        "o": 722.28,
+        "h": 722.29,
+        "l": 722.04,
+        "c": 722.05,
+        "v": 24190
+      },
+      {
+        "t": 1796749500000,
+        "o": 722.04,
+        "h": 722.36,
+        "l": 721.91,
+        "c": 722.36,
+        "v": 15914
+      },
+      {
+        "t": 1796749560000,
+        "o": 722.34,
+        "h": 722.39,
+        "l": 721.98,
+        "c": 722.15,
+        "v": 43611
+      },
+      {
+        "t": 1796749620000,
+        "o": 722.08,
+        "h": 722.34,
+        "l": 722.07,
+        "c": 722.17,
+        "v": 22605
+      },
+      {
+        "t": 1796749680000,
+        "o": 722.2147,
+        "h": 722.33,
+        "l": 722.04,
+        "c": 722.045,
+        "v": 10990
+      },
+      {
+        "t": 1796749740000,
+        "o": 722.088,
+        "h": 722.19,
+        "l": 721.96,
+        "c": 721.96,
+        "v": 10636
+      },
+      {
+        "t": 1796749800000,
+        "o": 721.955,
+        "h": 722.32,
+        "l": 721.86,
+        "c": 722.29,
+        "v": 19438
+      },
+      {
+        "t": 1796749860000,
+        "o": 722.355,
+        "h": 722.46,
+        "l": 722.315,
+        "c": 722.42,
+        "v": 37478
+      },
+      {
+        "t": 1796749920000,
+        "o": 722.42,
+        "h": 722.4262,
+        "l": 722.25,
+        "c": 722.4,
+        "v": 7684
+      },
+      {
+        "t": 1796749980000,
+        "o": 722.43,
+        "h": 722.4599,
+        "l": 722.26,
+        "c": 722.34,
+        "v": 14737
+      },
+      {
+        "t": 1796750040000,
+        "o": 722.29,
+        "h": 722.395,
+        "l": 722.215,
+        "c": 722.38,
+        "v": 9988
+      },
+      {
+        "t": 1796750100000,
+        "o": 722.355,
+        "h": 722.36,
+        "l": 721.82,
+        "c": 721.82,
+        "v": 10146
+      },
+      {
+        "t": 1796750160000,
+        "o": 721.85,
+        "h": 722.02,
+        "l": 721.79,
+        "c": 722.02,
+        "v": 14808
+      },
+      {
+        "t": 1796750220000,
+        "o": 722.0101,
+        "h": 722.03,
+        "l": 721.85,
+        "c": 721.975,
+        "v": 10350
+      },
+      {
+        "t": 1796750280000,
+        "o": 721.97,
+        "h": 722.13,
+        "l": 721.9134,
         "c": 722.09,
-        "v": 21072
+        "v": 7808
+      },
+      {
+        "t": 1796750340000,
+        "o": 722.12,
+        "h": 722.36,
+        "l": 722.12,
+        "c": 722.285,
+        "v": 18338
+      },
+      {
+        "t": 1796750400000,
+        "o": 722.34,
+        "h": 722.35,
+        "l": 722.11,
+        "c": 722.23,
+        "v": 6421
+      },
+      {
+        "t": 1796750460000,
+        "o": 722.26,
+        "h": 722.26,
+        "l": 722.02,
+        "c": 722.1,
+        "v": 18385
+      },
+      {
+        "t": 1796750520000,
+        "o": 722.14,
+        "h": 722.34,
+        "l": 722.065,
+        "c": 722.065,
+        "v": 9473
+      },
+      {
+        "t": 1796750580000,
+        "o": 722.06,
+        "h": 722.3,
+        "l": 721.94,
+        "c": 722.2517,
+        "v": 11156
+      },
+      {
+        "t": 1796750640000,
+        "o": 722.26,
+        "h": 722.47,
+        "l": 722.231,
+        "c": 722.26,
+        "v": 13600
+      },
+      {
+        "t": 1796750700000,
+        "o": 722.28,
+        "h": 722.28,
+        "l": 722.09,
+        "c": 722.1409,
+        "v": 5290
+      }
+    ],
+    "QQQ": [
+      {
+        "t": 1796740200000,
+        "o": 646.23,
+        "h": 647.11,
+        "l": 645.625,
+        "c": 645.69,
+        "v": 215052
+      },
+      {
+        "t": 1796740260000,
+        "o": 645.62,
+        "h": 647.09,
+        "l": 645.5,
+        "c": 646.99,
+        "v": 75142
+      },
+      {
+        "t": 1796740320000,
+        "o": 647.17,
+        "h": 647.82,
+        "l": 646.56,
+        "c": 647.4005,
+        "v": 66998
+      },
+      {
+        "t": 1796740380000,
+        "o": 647.386,
+        "h": 647.59,
+        "l": 646.63,
+        "c": 647.058,
+        "v": 42729
+      },
+      {
+        "t": 1796740440000,
+        "o": 647.13,
+        "h": 648.24,
+        "l": 647.13,
+        "c": 647.375,
+        "v": 76072
+      },
+      {
+        "t": 1796740500000,
+        "o": 647.31,
+        "h": 648.5,
+        "l": 647.1,
+        "c": 648.36,
+        "v": 70124
+      },
+      {
+        "t": 1796740560000,
+        "o": 648.38,
+        "h": 649.08,
+        "l": 647.81,
+        "c": 648.55,
+        "v": 71616
+      },
+      {
+        "t": 1796740620000,
+        "o": 648.48,
+        "h": 648.88,
+        "l": 648.27,
+        "c": 648.5801,
+        "v": 54435
+      },
+      {
+        "t": 1796740680000,
+        "o": 648.63,
+        "h": 648.945,
+        "l": 648.23,
+        "c": 648.29,
+        "v": 62147
+      },
+      {
+        "t": 1796740740000,
+        "o": 648.28,
+        "h": 649.37,
+        "l": 648.17,
+        "c": 649.2,
+        "v": 57728
+      },
+      {
+        "t": 1796740800000,
+        "o": 649.19,
+        "h": 649.21,
+        "l": 648.12,
+        "c": 648.39,
+        "v": 62860
+      },
+      {
+        "t": 1796740860000,
+        "o": 648.42,
+        "h": 648.8,
+        "l": 648.07,
+        "c": 648.69,
+        "v": 50878
+      },
+      {
+        "t": 1796740920000,
+        "o": 648.835,
+        "h": 649.25,
+        "l": 648.74,
+        "c": 648.9501,
+        "v": 50900
+      },
+      {
+        "t": 1796740980000,
+        "o": 649.0,
+        "h": 649.92,
+        "l": 649.0,
+        "c": 649.24,
+        "v": 53313
+      },
+      {
+        "t": 1796741040000,
+        "o": 649.1801,
+        "h": 649.81,
+        "l": 649.16,
+        "c": 649.765,
+        "v": 38180
+      },
+      {
+        "t": 1796741100000,
+        "o": 649.83,
+        "h": 650.18,
+        "l": 649.56,
+        "c": 649.85,
+        "v": 61005
+      },
+      {
+        "t": 1796741160000,
+        "o": 649.93,
+        "h": 650.56,
+        "l": 649.76,
+        "c": 650.09,
+        "v": 62592
+      },
+      {
+        "t": 1796741220000,
+        "o": 650.06,
+        "h": 650.1,
+        "l": 649.34,
+        "c": 649.415,
+        "v": 85925
+      },
+      {
+        "t": 1796741280000,
+        "o": 649.49,
+        "h": 650.56,
+        "l": 649.49,
+        "c": 649.68,
+        "v": 100828
+      },
+      {
+        "t": 1796741340000,
+        "o": 649.63,
+        "h": 651.03,
+        "l": 649.6,
+        "c": 650.92,
+        "v": 60074
+      },
+      {
+        "t": 1796741400000,
+        "o": 650.955,
+        "h": 652.18,
+        "l": 650.91,
+        "c": 651.82,
+        "v": 76453
+      },
+      {
+        "t": 1796741460000,
+        "o": 651.8128,
+        "h": 651.93,
+        "l": 651.3,
+        "c": 651.63,
+        "v": 72108
+      },
+      {
+        "t": 1796741520000,
+        "o": 651.68,
+        "h": 651.8,
+        "l": 651.04,
+        "c": 651.105,
+        "v": 61059
+      },
+      {
+        "t": 1796741580000,
+        "o": 651.105,
+        "h": 651.51,
+        "l": 650.98,
+        "c": 651.24,
+        "v": 38493
+      },
+      {
+        "t": 1796741640000,
+        "o": 651.2,
+        "h": 651.59,
+        "l": 651.09,
+        "c": 651.1614,
+        "v": 43558
+      },
+      {
+        "t": 1796741700000,
+        "o": 651.13,
+        "h": 651.58,
+        "l": 651.04,
+        "c": 651.1379,
+        "v": 56799
+      },
+      {
+        "t": 1796741760000,
+        "o": 651.09,
+        "h": 651.1999,
+        "l": 649.561,
+        "c": 649.6,
+        "v": 64983
+      },
+      {
+        "t": 1796741820000,
+        "o": 649.6,
+        "h": 649.7451,
+        "l": 648.97,
+        "c": 649.43,
+        "v": 62954
+      },
+      {
+        "t": 1796741880000,
+        "o": 649.45,
+        "h": 649.48,
+        "l": 648.04,
+        "c": 648.05,
+        "v": 84885
+      },
+      {
+        "t": 1796741940000,
+        "o": 648.01,
+        "h": 648.23,
+        "l": 647.45,
+        "c": 647.45,
+        "v": 99577
+      },
+      {
+        "t": 1796742000000,
+        "o": 647.46,
+        "h": 648.46,
+        "l": 647.42,
+        "c": 647.9,
+        "v": 89339
+      },
+      {
+        "t": 1796742060000,
+        "o": 647.9,
+        "h": 648.2,
+        "l": 647.16,
+        "c": 647.22,
+        "v": 102372
+      },
+      {
+        "t": 1796742120000,
+        "o": 647.26,
+        "h": 647.53,
+        "l": 646.405,
+        "c": 646.755,
+        "v": 92227
+      },
+      {
+        "t": 1796742180000,
+        "o": 646.7,
+        "h": 647.0,
+        "l": 646.435,
+        "c": 646.88,
+        "v": 75742
+      },
+      {
+        "t": 1796742240000,
+        "o": 646.83,
+        "h": 647.55,
+        "l": 646.83,
+        "c": 647.275,
+        "v": 69351
+      },
+      {
+        "t": 1796742300000,
+        "o": 647.3368,
+        "h": 647.58,
+        "l": 646.97,
+        "c": 647.33,
+        "v": 54815
+      },
+      {
+        "t": 1796742360000,
+        "o": 647.39,
+        "h": 647.845,
+        "l": 647.29,
+        "c": 647.38,
+        "v": 42968
+      },
+      {
+        "t": 1796742420000,
+        "o": 647.395,
+        "h": 647.655,
+        "l": 646.88,
+        "c": 647.56,
+        "v": 39613
+      },
+      {
+        "t": 1796742480000,
+        "o": 647.58,
+        "h": 647.98,
+        "l": 647.4,
+        "c": 647.62,
+        "v": 49644
+      },
+      {
+        "t": 1796742540000,
+        "o": 647.5,
+        "h": 648.13,
+        "l": 647.49,
+        "c": 647.94,
+        "v": 45235
+      },
+      {
+        "t": 1796742600000,
+        "o": 647.89,
+        "h": 647.93,
+        "l": 647.35,
+        "c": 647.63,
+        "v": 54714
+      },
+      {
+        "t": 1796742660000,
+        "o": 647.69,
+        "h": 647.8,
+        "l": 647.05,
+        "c": 647.64,
+        "v": 53261
+      },
+      {
+        "t": 1796742720000,
+        "o": 647.71,
+        "h": 647.73,
+        "l": 647.08,
+        "c": 647.13,
+        "v": 40987
+      },
+      {
+        "t": 1796742780000,
+        "o": 647.21,
+        "h": 647.47,
+        "l": 646.59,
+        "c": 647.01,
+        "v": 46543
+      },
+      {
+        "t": 1796742840000,
+        "o": 647.06,
+        "h": 647.08,
+        "l": 646.49,
+        "c": 646.4991,
+        "v": 29186
+      },
+      {
+        "t": 1796742900000,
+        "o": 646.49,
+        "h": 646.59,
+        "l": 645.9192,
+        "c": 646.5484,
+        "v": 44877
+      },
+      {
+        "t": 1796742960000,
+        "o": 646.55,
+        "h": 647.61,
+        "l": 646.55,
+        "c": 647.28,
+        "v": 66906
+      },
+      {
+        "t": 1796743020000,
+        "o": 647.384,
+        "h": 647.768,
+        "l": 646.98,
+        "c": 647.67,
+        "v": 63865
+      },
+      {
+        "t": 1796743080000,
+        "o": 647.78,
+        "h": 647.8685,
+        "l": 647.280551,
+        "c": 647.86,
+        "v": 35873
+      },
+      {
+        "t": 1796743140000,
+        "o": 647.84,
+        "h": 648.5,
+        "l": 647.68,
+        "c": 648.02,
+        "v": 55585
+      },
+      {
+        "t": 1796743200000,
+        "o": 648.09,
+        "h": 648.29,
+        "l": 647.93,
+        "c": 647.97,
+        "v": 40035
+      },
+      {
+        "t": 1796743260000,
+        "o": 647.9,
+        "h": 647.91,
+        "l": 646.93,
+        "c": 647.0,
+        "v": 54289
+      },
+      {
+        "t": 1796743320000,
+        "o": 646.94,
+        "h": 647.31,
+        "l": 646.8,
+        "c": 646.92,
+        "v": 45192
+      },
+      {
+        "t": 1796743380000,
+        "o": 646.85,
+        "h": 647.08,
+        "l": 646.5,
+        "c": 646.58,
+        "v": 38337
+      },
+      {
+        "t": 1796743440000,
+        "o": 646.68,
+        "h": 647.62,
+        "l": 646.55,
+        "c": 647.19,
+        "v": 38505
+      },
+      {
+        "t": 1796743500000,
+        "o": 647.3,
+        "h": 647.8,
+        "l": 647.19,
+        "c": 647.416,
+        "v": 42326
+      },
+      {
+        "t": 1796743560000,
+        "o": 647.39,
+        "h": 647.72,
+        "l": 647.07,
+        "c": 647.18,
+        "v": 36039
+      },
+      {
+        "t": 1796743620000,
+        "o": 647.16,
+        "h": 647.25,
+        "l": 646.68,
+        "c": 647.12,
+        "v": 38030
+      },
+      {
+        "t": 1796743680000,
+        "o": 647.1477,
+        "h": 647.42,
+        "l": 646.94,
+        "c": 647.32,
+        "v": 22173
+      },
+      {
+        "t": 1796743740000,
+        "o": 647.38,
+        "h": 647.49,
+        "l": 646.74,
+        "c": 646.75,
+        "v": 29447
+      },
+      {
+        "t": 1796743800000,
+        "o": 646.97,
+        "h": 647.5905,
+        "l": 646.89,
+        "c": 647.39,
+        "v": 34162
+      },
+      {
+        "t": 1796743860000,
+        "o": 647.445,
+        "h": 647.445,
+        "l": 646.84,
+        "c": 647.1807,
+        "v": 43495
+      },
+      {
+        "t": 1796743920000,
+        "o": 647.18,
+        "h": 647.51,
+        "l": 647.08,
+        "c": 647.3,
+        "v": 35862
+      },
+      {
+        "t": 1796743980000,
+        "o": 647.28,
+        "h": 647.56,
+        "l": 647.15,
+        "c": 647.32,
+        "v": 57631
+      },
+      {
+        "t": 1796744040000,
+        "o": 647.3001,
+        "h": 647.445,
+        "l": 646.76,
+        "c": 647.03,
+        "v": 33438
+      },
+      {
+        "t": 1796744100000,
+        "o": 647.0,
+        "h": 647.07,
+        "l": 646.5,
+        "c": 646.5,
+        "v": 51087
+      },
+      {
+        "t": 1796744160000,
+        "o": 646.59,
+        "h": 646.59,
+        "l": 645.645,
+        "c": 645.86,
+        "v": 71173
+      },
+      {
+        "t": 1796744220000,
+        "o": 645.9,
+        "h": 646.3197,
+        "l": 645.9,
+        "c": 646.2687,
+        "v": 35696
+      },
+      {
+        "t": 1796744280000,
+        "o": 646.32,
+        "h": 646.75,
+        "l": 645.901,
+        "c": 646.3424,
+        "v": 33160
+      },
+      {
+        "t": 1796744340000,
+        "o": 646.25,
+        "h": 646.315,
+        "l": 645.79,
+        "c": 646.0701,
+        "v": 43859
+      },
+      {
+        "t": 1796744400000,
+        "o": 646.11,
+        "h": 646.33,
+        "l": 645.63,
+        "c": 645.88,
+        "v": 49986
+      },
+      {
+        "t": 1796744460000,
+        "o": 645.88,
+        "h": 646.0195,
+        "l": 644.81,
+        "c": 644.84,
+        "v": 63534
+      },
+      {
+        "t": 1796744520000,
+        "o": 644.88,
+        "h": 644.985,
+        "l": 644.285,
+        "c": 644.64,
+        "v": 114299
+      },
+      {
+        "t": 1796744580000,
+        "o": 644.65,
+        "h": 645.275,
+        "l": 644.28,
+        "c": 645.1993,
+        "v": 47540
+      },
+      {
+        "t": 1796744640000,
+        "o": 645.24,
+        "h": 645.785,
+        "l": 645.07,
+        "c": 645.14,
+        "v": 83379
+      },
+      {
+        "t": 1796744700000,
+        "o": 645.15,
+        "h": 645.39,
+        "l": 644.51,
+        "c": 645.39,
+        "v": 93804
+      },
+      {
+        "t": 1796744760000,
+        "o": 645.34,
+        "h": 645.73,
+        "l": 645.02,
+        "c": 645.23,
+        "v": 65913
+      },
+      {
+        "t": 1796744820000,
+        "o": 645.29,
+        "h": 646.27,
+        "l": 645.19,
+        "c": 646.1899,
+        "v": 60626
+      },
+      {
+        "t": 1796744880000,
+        "o": 646.13,
+        "h": 646.64,
+        "l": 646.08,
+        "c": 646.22,
+        "v": 77914
+      },
+      {
+        "t": 1796744940000,
+        "o": 646.2214,
+        "h": 646.38,
+        "l": 645.9,
+        "c": 646.14,
+        "v": 60922
+      },
+      {
+        "t": 1796745000000,
+        "o": 646.1,
+        "h": 646.12,
+        "l": 645.71,
+        "c": 645.931881,
+        "v": 34681
+      },
+      {
+        "t": 1796745060000,
+        "o": 645.9602,
+        "h": 646.4,
+        "l": 645.82,
+        "c": 646.0963,
+        "v": 43273
+      },
+      {
+        "t": 1796745120000,
+        "o": 646.12,
+        "h": 646.5246,
+        "l": 646.12,
+        "c": 646.31,
+        "v": 25504
+      },
+      {
+        "t": 1796745180000,
+        "o": 646.34,
+        "h": 647.09,
+        "l": 646.3,
+        "c": 646.68,
+        "v": 40951
+      },
+      {
+        "t": 1796745240000,
+        "o": 646.74,
+        "h": 646.9599,
+        "l": 646.26,
+        "c": 646.35,
+        "v": 31155
+      },
+      {
+        "t": 1796745300000,
+        "o": 646.39,
+        "h": 646.695,
+        "l": 645.976,
+        "c": 646.3,
+        "v": 29089
+      },
+      {
+        "t": 1796745360000,
+        "o": 646.21,
+        "h": 646.33,
+        "l": 645.75,
+        "c": 645.7705,
+        "v": 15501
+      },
+      {
+        "t": 1796745420000,
+        "o": 645.76,
+        "h": 645.88,
+        "l": 645.46,
+        "c": 645.48,
+        "v": 32715
+      },
+      {
+        "t": 1796745480000,
+        "o": 645.48,
+        "h": 645.5,
+        "l": 645.12,
+        "c": 645.29,
+        "v": 26743
+      },
+      {
+        "t": 1796745540000,
+        "o": 645.34,
+        "h": 645.4,
+        "l": 644.83,
+        "c": 644.8378,
+        "v": 21766
+      },
+      {
+        "t": 1796745600000,
+        "o": 644.77,
+        "h": 645.15,
+        "l": 644.59,
+        "c": 644.72,
+        "v": 51207
+      },
+      {
+        "t": 1796745660000,
+        "o": 644.82,
+        "h": 645.09,
+        "l": 644.61,
+        "c": 644.62,
+        "v": 33470
+      },
+      {
+        "t": 1796745720000,
+        "o": 644.74,
+        "h": 644.92,
+        "l": 644.56,
+        "c": 644.69,
+        "v": 60806
+      },
+      {
+        "t": 1796745780000,
+        "o": 644.65,
+        "h": 644.88,
+        "l": 644.4106,
+        "c": 644.7,
+        "v": 28142
+      },
+      {
+        "t": 1796745840000,
+        "o": 644.65,
+        "h": 644.65,
+        "l": 643.972,
+        "c": 644.23,
+        "v": 75543
+      },
+      {
+        "t": 1796745900000,
+        "o": 644.29,
+        "h": 644.67,
+        "l": 644.16,
+        "c": 644.23,
+        "v": 34852
+      },
+      {
+        "t": 1796745960000,
+        "o": 644.18,
+        "h": 645.15,
+        "l": 644.0737,
+        "c": 645.12,
+        "v": 80135
+      },
+      {
+        "t": 1796746020000,
+        "o": 645.16,
+        "h": 645.5299,
+        "l": 645.11,
+        "c": 645.45,
+        "v": 39165
+      },
+      {
+        "t": 1796746080000,
+        "o": 645.43,
+        "h": 645.565,
+        "l": 645.1601,
+        "c": 645.3,
+        "v": 20904
+      },
+      {
+        "t": 1796746140000,
+        "o": 645.38,
+        "h": 645.43,
+        "l": 645.0,
+        "c": 645.3794,
+        "v": 29341
+      },
+      {
+        "t": 1796746200000,
+        "o": 645.36,
+        "h": 645.36,
+        "l": 644.83,
+        "c": 644.87,
+        "v": 38903
+      },
+      {
+        "t": 1796746260000,
+        "o": 644.81,
+        "h": 644.95,
+        "l": 644.62,
+        "c": 644.69,
+        "v": 32532
+      },
+      {
+        "t": 1796746320000,
+        "o": 644.6855,
+        "h": 645.2,
+        "l": 644.61,
+        "c": 644.9801,
+        "v": 26573
+      },
+      {
+        "t": 1796746380000,
+        "o": 644.855,
+        "h": 645.02,
+        "l": 644.48,
+        "c": 644.86,
+        "v": 26195
+      },
+      {
+        "t": 1796746440000,
+        "o": 644.895,
+        "h": 645.299,
+        "l": 644.6,
+        "c": 645.2501,
+        "v": 32102
+      },
+      {
+        "t": 1796746500000,
+        "o": 645.17,
+        "h": 645.27,
+        "l": 644.66,
+        "c": 644.73,
+        "v": 26728
+      },
+      {
+        "t": 1796746560000,
+        "o": 644.72,
+        "h": 644.95,
+        "l": 644.525,
+        "c": 644.7,
+        "v": 33652
+      },
+      {
+        "t": 1796746620000,
+        "o": 644.7,
+        "h": 645.18,
+        "l": 644.63,
+        "c": 645.03,
+        "v": 40442
+      },
+      {
+        "t": 1796746680000,
+        "o": 645.1,
+        "h": 645.2799,
+        "l": 644.83,
+        "c": 645.205,
+        "v": 19147
+      },
+      {
+        "t": 1796746740000,
+        "o": 645.29,
+        "h": 645.35,
+        "l": 644.79,
+        "c": 644.95,
+        "v": 24911
+      },
+      {
+        "t": 1796746800000,
+        "o": 644.88,
+        "h": 645.2,
+        "l": 644.39,
+        "c": 644.4591,
+        "v": 22614
+      },
+      {
+        "t": 1796746860000,
+        "o": 644.476,
+        "h": 644.92,
+        "l": 644.43,
+        "c": 644.88,
+        "v": 40620
+      },
+      {
+        "t": 1796746920000,
+        "o": 644.9,
+        "h": 645.38,
+        "l": 644.805,
+        "c": 645.0,
+        "v": 39747
+      },
+      {
+        "t": 1796746980000,
+        "o": 644.945,
+        "h": 645.25,
+        "l": 644.945,
+        "c": 645.14,
+        "v": 25407
+      },
+      {
+        "t": 1796747040000,
+        "o": 645.06,
+        "h": 645.21,
+        "l": 644.91,
+        "c": 644.91,
+        "v": 16294
+      },
+      {
+        "t": 1796747100000,
+        "o": 644.88,
+        "h": 645.26,
+        "l": 644.78,
+        "c": 644.83,
+        "v": 21720
+      },
+      {
+        "t": 1796747160000,
+        "o": 644.775,
+        "h": 645.16,
+        "l": 644.63,
+        "c": 644.875,
+        "v": 17421
+      },
+      {
+        "t": 1796747220000,
+        "o": 644.9,
+        "h": 645.42,
+        "l": 644.86,
+        "c": 645.12,
+        "v": 48706
+      },
+      {
+        "t": 1796747280000,
+        "o": 645.1,
+        "h": 645.4,
+        "l": 644.88,
+        "c": 645.23,
+        "v": 49488
+      },
+      {
+        "t": 1796747340000,
+        "o": 645.29,
+        "h": 645.29,
+        "l": 644.81,
+        "c": 644.93,
+        "v": 37354
+      },
+      {
+        "t": 1796747400000,
+        "o": 644.91,
+        "h": 645.015054,
+        "l": 644.71,
+        "c": 644.76,
+        "v": 23413
+      },
+      {
+        "t": 1796747460000,
+        "o": 644.77,
+        "h": 644.88,
+        "l": 644.3687,
+        "c": 644.455,
+        "v": 19179
+      },
+      {
+        "t": 1796747520000,
+        "o": 644.4599,
+        "h": 644.6,
+        "l": 644.33,
+        "c": 644.4899,
+        "v": 17255
+      },
+      {
+        "t": 1796747580000,
+        "o": 644.499,
+        "h": 644.91,
+        "l": 644.42,
+        "c": 644.7,
+        "v": 45122
+      },
+      {
+        "t": 1796747640000,
+        "o": 644.63,
+        "h": 644.78,
+        "l": 644.37,
+        "c": 644.385,
+        "v": 14473
+      },
+      {
+        "t": 1796747700000,
+        "o": 644.35,
+        "h": 644.7576,
+        "l": 644.33,
+        "c": 644.705,
+        "v": 16521
+      },
+      {
+        "t": 1796747760000,
+        "o": 644.73,
+        "h": 645.17,
+        "l": 644.73,
+        "c": 644.915,
+        "v": 23714
+      },
+      {
+        "t": 1796747820000,
+        "o": 644.93,
+        "h": 645.13,
+        "l": 644.76,
+        "c": 645.13,
+        "v": 39296
+      },
+      {
+        "t": 1796747880000,
+        "o": 645.1199,
+        "h": 645.53,
+        "l": 644.9301,
+        "c": 645.46,
+        "v": 65404
+      },
+      {
+        "t": 1796747940000,
+        "o": 645.461,
+        "h": 645.64,
+        "l": 645.39,
+        "c": 645.4,
+        "v": 57710
+      },
+      {
+        "t": 1796748000000,
+        "o": 645.395,
+        "h": 645.69,
+        "l": 645.12,
+        "c": 645.68,
+        "v": 57949
+      },
+      {
+        "t": 1796748060000,
+        "o": 645.69,
+        "h": 645.875,
+        "l": 645.5,
+        "c": 645.53,
+        "v": 31054
+      },
+      {
+        "t": 1796748120000,
+        "o": 645.58,
+        "h": 645.82,
+        "l": 645.37,
+        "c": 645.816,
+        "v": 40472
+      },
+      {
+        "t": 1796748180000,
+        "o": 645.79,
+        "h": 645.79,
+        "l": 645.337,
+        "c": 645.43,
+        "v": 26057
+      },
+      {
+        "t": 1796748240000,
+        "o": 645.599,
+        "h": 646.0,
+        "l": 645.599,
+        "c": 645.86,
+        "v": 21614
+      },
+      {
+        "t": 1796748300000,
+        "o": 645.88,
+        "h": 645.91,
+        "l": 645.52,
+        "c": 645.6195,
+        "v": 19247
+      },
+      {
+        "t": 1796748360000,
+        "o": 645.635,
+        "h": 645.73,
+        "l": 645.3342,
+        "c": 645.34,
+        "v": 22322
+      },
+      {
+        "t": 1796748420000,
+        "o": 645.28,
+        "h": 645.28,
+        "l": 644.74,
+        "c": 645.195,
+        "v": 33158
+      },
+      {
+        "t": 1796748480000,
+        "o": 645.2,
+        "h": 645.3065,
+        "l": 645.02,
+        "c": 645.3,
+        "v": 10959
+      },
+      {
+        "t": 1796748540000,
+        "o": 645.38,
+        "h": 645.82,
+        "l": 645.38,
+        "c": 645.74,
+        "v": 19615
+      },
+      {
+        "t": 1796748600000,
+        "o": 645.69,
+        "h": 645.94,
+        "l": 645.6505,
+        "c": 645.79,
+        "v": 30032
+      },
+      {
+        "t": 1796748660000,
+        "o": 645.8178,
+        "h": 646.11,
+        "l": 645.775,
+        "c": 645.915,
+        "v": 17870
+      },
+      {
+        "t": 1796748720000,
+        "o": 645.96,
+        "h": 646.63,
+        "l": 645.94,
+        "c": 646.34,
+        "v": 27124
+      },
+      {
+        "t": 1796748780000,
+        "o": 646.3963,
+        "h": 646.75,
+        "l": 646.35,
+        "c": 646.75,
+        "v": 34775
+      },
+      {
+        "t": 1796748840000,
+        "o": 646.76,
+        "h": 647.29,
+        "l": 646.57,
+        "c": 647.115,
+        "v": 35387
+      },
+      {
+        "t": 1796748900000,
+        "o": 647.13,
+        "h": 647.23,
+        "l": 646.85,
+        "c": 646.87,
+        "v": 31482
+      },
+      {
+        "t": 1796748960000,
+        "o": 646.87,
+        "h": 646.87,
+        "l": 646.48,
+        "c": 646.8199,
+        "v": 42181
+      },
+      {
+        "t": 1796749020000,
+        "o": 646.79,
+        "h": 646.8567,
+        "l": 646.62,
+        "c": 646.83,
+        "v": 21051
+      },
+      {
+        "t": 1796749080000,
+        "o": 646.87,
+        "h": 646.88,
+        "l": 646.46,
+        "c": 646.49,
+        "v": 40771
+      },
+      {
+        "t": 1796749140000,
+        "o": 646.44,
+        "h": 646.56,
+        "l": 646.17,
+        "c": 646.46,
+        "v": 30909
+      },
+      {
+        "t": 1796749200000,
+        "o": 646.42,
+        "h": 647.36,
+        "l": 646.4,
+        "c": 647.04,
+        "v": 64112
+      },
+      {
+        "t": 1796749260000,
+        "o": 647.08,
+        "h": 647.69,
+        "l": 647.04,
+        "c": 647.64,
+        "v": 30631
+      },
+      {
+        "t": 1796749320000,
+        "o": 647.67,
+        "h": 647.67,
+        "l": 647.18,
+        "c": 647.18,
+        "v": 21880
+      },
+      {
+        "t": 1796749380000,
+        "o": 647.1901,
+        "h": 647.21,
+        "l": 646.745,
+        "c": 647.0,
+        "v": 22652
+      },
+      {
+        "t": 1796749440000,
+        "o": 646.99,
+        "h": 646.99,
+        "l": 646.67,
+        "c": 646.72,
+        "v": 20440
+      },
+      {
+        "t": 1796749500000,
+        "o": 646.68,
+        "h": 647.1195,
+        "l": 646.5634,
+        "c": 647.09,
+        "v": 26020
+      },
+      {
+        "t": 1796749560000,
+        "o": 647.07,
+        "h": 647.13,
+        "l": 646.58,
+        "c": 646.7,
+        "v": 45993
+      },
+      {
+        "t": 1796749620000,
+        "o": 646.68,
+        "h": 646.915,
+        "l": 646.5508,
+        "c": 646.7,
+        "v": 28530
+      },
+      {
+        "t": 1796749680000,
+        "o": 646.72,
+        "h": 646.96,
+        "l": 646.56,
+        "c": 646.62,
+        "v": 20528
+      },
+      {
+        "t": 1796749740000,
+        "o": 646.635,
+        "h": 646.82,
+        "l": 646.59,
+        "c": 646.64,
+        "v": 18409
+      },
+      {
+        "t": 1796749800000,
+        "o": 646.63,
+        "h": 647.065,
+        "l": 646.43,
+        "c": 646.99,
+        "v": 45124
+      },
+      {
+        "t": 1796749860000,
+        "o": 647.0,
+        "h": 647.19,
+        "l": 646.9537,
+        "c": 647.1542,
+        "v": 18407
+      },
+      {
+        "t": 1796749920000,
+        "o": 647.14,
+        "h": 647.14,
+        "l": 646.915,
+        "c": 647.03,
+        "v": 16582
+      },
+      {
+        "t": 1796749980000,
+        "o": 647.0,
+        "h": 647.065,
+        "l": 646.8153,
+        "c": 646.86,
+        "v": 11810
+      },
+      {
+        "t": 1796750040000,
+        "o": 646.82,
+        "h": 646.8863,
+        "l": 646.68,
+        "c": 646.8863,
+        "v": 14202
+      },
+      {
+        "t": 1796750100000,
+        "o": 646.91,
+        "h": 646.91,
+        "l": 646.34,
+        "c": 646.34,
+        "v": 12903
+      },
+      {
+        "t": 1796750160000,
+        "o": 646.27,
+        "h": 646.465,
+        "l": 646.22,
+        "c": 646.46,
+        "v": 30780
+      },
+      {
+        "t": 1796750220000,
+        "o": 646.46,
+        "h": 646.51,
+        "l": 646.23,
+        "c": 646.425,
+        "v": 13586
+      },
+      {
+        "t": 1796750280000,
+        "o": 646.505,
+        "h": 646.6491,
+        "l": 646.385,
+        "c": 646.6258,
+        "v": 13261
+      },
+      {
+        "t": 1796750340000,
+        "o": 646.61,
+        "h": 646.99,
+        "l": 646.61,
+        "c": 646.93,
+        "v": 13726
+      },
+      {
+        "t": 1796750400000,
+        "o": 646.92,
+        "h": 646.95,
+        "l": 646.615,
+        "c": 646.77,
+        "v": 10615
+      },
+      {
+        "t": 1796750460000,
+        "o": 646.825,
+        "h": 646.85,
+        "l": 646.5535,
+        "c": 646.79,
+        "v": 7028
+      },
+      {
+        "t": 1796750520000,
+        "o": 646.8,
+        "h": 647.03,
+        "l": 646.68,
+        "c": 646.71,
+        "v": 6453
+      },
+      {
+        "t": 1796750580000,
+        "o": 646.68,
+        "h": 647.2,
+        "l": 646.58,
+        "c": 647.075,
+        "v": 14485
+      },
+      {
+        "t": 1796750640000,
+        "o": 647.07,
+        "h": 647.37,
+        "l": 647.07,
+        "c": 647.2,
+        "v": 9716
+      },
+      {
+        "t": 1796750700000,
+        "o": 647.205,
+        "h": 647.205,
+        "l": 646.96,
+        "c": 646.96,
+        "v": 6371
       }
     ]
   },
