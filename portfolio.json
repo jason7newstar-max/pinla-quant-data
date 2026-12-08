@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-08T14:55:25.912394+00:00",
+  "as_of": "2026-12-08T15:10:43.599243+00:00",
   "market_open": true,
   "spy": {
     "symbol": "SPY",
-    "last": 723.93,
-    "bid": 723.9,
-    "ask": 723.94,
-    "volume": 2169176,
-    "mark": 723.9200000000001,
-    "change_pct": 0.5556095731529455,
+    "last": 725.37,
+    "bid": 725.4,
+    "ask": 725.44,
+    "volume": 3465373,
+    "mark": 725.4200000000001,
+    "change_pct": 0.7556290194880134,
     "close": 719.93
   },
   "qqq": {
     "symbol": "QQQ",
-    "last": 648.59,
-    "bid": 648.57,
-    "ask": 648.63,
-    "volume": 2983290,
-    "mark": 648.6,
-    "change_pct": 0.8474049196131551,
+    "last": 651.18,
+    "bid": 651.17,
+    "ask": 651.22,
+    "volume": 5150056,
+    "mark": 651.1949999999999,
+    "change_pct": 1.2501166153559045,
     "close": 643.14
   },
   "senate": {
@@ -435,30 +435,60 @@
     "match_far": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2509.0,
-      "open_position": null,
+      "cash": 2269.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 658.0,
+        "delta": 0.077,
+        "entry_price": 0.16,
+        "contracts": 15,
+        "total_cost": 240.0,
+        "underlying_at_open": 650.11,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:01:44.751823+00:00",
+        "peak_bid": 0.37,
+        "current_mid": 0.3,
+        "unrealized_pnl_dollar": 217.5,
+        "unrealized_pnl_pct": 0.906
+      },
       "closed_trades_total": 48,
       "closed_trades_today": 0,
       "wins": 14,
       "win_rate": 0.292,
-      "today_pnl": 0,
+      "today_pnl": 210.0,
       "cumulative_pnl": 509.0,
-      "portfolio_value": 2509.0,
-      "roi_pct": 0.2545
+      "portfolio_value": 2719.0,
+      "roi_pct": 0.3595
     },
     "match_near": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2539.0,
-      "open_position": null,
-      "closed_trades_total": 51,
-      "closed_trades_today": 0,
-      "wins": 19,
-      "win_rate": 0.373,
-      "today_pnl": 0,
-      "cumulative_pnl": 539.0,
-      "portfolio_value": 2539.0,
-      "roi_pct": 0.2695
+      "cash": 2542.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 655.0,
+        "delta": 0.278,
+        "entry_price": 0.99,
+        "contracts": 2,
+        "total_cost": 198.0,
+        "underlying_at_open": 651.18,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:08:09.527388+00:00",
+        "peak_bid": 1.04,
+        "current_mid": 0.89,
+        "unrealized_pnl_dollar": -21.0,
+        "unrealized_pnl_pct": -0.106
+      },
+      "closed_trades_total": 52,
+      "closed_trades_today": 1,
+      "wins": 20,
+      "win_rate": 0.385,
+      "today_pnl": 181.0,
+      "cumulative_pnl": 740.0,
+      "portfolio_value": 2720.0,
+      "roi_pct": 0.36
     },
     "match_trail10": {
       "name": null,
@@ -477,142 +507,280 @@
     "match_trail30": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2595.0,
-      "open_position": null,
-      "closed_trades_total": 51,
-      "closed_trades_today": 0,
+      "cash": 2377.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 653.0,
+        "delta": 0.278,
+        "entry_price": 1.06,
+        "contracts": 2,
+        "total_cost": 212.0,
+        "underlying_at_open": 651.73,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:06:10.388141+00:00",
+        "peak_bid": 1.84,
+        "current_mid": 1.58,
+        "unrealized_pnl_dollar": 103.0,
+        "unrealized_pnl_pct": 0.486
+      },
+      "closed_trades_total": 52,
+      "closed_trades_today": 1,
       "wins": 13,
-      "win_rate": 0.255,
-      "today_pnl": 0,
-      "cumulative_pnl": 595.0,
-      "portfolio_value": 2595.0,
-      "roi_pct": 0.2975
+      "win_rate": 0.25,
+      "today_pnl": 98.0,
+      "cumulative_pnl": 589.0,
+      "portfolio_value": 2693.0,
+      "roi_pct": 0.3465
     },
     "match_ride": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2213.0,
-      "open_position": null,
+      "cash": 2060.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 655.0,
+        "delta": 0.185,
+        "entry_price": 0.51,
+        "contracts": 3,
+        "total_cost": 153.0,
+        "underlying_at_open": 649.94,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:00:56.514681+00:00",
+        "peak_bid": 1.04,
+        "current_mid": 0.84,
+        "unrealized_pnl_dollar": 100.5,
+        "unrealized_pnl_pct": 0.657
+      },
       "closed_trades_total": 17,
       "closed_trades_today": 0,
       "wins": 3,
       "win_rate": 0.176,
-      "today_pnl": 0,
+      "today_pnl": 99.0,
       "cumulative_pnl": 213.0,
-      "portfolio_value": 2213.0,
-      "roi_pct": 0.1065
+      "portfolio_value": 2312.0,
+      "roi_pct": 0.156
     },
     "match_ridehalf": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2649.0,
-      "open_position": null,
+      "cash": 2457.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 655.0,
+        "delta": 0.185,
+        "entry_price": 0.48,
+        "contracts": 4,
+        "total_cost": 192.0,
+        "underlying_at_open": 649.93,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:01:01.174001+00:00",
+        "peak_bid": 1.04,
+        "current_mid": 0.81,
+        "unrealized_pnl_dollar": 134.0,
+        "unrealized_pnl_pct": 0.698
+      },
       "closed_trades_total": 23,
       "closed_trades_today": 0,
       "wins": 8,
       "win_rate": 0.348,
-      "today_pnl": 0,
+      "today_pnl": 132.0,
       "cumulative_pnl": 649.0,
-      "portfolio_value": 2649.0,
-      "roi_pct": 0.3245
+      "portfolio_value": 2781.0,
+      "roi_pct": 0.3905
     },
     "match_orb": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 1880.0,
-      "open_position": null,
+      "cash": 1720.0,
+      "open_position": {
+        "symbol": "SPY",
+        "side": "call",
+        "strike": 727.0,
+        "delta": 0.251,
+        "entry_price": 0.8,
+        "contracts": 2,
+        "total_cost": 160.0,
+        "underlying_at_open": 724.625,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:02:02.069948+00:00",
+        "peak_bid": 1.09,
+        "current_mid": 0.94,
+        "unrealized_pnl_dollar": 29.0,
+        "unrealized_pnl_pct": 0.181
+      },
       "closed_trades_total": 42,
       "closed_trades_today": 0,
       "wins": 15,
       "win_rate": 0.357,
-      "today_pnl": 0,
+      "today_pnl": 28.0,
       "cumulative_pnl": -120.0,
-      "portfolio_value": 1880.0,
-      "roi_pct": -0.06
+      "portfolio_value": 1908.0,
+      "roi_pct": -0.046
     },
     "match_filt": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 1946.0,
+      "cash": 2084.0,
       "open_position": null,
-      "closed_trades_total": 41,
-      "closed_trades_today": 0,
-      "wins": 13,
-      "win_rate": 0.317,
-      "today_pnl": 0,
-      "cumulative_pnl": -54.0,
-      "portfolio_value": 1946.0,
-      "roi_pct": -0.027
+      "closed_trades_total": 42,
+      "closed_trades_today": 1,
+      "wins": 14,
+      "win_rate": 0.333,
+      "today_pnl": 138.0,
+      "cumulative_pnl": 84.0,
+      "portfolio_value": 2084.0,
+      "roi_pct": 0.042
     },
     "match_ladder": {
       "name": null,
       "starting_capital": 2000.0,
       "cash": 1721.0,
-      "open_position": null,
-      "closed_trades_total": 37,
-      "closed_trades_today": 0,
-      "wins": 24,
-      "win_rate": 0.649,
-      "today_pnl": 0,
-      "cumulative_pnl": -279.0,
-      "portfolio_value": 1721.0,
-      "roi_pct": -0.1395
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 655.0,
+        "delta": 0.185,
+        "entry_price": 0.47,
+        "contracts": 5,
+        "total_cost": 235.0,
+        "underlying_at_open": 649.93,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:01:01.255834+00:00",
+        "peak_bid": 1.04,
+        "scaled": true,
+        "next_x": 3.0,
+        "current_mid": 0.81,
+        "unrealized_pnl_dollar": 167.5,
+        "unrealized_pnl_pct": 0.713
+      },
+      "closed_trades_total": 38,
+      "closed_trades_today": 1,
+      "wins": 25,
+      "win_rate": 0.658,
+      "today_pnl": 405.0,
+      "cumulative_pnl": -44.0,
+      "portfolio_value": 2126.0,
+      "roi_pct": 0.063
     },
     "match_runner": {
       "name": null,
       "starting_capital": 2000.0,
       "cash": 1865.0,
-      "open_position": null,
-      "closed_trades_total": 41,
-      "closed_trades_today": 0,
-      "wins": 19,
-      "win_rate": 0.463,
-      "today_pnl": 0,
-      "cumulative_pnl": -135.0,
-      "portfolio_value": 1865.0,
-      "roi_pct": -0.0675
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 654.0,
+        "delta": 0.238,
+        "entry_price": 0.66,
+        "contracts": 1,
+        "total_cost": 66.0,
+        "underlying_at_open": 649.91,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:01:03.080002+00:00",
+        "peak_bid": 1.42,
+        "scaled": true,
+        "current_mid": 1.12,
+        "unrealized_pnl_dollar": 46.0,
+        "unrealized_pnl_pct": 0.697
+      },
+      "closed_trades_total": 42,
+      "closed_trades_today": 1,
+      "wins": 20,
+      "win_rate": 0.476,
+      "today_pnl": 112.0,
+      "cumulative_pnl": -69.0,
+      "portfolio_value": 1977.0,
+      "roi_pct": -0.0115
     },
     "match_early": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2008.0,
-      "open_position": null,
-      "closed_trades_total": 14,
-      "closed_trades_today": 0,
-      "wins": 5,
-      "win_rate": 0.357,
-      "today_pnl": 0,
-      "cumulative_pnl": 8.0,
-      "portfolio_value": 2008.0,
-      "roi_pct": 0.004
+      "cash": 1944.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 655.0,
+        "delta": 0.278,
+        "entry_price": 0.99,
+        "contracts": 2,
+        "total_cost": 198.0,
+        "underlying_at_open": 651.18,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:08:09.793665+00:00",
+        "peak_bid": 1.04,
+        "current_mid": 0.8,
+        "unrealized_pnl_dollar": -38.0,
+        "unrealized_pnl_pct": -0.192
+      },
+      "closed_trades_total": 15,
+      "closed_trades_today": 1,
+      "wins": 6,
+      "win_rate": 0.4,
+      "today_pnl": 96.0,
+      "cumulative_pnl": 142.0,
+      "portfolio_value": 2104.0,
+      "roi_pct": 0.052
     },
     "match_cut230": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2139.0,
-      "open_position": null,
-      "closed_trades_total": 30,
-      "closed_trades_today": 0,
-      "wins": 11,
-      "win_rate": 0.367,
-      "today_pnl": 0,
-      "cumulative_pnl": 139.0,
-      "portfolio_value": 2139.0,
-      "roi_pct": 0.0695
+      "cash": 2136.0,
+      "open_position": {
+        "symbol": "SPY",
+        "side": "call",
+        "strike": 728.0,
+        "delta": 0.234,
+        "entry_price": 0.69,
+        "contracts": 3,
+        "total_cost": 207.0,
+        "underlying_at_open": 725.78,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:09:08.881694+00:00",
+        "peak_bid": 0.7,
+        "current_mid": 0.65,
+        "unrealized_pnl_dollar": -12.0,
+        "unrealized_pnl_pct": -0.058
+      },
+      "closed_trades_total": 31,
+      "closed_trades_today": 1,
+      "wins": 12,
+      "win_rate": 0.387,
+      "today_pnl": 192.0,
+      "cumulative_pnl": 343.0,
+      "portfolio_value": 2331.0,
+      "roi_pct": 0.1655
     },
     "match_be30": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 1916.0,
-      "open_position": null,
-      "closed_trades_total": 30,
-      "closed_trades_today": 0,
+      "cash": 1807.0,
+      "open_position": {
+        "symbol": "QQQ",
+        "side": "call",
+        "strike": 653.0,
+        "delta": 0.278,
+        "entry_price": 1.07,
+        "contracts": 1,
+        "total_cost": 107.0,
+        "underlying_at_open": 651.865,
+        "expiration": "2026-12-08",
+        "open_ts": "2026-12-08T15:06:04.136812+00:00",
+        "peak_bid": 1.84,
+        "current_mid": 1.44,
+        "unrealized_pnl_dollar": 36.5,
+        "unrealized_pnl_pct": 0.341
+      },
+      "closed_trades_total": 31,
+      "closed_trades_today": 1,
       "wins": 7,
-      "win_rate": 0.233,
-      "today_pnl": 0,
-      "cumulative_pnl": -84.0,
-      "portfolio_value": 1916.0,
-      "roi_pct": -0.042
+      "win_rate": 0.226,
+      "today_pnl": 35.0,
+      "cumulative_pnl": -86.0,
+      "portfolio_value": 1951.0,
+      "roi_pct": -0.0245
     },
     "lottery": {
       "name": null,
@@ -862,23 +1030,23 @@
   "leaderboard": [
     {
       "name": "match_ridehalf",
-      "roi_pct": 0.3245,
-      "portfolio_value": 2649.0
-    },
-    {
-      "name": "match_trail30",
-      "roi_pct": 0.2975,
-      "portfolio_value": 2595.0
+      "roi_pct": 0.3905,
+      "portfolio_value": 2781.0
     },
     {
       "name": "match_near",
-      "roi_pct": 0.2695,
-      "portfolio_value": 2539.0
+      "roi_pct": 0.36,
+      "portfolio_value": 2720.0
     },
     {
       "name": "match_far",
-      "roi_pct": 0.2545,
-      "portfolio_value": 2509.0
+      "roi_pct": 0.3595,
+      "portfolio_value": 2719.0
+    },
+    {
+      "name": "match_trail30",
+      "roi_pct": 0.3465,
+      "portfolio_value": 2693.0
     },
     {
       "name": "match_trail10",
@@ -886,9 +1054,14 @@
       "portfolio_value": 2348.0
     },
     {
+      "name": "match_cut230",
+      "roi_pct": 0.1655,
+      "portfolio_value": 2331.0
+    },
+    {
       "name": "match_ride",
-      "roi_pct": 0.1065,
-      "portfolio_value": 2213.0
+      "roi_pct": 0.156,
+      "portfolio_value": 2312.0
     },
     {
       "name": "bearcall_spy",
@@ -896,19 +1069,24 @@
       "portfolio_value": 6794.0
     },
     {
-      "name": "match_cut230",
-      "roi_pct": 0.0695,
-      "portfolio_value": 2139.0
+      "name": "match_ladder",
+      "roi_pct": 0.063,
+      "portfolio_value": 2126.0
+    },
+    {
+      "name": "match_early",
+      "roi_pct": 0.052,
+      "portfolio_value": 2104.0
+    },
+    {
+      "name": "match_filt",
+      "roi_pct": 0.042,
+      "portfolio_value": 2084.0
     },
     {
       "name": "butterfly_qqq",
       "roi_pct": 0.0148,
       "portfolio_value": 6342.5
-    },
-    {
-      "name": "match_early",
-      "roi_pct": 0.004,
-      "portfolio_value": 2008.0
     },
     {
       "name": "lottery",
@@ -961,6 +1139,11 @@
       "portfolio_value": 6194.0
     },
     {
+      "name": "match_runner",
+      "roi_pct": -0.0115,
+      "portfolio_value": 1977.0
+    },
+    {
       "name": "bwb_agy",
       "roi_pct": -0.0187,
       "portfolio_value": 6133.0
@@ -976,9 +1159,9 @@
       "portfolio_value": 6107.0
     },
     {
-      "name": "match_filt",
-      "roi_pct": -0.027,
-      "portfolio_value": 1946.0
+      "name": "match_be30",
+      "roi_pct": -0.0245,
+      "portfolio_value": 1951.0
     },
     {
       "name": "bearcall_qqq",
@@ -986,533 +1169,530 @@
       "portfolio_value": 6026.0
     },
     {
-      "name": "match_be30",
-      "roi_pct": -0.042,
-      "portfolio_value": 1916.0
-    },
-    {
       "name": "match_orb",
-      "roi_pct": -0.06,
-      "portfolio_value": 1880.0
-    },
-    {
-      "name": "match_runner",
-      "roi_pct": -0.0675,
-      "portfolio_value": 1865.0
-    },
-    {
-      "name": "match_ladder",
-      "roi_pct": -0.1395,
-      "portfolio_value": 1721.0
+      "roi_pct": -0.046,
+      "portfolio_value": 1908.0
     }
   ],
   "events": [
     {
-      "action": "close",
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.81,
+      "ask": 0.82,
+      "pnl_pct": -0.182,
+      "reason": "holding -18%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:10:15.141331+00:00",
+      "_strategy": "match_early"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.81,
+      "ask": 0.82,
+      "pnl_pct": -0.182,
+      "reason": "holding -18%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:10:15.140965+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.48,
+      "ask": 1.49,
+      "pnl_pct": 0.396,
+      "reason": "holding +40%",
+      "peak_bid": 1.84,
+      "ts": "2026-12-08T15:10:14.141856+00:00",
+      "_strategy": "match_trail30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.62,
+      "ask": 0.63,
+      "pnl_pct": -0.101,
+      "reason": "holding -10%",
+      "peak_bid": 0.7,
+      "ts": "2026-12-08T15:10:11.142552+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.18,
+      "ask": 1.19,
+      "pnl_pct": 0.788,
+      "reason": "holding +79%",
+      "peak_bid": 1.42,
+      "ts": "2026-12-08T15:10:11.141662+00:00",
+      "_strategy": "match_runner"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.95,
+      "ask": 0.96,
+      "pnl_pct": 0.187,
+      "reason": "holding +19%",
+      "peak_bid": 1.09,
+      "ts": "2026-12-08T15:10:10.141423+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.88,
+      "ask": 0.89,
+      "pnl_pct": 0.872,
+      "reason": "holding +87%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:10:10.140825+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.88,
+      "ask": 0.89,
+      "pnl_pct": 0.833,
+      "reason": "holding +83%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:10:10.140468+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.6,
+      "ask": 1.62,
+      "pnl_pct": 0.495,
+      "reason": "holding +50%",
+      "peak_bid": 1.84,
+      "ts": "2026-12-08T15:10:10.139813+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.88,
+      "ask": 0.89,
+      "pnl_pct": 0.725,
+      "reason": "holding +73%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:10:07.153421+00:00",
+      "_strategy": "match_ride"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.34,
+      "ask": 0.35,
+      "pnl_pct": 1.125,
+      "reason": "holding +112%",
+      "peak_bid": 0.37,
+      "ts": "2026-12-08T15:09:53.151405+00:00",
+      "_strategy": "match_far"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.89,
+      "ask": 0.9,
+      "pnl_pct": -0.101,
+      "reason": "holding -10%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:09:14.156216+00:00",
+      "_strategy": "match_early"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.89,
+      "ask": 0.9,
+      "pnl_pct": -0.101,
+      "reason": "holding -10%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:09:14.155789+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.59,
+      "ask": 1.6,
+      "pnl_pct": 0.5,
+      "reason": "holding +50%",
+      "peak_bid": 1.84,
+      "ts": "2026-12-08T15:09:13.648666+00:00",
+      "_strategy": "match_trail30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.68,
+      "ask": 0.69,
+      "pnl_pct": -0.014,
+      "reason": "holding -1%",
+      "peak_bid": 0.69,
+      "ts": "2026-12-08T15:09:11.084738+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.17,
+      "ask": 1.19,
+      "pnl_pct": 0.773,
+      "reason": "holding +77%",
+      "peak_bid": 1.42,
+      "ts": "2026-12-08T15:09:11.065295+00:00",
+      "_strategy": "match_runner"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.83,
+      "ask": 0.85,
+      "pnl_pct": 0.766,
+      "reason": "holding +77%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:09:10.054657+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.83,
+      "ask": 0.85,
+      "pnl_pct": 0.729,
+      "reason": "holding +73%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:09:10.053913+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.04,
+      "ask": 1.05,
+      "pnl_pct": 0.3,
+      "reason": "holding +30%",
+      "peak_bid": 1.09,
+      "ts": "2026-12-08T15:09:09.146480+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.56,
+      "ask": 1.58,
+      "pnl_pct": 0.458,
+      "reason": "holding +46%",
+      "peak_bid": 1.84,
+      "ts": "2026-12-08T15:09:09.145848+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "open",
       "symbol": "SPY",
-      "side": "put",
-      "strike": 716.0,
-      "delta": -0.166,
-      "entry_price": 0.51,
+      "side": "call",
+      "strike": 728.0,
+      "delta": 0.234,
+      "entry_price": 0.69,
       "contracts": 3,
-      "total_cost": 153.0,
-      "underlying_at_open": 723.99,
-      "expiration": "2026-12-07",
-      "open_ts": "2026-12-07T15:00:58.430211+00:00",
-      "peak_bid": 0.52,
-      "close_price": 0.01,
-      "close_proceeds": 3.0,
-      "pnl_dollar": -150.0,
-      "pnl_pct": -0.98,
-      "close_reason": "EOD close at bid",
-      "close_ts": "2026-12-07T20:57:33.468585+00:00",
-      "ts": "2026-12-07T20:57:33.469063+00:00",
+      "total_cost": 207.0,
+      "underlying_at_open": 725.78,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:09:08.881694+00:00",
+      "ts": "2026-12-08T15:09:08.882458+00:00",
+      "_strategy": "match_cut230"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.88,
+      "ask": 0.89,
+      "pnl_pct": 0.725,
+      "reason": "holding +73%",
+      "peak_bid": 1.04,
+      "ts": "2026-12-08T15:09:07.052457+00:00",
       "_strategy": "match_ride"
     },
     {
       "action": "monitor",
+      "src": "stream",
       "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.98,
-      "reason": "holding -98%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:57:33.468326+00:00",
+      "exit_price": 0.32,
+      "ask": 0.33,
+      "pnl_pct": 1.0,
+      "reason": "holding +100%",
+      "peak_bid": 0.37,
+      "ts": "2026-12-08T15:08:53.052627+00:00",
+      "_strategy": "match_far"
+    },
+    {
+      "action": "close",
+      "symbol": "QQQ",
+      "side": "call",
+      "strike": 654.0,
+      "delta": 0.238,
+      "entry_price": 0.69,
+      "contracts": 2,
+      "total_cost": 138.0,
+      "underlying_at_open": 650.211,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:47.822225+00:00",
+      "peak_bid": 1.38,
+      "close_price": 1.38,
+      "close_proceeds": 276.0,
+      "pnl_dollar": 138.0,
+      "pnl_pct": 1.0,
+      "close_reason": "TP +100%",
+      "close_ts": "2026-12-08T15:08:15.185481+00:00",
+      "ts": "2026-12-08T15:08:15.186388+00:00",
+      "_strategy": "match_filt"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": true,
+      "exit_price": 1.38,
+      "ask": 1.39,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%",
+      "peak_bid": 1.38,
+      "ts": "2026-12-08T15:08:15.185336+00:00",
+      "_strategy": "match_filt"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.74,
+      "ask": 1.76,
+      "pnl_pct": 0.642,
+      "reason": "holding +64%",
+      "peak_bid": 1.79,
+      "ts": "2026-12-08T15:08:13.060573+00:00",
+      "_strategy": "match_trail30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.98,
+      "ask": 0.99,
+      "pnl_pct": -0.01,
+      "reason": "holding -1%",
+      "peak_bid": 0.99,
+      "ts": "2026-12-08T15:08:13.059275+00:00",
+      "_strategy": "match_early"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.98,
+      "ask": 0.99,
+      "pnl_pct": -0.01,
+      "reason": "holding -1%",
+      "peak_bid": 0.99,
+      "ts": "2026-12-08T15:08:13.058764+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "open",
+      "symbol": "QQQ",
+      "side": "call",
+      "strike": 655.0,
+      "delta": 0.278,
+      "entry_price": 0.99,
+      "contracts": 2,
+      "total_cost": 198.0,
+      "underlying_at_open": 651.18,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:08:09.793665+00:00",
+      "ts": "2026-12-08T15:08:09.794192+00:00",
+      "_strategy": "match_early"
+    },
+    {
+      "action": "open",
+      "symbol": "QQQ",
+      "side": "call",
+      "strike": 655.0,
+      "delta": 0.278,
+      "entry_price": 0.99,
+      "contracts": 2,
+      "total_cost": 198.0,
+      "underlying_at_open": 651.18,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:08:09.527388+00:00",
+      "ts": "2026-12-08T15:08:09.528343+00:00",
+      "_strategy": "match_near"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.33,
+      "ask": 1.34,
+      "pnl_pct": 1.015,
+      "reason": "holding +102%",
+      "peak_bid": 1.36,
+      "ts": "2026-12-08T15:08:09.238833+00:00",
+      "_strategy": "match_runner"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.98,
+      "ask": 0.99,
+      "pnl_pct": 1.085,
+      "reason": "holding +109%",
+      "peak_bid": 1.01,
+      "ts": "2026-12-08T15:08:09.138269+00:00",
+      "_strategy": "match_ladder"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.98,
+      "ask": 0.99,
+      "pnl_pct": 1.042,
+      "reason": "holding +104%",
+      "peak_bid": 1.01,
+      "ts": "2026-12-08T15:08:09.137377+00:00",
+      "_strategy": "match_ridehalf"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.06,
+      "ask": 1.07,
+      "pnl_pct": 0.325,
+      "reason": "holding +32%",
+      "peak_bid": 1.09,
+      "ts": "2026-12-08T15:08:07.175110+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 1.71,
+      "ask": 1.72,
+      "pnl_pct": 0.598,
+      "reason": "holding +60%",
+      "peak_bid": 1.79,
+      "ts": "2026-12-08T15:08:07.174006+00:00",
+      "_strategy": "match_be30"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.95,
+      "ask": 0.97,
+      "pnl_pct": 0.863,
+      "reason": "holding +86%",
+      "peak_bid": 1.01,
+      "ts": "2026-12-08T15:08:06.126205+00:00",
       "_strategy": "match_ride"
     },
     {
       "action": "close",
-      "symbol": "SPY",
-      "side": "put",
-      "strike": 716.0,
-      "delta": -0.166,
-      "entry_price": 0.55,
-      "contracts": 9,
-      "total_cost": 495.0,
-      "underlying_at_open": 723.83,
-      "expiration": "2026-12-07",
-      "open_ts": "2026-12-07T15:00:43.622847+00:00",
-      "peak_bid": 0.55,
-      "close_price": 0.01,
-      "close_proceeds": 9.0,
-      "pnl_dollar": -486.0,
-      "pnl_pct": -0.982,
-      "close_reason": "EOD close at bid",
-      "close_ts": "2026-12-07T20:57:23.770320+00:00",
-      "ts": "2026-12-07T20:57:23.771010+00:00",
-      "_strategy": "match_ladder"
+      "symbol": "QQQ",
+      "side": "call",
+      "strike": 654.0,
+      "delta": 0.238,
+      "entry_price": 0.68,
+      "contracts": 3,
+      "total_cost": 204.0,
+      "underlying_at_open": 649.88,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:01.144532+00:00",
+      "peak_bid": 1.36,
+      "close_price": 1.36,
+      "close_proceeds": 408.0,
+      "pnl_dollar": 204.0,
+      "pnl_pct": 1.0,
+      "close_reason": "TP +100%",
+      "close_ts": "2026-12-08T15:08:02.151387+00:00",
+      "ts": "2026-12-08T15:08:02.152710+00:00",
+      "_strategy": "match_cut230"
     },
     {
       "action": "monitor",
-      "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.982,
-      "reason": "holding -98%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:57:23.768881+00:00",
-      "_strategy": "match_ladder"
+      "src": "stream",
+      "close": true,
+      "exit_price": 1.36,
+      "ask": 1.37,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%",
+      "peak_bid": 1.36,
+      "ts": "2026-12-08T15:08:02.151157+00:00",
+      "_strategy": "match_cut230"
     },
     {
       "action": "close",
-      "symbol": "SPY",
-      "side": "put",
-      "strike": 716.0,
-      "delta": -0.166,
-      "entry_price": 0.5,
-      "contracts": 4,
-      "total_cost": 200.0,
-      "underlying_at_open": 724.02,
-      "expiration": "2026-12-07",
-      "open_ts": "2026-12-07T15:00:38.145728+00:00",
-      "peak_bid": 0.55,
-      "close_price": 0.01,
-      "close_proceeds": 4.0,
-      "pnl_dollar": -196.0,
-      "pnl_pct": -0.98,
-      "close_reason": "EOD close at bid",
-      "close_ts": "2026-12-07T20:57:17.743547+00:00",
-      "ts": "2026-12-07T20:57:17.745055+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.98,
-      "reason": "holding -98%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:57:17.742980+00:00",
-      "_strategy": "match_ridehalf"
+      "symbol": "QQQ",
+      "side": "call",
+      "strike": 654.0,
+      "delta": 0.238,
+      "entry_price": 0.67,
+      "contracts": 2,
+      "total_cost": 134.0,
+      "underlying_at_open": 649.91,
+      "expiration": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:02.268164+00:00",
+      "peak_bid": 1.34,
+      "close_price": 1.34,
+      "close_proceeds": 268.0,
+      "pnl_dollar": 134.0,
+      "pnl_pct": 1.0,
+      "close_reason": "TP +100%",
+      "close_ts": "2026-12-08T15:08:01.156843+00:00",
+      "ts": "2026-12-08T15:08:01.157334+00:00",
+      "_strategy": "match_early"
     },
     {
       "action": "monitor",
       "src": "stream",
-      "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.98,
-      "reason": "holding -98%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:56:43.892874+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.982,
-      "reason": "holding -98%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:56:32.854078+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.01,
-      "ask": 0.02,
-      "pnl_pct": -0.98,
-      "reason": "holding -98%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:56:32.853675+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.961,
-      "reason": "holding -96%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:55:42.897689+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.964,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:55:31.872185+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.96,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:55:31.871860+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.961,
-      "reason": "holding -96%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:54:42.853884+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.964,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:54:31.870378+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.96,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:54:31.869963+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.961,
-      "reason": "holding -96%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:53:41.943146+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.964,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:53:30.873993+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.02,
-      "ask": 0.03,
-      "pnl_pct": -0.96,
-      "reason": "holding -96%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:53:30.873493+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:52:41.885027+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:52:29.959532+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:52:29.959157+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:51:40.912655+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:51:27.909173+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:51:27.908751+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:50:37.898159+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:50:26.983333+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:50:26.982939+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:49:36.912484+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:49:25.956664+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:49:25.955846+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:48:35.987623+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:48:25.954641+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:48:25.954244+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:47:35.985387+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:47:22.981000+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:47:22.980599+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:46:33.897653+00:00",
-      "_strategy": "match_ride"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.945,
-      "reason": "holding -95%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:46:21.914526+00:00",
-      "_strategy": "match_ladder"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.94,
-      "reason": "holding -94%",
-      "peak_bid": 0.55,
-      "ts": "2026-12-07T20:46:21.913740+00:00",
-      "_strategy": "match_ridehalf"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.03,
-      "ask": 0.04,
-      "pnl_pct": -0.941,
-      "reason": "holding -94%",
-      "peak_bid": 0.52,
-      "ts": "2026-12-07T20:45:33.015591+00:00",
-      "_strategy": "match_ride"
+      "close": true,
+      "exit_price": 1.34,
+      "ask": 1.36,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%",
+      "peak_bid": 1.34,
+      "ts": "2026-12-08T15:08:01.156721+00:00",
+      "_strategy": "match_early"
     }
   ],
   "chart_data": {
@@ -1602,8 +1782,338 @@
         "o": 724.26,
         "h": 724.26,
         "l": 723.76,
-        "c": 723.8305,
-        "v": 20383
+        "c": 723.89,
+        "v": 40201
+      },
+      {
+        "t": 1796740860000,
+        "o": 723.9,
+        "h": 724.13,
+        "l": 723.68,
+        "c": 724.08,
+        "v": 21535
+      },
+      {
+        "t": 1796740920000,
+        "o": 724.11,
+        "h": 724.47,
+        "l": 724.05,
+        "c": 724.16,
+        "v": 19562
+      },
+      {
+        "t": 1796740980000,
+        "o": 724.1413,
+        "h": 724.51,
+        "l": 723.975,
+        "c": 723.975,
+        "v": 30246
+      },
+      {
+        "t": 1796741040000,
+        "o": 723.99,
+        "h": 724.43,
+        "l": 723.88,
+        "c": 724.41,
+        "v": 14404
+      },
+      {
+        "t": 1796741100000,
+        "o": 724.41,
+        "h": 724.7044,
+        "l": 724.29,
+        "c": 724.59,
+        "v": 44726
+      },
+      {
+        "t": 1796741160000,
+        "o": 724.61,
+        "h": 724.969,
+        "l": 724.55,
+        "c": 724.64,
+        "v": 31794
+      },
+      {
+        "t": 1796741220000,
+        "o": 724.65,
+        "h": 724.7,
+        "l": 724.357619,
+        "c": 724.42,
+        "v": 26497
+      },
+      {
+        "t": 1796741280000,
+        "o": 724.46,
+        "h": 725.015,
+        "l": 724.33,
+        "c": 724.46,
+        "v": 59177
+      },
+      {
+        "t": 1796741340000,
+        "o": 724.41,
+        "h": 725.05,
+        "l": 724.315,
+        "c": 725.0401,
+        "v": 31804
+      },
+      {
+        "t": 1796741400000,
+        "o": 725.08,
+        "h": 725.7697,
+        "l": 724.98,
+        "c": 725.58,
+        "v": 47865
+      },
+      {
+        "t": 1796741460000,
+        "o": 725.57,
+        "h": 725.64,
+        "l": 725.26,
+        "c": 725.56,
+        "v": 43404
+      },
+      {
+        "t": 1796741520000,
+        "o": 725.619,
+        "h": 725.79,
+        "l": 725.36,
+        "c": 725.38,
+        "v": 42062
+      },
+      {
+        "t": 1796741580000,
+        "o": 725.37,
+        "h": 725.7695,
+        "l": 725.335,
+        "c": 725.648,
+        "v": 28874
+      },
+      {
+        "t": 1796741640000,
+        "o": 725.64,
+        "h": 725.8195,
+        "l": 725.36,
+        "c": 725.4001,
+        "v": 28586
+      },
+      {
+        "t": 1796741700000,
+        "o": 725.41,
+        "h": 725.6,
+        "l": 725.3675,
+        "c": 725.48,
+        "v": 11170
+      }
+    ],
+    "QQQ": [
+      {
+        "t": 1796740200000,
+        "o": 646.23,
+        "h": 647.11,
+        "l": 645.625,
+        "c": 645.69,
+        "v": 215052
+      },
+      {
+        "t": 1796740260000,
+        "o": 645.62,
+        "h": 647.09,
+        "l": 645.5,
+        "c": 646.99,
+        "v": 75142
+      },
+      {
+        "t": 1796740320000,
+        "o": 647.17,
+        "h": 647.82,
+        "l": 646.56,
+        "c": 647.4005,
+        "v": 66998
+      },
+      {
+        "t": 1796740380000,
+        "o": 647.386,
+        "h": 647.59,
+        "l": 646.63,
+        "c": 647.058,
+        "v": 42729
+      },
+      {
+        "t": 1796740440000,
+        "o": 647.13,
+        "h": 648.24,
+        "l": 647.13,
+        "c": 647.375,
+        "v": 76072
+      },
+      {
+        "t": 1796740500000,
+        "o": 647.31,
+        "h": 648.5,
+        "l": 647.1,
+        "c": 648.36,
+        "v": 70124
+      },
+      {
+        "t": 1796740560000,
+        "o": 648.38,
+        "h": 649.08,
+        "l": 647.81,
+        "c": 648.55,
+        "v": 71616
+      },
+      {
+        "t": 1796740620000,
+        "o": 648.48,
+        "h": 648.88,
+        "l": 648.27,
+        "c": 648.5801,
+        "v": 54435
+      },
+      {
+        "t": 1796740680000,
+        "o": 648.63,
+        "h": 648.945,
+        "l": 648.23,
+        "c": 648.29,
+        "v": 62147
+      },
+      {
+        "t": 1796740740000,
+        "o": 648.28,
+        "h": 649.37,
+        "l": 648.17,
+        "c": 649.2,
+        "v": 57728
+      },
+      {
+        "t": 1796740800000,
+        "o": 649.19,
+        "h": 649.21,
+        "l": 648.12,
+        "c": 648.39,
+        "v": 62860
+      },
+      {
+        "t": 1796740860000,
+        "o": 648.42,
+        "h": 648.8,
+        "l": 648.07,
+        "c": 648.69,
+        "v": 50878
+      },
+      {
+        "t": 1796740920000,
+        "o": 648.835,
+        "h": 649.25,
+        "l": 648.74,
+        "c": 648.9501,
+        "v": 50900
+      },
+      {
+        "t": 1796740980000,
+        "o": 649.0,
+        "h": 649.92,
+        "l": 649.0,
+        "c": 649.24,
+        "v": 53313
+      },
+      {
+        "t": 1796741040000,
+        "o": 649.1801,
+        "h": 649.81,
+        "l": 649.16,
+        "c": 649.765,
+        "v": 38180
+      },
+      {
+        "t": 1796741100000,
+        "o": 649.83,
+        "h": 650.18,
+        "l": 649.56,
+        "c": 649.85,
+        "v": 61005
+      },
+      {
+        "t": 1796741160000,
+        "o": 649.93,
+        "h": 650.56,
+        "l": 649.76,
+        "c": 650.09,
+        "v": 62592
+      },
+      {
+        "t": 1796741220000,
+        "o": 650.06,
+        "h": 650.1,
+        "l": 649.34,
+        "c": 649.415,
+        "v": 85925
+      },
+      {
+        "t": 1796741280000,
+        "o": 649.49,
+        "h": 650.56,
+        "l": 649.49,
+        "c": 649.68,
+        "v": 100828
+      },
+      {
+        "t": 1796741340000,
+        "o": 649.63,
+        "h": 651.03,
+        "l": 649.6,
+        "c": 650.92,
+        "v": 60074
+      },
+      {
+        "t": 1796741400000,
+        "o": 650.955,
+        "h": 652.18,
+        "l": 650.91,
+        "c": 651.82,
+        "v": 76453
+      },
+      {
+        "t": 1796741460000,
+        "o": 651.8128,
+        "h": 651.93,
+        "l": 651.3,
+        "c": 651.63,
+        "v": 72108
+      },
+      {
+        "t": 1796741520000,
+        "o": 651.68,
+        "h": 651.8,
+        "l": 651.04,
+        "c": 651.105,
+        "v": 61059
+      },
+      {
+        "t": 1796741580000,
+        "o": 651.105,
+        "h": 651.51,
+        "l": 650.98,
+        "c": 651.24,
+        "v": 38493
+      },
+      {
+        "t": 1796741640000,
+        "o": 651.2,
+        "h": 651.59,
+        "l": 651.09,
+        "c": 651.1614,
+        "v": 43558
+      },
+      {
+        "t": 1796741700000,
+        "o": 651.13,
+        "h": 651.58,
+        "l": 651.04,
+        "c": 651.27,
+        "v": 32779
       }
     ]
   },
@@ -2014,6 +2524,10 @@
       {
         "t": "2026-12-07T17:12:37.785691+00:00",
         "v": 2539.0
+      },
+      {
+        "t": "2026-12-08T15:08:01.155115+00:00",
+        "v": 2740.0
       }
     ],
     "match_trail10": [
@@ -2290,6 +2804,10 @@
       {
         "t": "2026-12-07T15:10:37.859505+00:00",
         "v": 2595.0
+      },
+      {
+        "t": "2026-12-08T15:05:05.060637+00:00",
+        "v": 2589.0
       }
     ],
     "match_ride": [
@@ -2806,6 +3324,10 @@
       {
         "t": "2026-12-07T19:53:14.819482+00:00",
         "v": 1946.0
+      },
+      {
+        "t": "2026-12-08T15:08:15.185481+00:00",
+        "v": 2084.0
       }
     ],
     "match_ladder": [
@@ -2960,6 +3482,10 @@
       {
         "t": "2026-12-07T20:57:23.770320+00:00",
         "v": 1721.0
+      },
+      {
+        "t": "2026-12-08T15:07:49.549098+00:00",
+        "v": 1956.0
       }
     ],
     "match_runner": [
@@ -3130,6 +3656,10 @@
       {
         "t": "2026-12-07T18:34:38.978383+00:00",
         "v": 1865.0
+      },
+      {
+        "t": "2026-12-08T15:08:00.156344+00:00",
+        "v": 1931.0
       }
     ],
     "match_early": [
@@ -3192,6 +3722,10 @@
       {
         "t": "2026-12-07T15:23:04.312705+00:00",
         "v": 2008.0
+      },
+      {
+        "t": "2026-12-08T15:08:01.156843+00:00",
+        "v": 2142.0
       }
     ],
     "match_cut230": [
@@ -3318,6 +3852,10 @@
       {
         "t": "2026-12-07T17:09:42.912796+00:00",
         "v": 2139.0
+      },
+      {
+        "t": "2026-12-08T15:08:02.151387+00:00",
+        "v": 2343.0
       }
     ],
     "match_be30": [
@@ -3444,6 +3982,10 @@
       {
         "t": "2026-12-07T15:38:20.211707+00:00",
         "v": 1916.0
+      },
+      {
+        "t": "2026-12-08T15:05:03.162642+00:00",
+        "v": 1914.0
       }
     ],
     "lottery": [
@@ -3822,18 +4364,18 @@
   "performance": {
     "since": "2026-11-10",
     "starting_capital": 31000.0,
-    "net_liquidation": 32382.5,
-    "net_pnl": 1382.5,
-    "total_return_pct": 4.46,
+    "net_liquidation": 33352.5,
+    "net_pnl": 2352.5,
+    "total_return_pct": 7.589,
     "max_drawdown_pct": -27.62,
-    "active_days": 17,
-    "win_days_pct": 33.3,
-    "sharpe_ann": 1.07,
-    "vol_ann_pct": 124.1,
+    "active_days": 18,
+    "win_days_pct": 38.9,
+    "sharpe_ann": 1.4,
+    "vol_ann_pct": 124.4,
     "best_day": 8212.0,
     "worst_day": -2849.5,
-    "avg_daily_pnl": 76.81,
-    "return_over_maxdd": 0.16,
+    "avg_daily_pnl": 130.69,
+    "return_over_maxdd": 0.27,
     "monthly": [
       {
         "month": "2026-11",
@@ -3842,12 +4384,12 @@
       },
       {
         "month": "2026-12",
-        "pnl": -1627.5,
-        "pct": -4.79
+        "pnl": -657.5,
+        "pct": -1.93
       }
     ],
-    "trades_total": 466,
-    "win_rate_pct": 36.5
+    "trades_total": 474,
+    "win_rate_pct": 37.1
   },
   "daily": [
     {
@@ -3971,13 +4513,149 @@
     },
     {
       "date": "2026-12-08",
-      "pnl": 0.0,
-      "equity": 32382.5,
-      "trades": 0,
-      "wins": 0
+      "pnl": 970.0,
+      "equity": 33352.5,
+      "trades": 8,
+      "wins": 6
     }
   ],
   "trades": [
+    {
+      "strategy": "match_filt",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:47.822225+00:00",
+      "close_ts": "2026-12-08T15:08:15.185481+00:00",
+      "cost": 138.0,
+      "contracts": 2,
+      "entry": 0.69,
+      "exit": 1.38,
+      "pnl": 138.0,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%"
+    },
+    {
+      "strategy": "match_cut230",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:01.144532+00:00",
+      "close_ts": "2026-12-08T15:08:02.151387+00:00",
+      "cost": 204.0,
+      "contracts": 3,
+      "entry": 0.68,
+      "exit": 1.36,
+      "pnl": 204.0,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%"
+    },
+    {
+      "strategy": "match_early",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:02.268164+00:00",
+      "close_ts": "2026-12-08T15:08:01.156843+00:00",
+      "cost": 134.0,
+      "contracts": 2,
+      "entry": 0.67,
+      "exit": 1.34,
+      "pnl": 134.0,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%"
+    },
+    {
+      "strategy": "match_near",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:01.648987+00:00",
+      "close_ts": "2026-12-08T15:08:01.155115+00:00",
+      "cost": 201.0,
+      "contracts": 3,
+      "entry": 0.67,
+      "exit": 1.34,
+      "pnl": 201.0,
+      "pnl_pct": 1.0,
+      "reason": "TP +100%"
+    },
+    {
+      "strategy": "match_runner",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:03.080002+00:00",
+      "close_ts": "2026-12-08T15:08:00.156344+00:00",
+      "cost": 66.0,
+      "contracts": 1,
+      "entry": 0.66,
+      "exit": 1.32,
+      "pnl": 66.0,
+      "pnl_pct": 1.0,
+      "reason": "scale-out half at +100%"
+    },
+    {
+      "strategy": "match_ladder",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 655.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:01.255834+00:00",
+      "close_ts": "2026-12-08T15:07:49.549098+00:00",
+      "cost": 235.0,
+      "contracts": 5,
+      "entry": 0.47,
+      "exit": 0.94,
+      "pnl": 235.0,
+      "pnl_pct": 1.0,
+      "reason": "ladder cost back at +100%"
+    },
+    {
+      "strategy": "match_trail30",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:01:01.173088+00:00",
+      "close_ts": "2026-12-08T15:05:05.060637+00:00",
+      "cost": 204.0,
+      "contracts": 3,
+      "entry": 0.68,
+      "exit": 0.66,
+      "pnl": -6.0,
+      "pnl_pct": -0.029,
+      "reason": "TRAIL -30% from peak 0.95 (-3%)"
+    },
+    {
+      "strategy": "match_be30",
+      "underlying": "QQQ",
+      "kind": "call",
+      "strike": 654.0,
+      "strikes": null,
+      "exp": "2026-12-08",
+      "open_ts": "2026-12-08T15:00:58.631096+00:00",
+      "close_ts": "2026-12-08T15:05:03.162642+00:00",
+      "cost": 136.0,
+      "contracts": 2,
+      "entry": 0.68,
+      "exit": 0.67,
+      "pnl": -2.0,
+      "pnl_pct": -0.015,
+      "reason": "BE stop at cost after peak 0.95 (-1%)"
+    },
     {
       "strategy": "match_ride",
       "underlying": "SPY",
@@ -8941,142 +9619,6 @@
       "pnl": -12.0,
       "pnl_pct": -0.072,
       "reason": "TRAIL -30% from peak 2.20 (-7%)"
-    },
-    {
-      "strategy": "match_be30",
-      "underlying": "SPY",
-      "kind": "call",
-      "strike": 726.0,
-      "strikes": null,
-      "exp": "2026-11-23",
-      "open_ts": "2026-11-23T15:05:20.526694+00:00",
-      "close_ts": "2026-11-23T15:09:16.283032+00:00",
-      "cost": 156.0,
-      "contracts": 1,
-      "entry": 1.56,
-      "exit": 1.56,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
-      "reason": "BE stop at cost after peak 2.20 (+0%)"
-    },
-    {
-      "strategy": "match_be30",
-      "underlying": "TSLA",
-      "kind": "call",
-      "strike": 395.0,
-      "strikes": null,
-      "exp": "2026-11-23",
-      "open_ts": "2026-11-23T15:01:11.618282+00:00",
-      "close_ts": "2026-11-23T15:04:52.291902+00:00",
-      "cost": 122.0,
-      "contracts": 1,
-      "entry": 1.22,
-      "exit": 1.2,
-      "pnl": -2.0,
-      "pnl_pct": -0.016,
-      "reason": "BE stop at cost after peak 1.76 (-2%)"
-    },
-    {
-      "strategy": "match_trail30",
-      "underlying": "QQQ",
-      "kind": "call",
-      "strike": 655.0,
-      "strikes": null,
-      "exp": "2026-11-23",
-      "open_ts": "2026-11-23T15:00:40.354143+00:00",
-      "close_ts": "2026-11-23T15:04:08.191669+00:00",
-      "cost": 235.0,
-      "contracts": 1,
-      "entry": 2.35,
-      "exit": 1.76,
-      "pnl": -59.0,
-      "pnl_pct": -0.251,
-      "reason": "TRAIL -30% from peak 2.52 (-25%)"
-    },
-    {
-      "strategy": "match_ride",
-      "underlying": "SPY",
-      "kind": "put",
-      "strike": 695.0,
-      "strikes": null,
-      "exp": "2026-11-20",
-      "open_ts": "2026-11-20T15:01:09.268603+00:00",
-      "close_ts": "2026-11-20T20:57:45.567095+00:00",
-      "cost": 185.0,
-      "contracts": 5,
-      "entry": 0.37,
-      "exit": 4.47,
-      "pnl": 2050.0,
-      "pnl_pct": 11.081,
-      "reason": "EOD close at bid"
-    },
-    {
-      "strategy": "match_ridehalf",
-      "underlying": "SPY",
-      "kind": "put",
-      "strike": 695.0,
-      "strikes": null,
-      "exp": "2026-11-20",
-      "open_ts": "2026-11-20T15:01:07.547650+00:00",
-      "close_ts": "2026-11-20T20:57:42.583073+00:00",
-      "cost": 111.0,
-      "contracts": 3,
-      "entry": 0.37,
-      "exit": 4.44,
-      "pnl": 1221.0,
-      "pnl_pct": 11.0,
-      "reason": "EOD close at bid"
-    },
-    {
-      "strategy": "match_ladder",
-      "underlying": "SPY",
-      "kind": "put",
-      "strike": 690.0,
-      "strikes": null,
-      "exp": "2026-11-20",
-      "open_ts": "2026-11-20T17:23:44.120660+00:00",
-      "close_ts": "2026-11-20T19:52:17.985500+00:00",
-      "cost": 136.0,
-      "contracts": 4,
-      "entry": 0.34,
-      "exit": 1.3,
-      "pnl": 384.0,
-      "pnl_pct": 2.824,
-      "reason": "LADDER trail -30% from peak 1.86 (+282%)"
-    },
-    {
-      "strategy": "match_ladder",
-      "underlying": "SPY",
-      "kind": "put",
-      "strike": 690.0,
-      "strikes": null,
-      "exp": "2026-11-20",
-      "open_ts": "2026-11-20T17:23:44.120660+00:00",
-      "close_ts": "2026-11-20T19:50:27.995939+00:00",
-      "cost": 34.0,
-      "contracts": 1,
-      "entry": 0.34,
-      "exit": 1.71,
-      "pnl": 137.0,
-      "pnl_pct": 4.029,
-      "reason": "ladder step 5x at +403%"
-    },
-    {
-      "strategy": "match_ladder",
-      "underlying": "SPY",
-      "kind": "put",
-      "strike": 690.0,
-      "strikes": null,
-      "exp": "2026-11-20",
-      "open_ts": "2026-11-20T17:23:44.120660+00:00",
-      "close_ts": "2026-11-20T19:48:52.017085+00:00",
-      "cost": 34.0,
-      "contracts": 1,
-      "entry": 0.34,
-      "exit": 1.36,
-      "pnl": 102.0,
-      "pnl_pct": 3.0,
-      "reason": "ladder step 4x at +300%"
     }
   ],
   "legacy": {
