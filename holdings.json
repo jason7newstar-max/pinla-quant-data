@@ -63,18 +63,18 @@
   "sym": "MATCH_NEA",
   "shares": 1,
   "cost": 2000.0,
-  "price": 2199.0,
+  "price": 2159.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 712.0P 12-10",
+    "label": "SPY 711.0P 12-10",
     "kind": "put",
     "exp": "2026-12-10",
     "dte": 0,
-    "strike": 712.0,
+    "strike": 711.0,
     "qty": 1,
-    "cost": 224.0,
-    "value": 224.0,
+    "cost": 151.0,
+    "value": 151.0,
     "pnl": 0.0
    }
   ]
@@ -140,26 +140,6 @@
   ]
  },
  {
-  "sym": "MATCH_CUT",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1703.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 711.0P 12-10",
-    "kind": "put",
-    "exp": "2026-12-10",
-    "dte": 0,
-    "strike": 711.0,
-    "qty": 1,
-    "cost": 189.0,
-    "value": 189.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_RUN",
   "shares": 1,
   "cost": 2000.0,
@@ -180,21 +160,41 @@
   ]
  },
  {
-  "sym": "MATCH_BE3",
+  "sym": "MATCH_CUT",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1607.0,
+  "price": 1672.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 708.0P 12-10",
+    "label": "SPY 711.0P 12-10",
     "kind": "put",
     "exp": "2026-12-10",
     "dte": 0,
-    "strike": 708.0,
+    "strike": 711.0,
     "qty": 1,
-    "cost": 102.0,
-    "value": 102.0,
+    "cost": 123.0,
+    "value": 123.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_FAR",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1572.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 701.0P 12-10",
+    "kind": "put",
+    "exp": "2026-12-10",
+    "dte": 0,
+    "strike": 701.0,
+    "qty": 6,
+    "cost": 174.0,
+    "value": 174.0,
     "pnl": 0.0
    }
   ]
