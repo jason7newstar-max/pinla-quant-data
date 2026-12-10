@@ -100,6 +100,26 @@
   ]
  },
  {
+  "sym": "MATCH_ORB",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1861.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 711.0P 12-10",
+    "kind": "put",
+    "exp": "2026-12-10",
+    "dte": 0,
+    "strike": 711.0,
+    "qty": 1,
+    "cost": 164.0,
+    "value": 164.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -115,6 +135,26 @@
     "qty": 3,
     "cost": 159.0,
     "value": 159.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_CUT",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1703.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 711.0P 12-10",
+    "kind": "put",
+    "exp": "2026-12-10",
+    "dte": 0,
+    "strike": 711.0,
+    "qty": 1,
+    "cost": 189.0,
+    "value": 189.0,
     "pnl": 0.0
    }
   ]
@@ -140,39 +180,23 @@
   ]
  },
  {
-  "sym": "MATCH_LAD",
+  "sym": "MATCH_BE3",
   "shares": 1,
   "cost": 2000.0,
-  "price": 943.0,
+  "price": 1607.0,
   "src": "paper",
   "moons": [
    {
-    "label": "QQQ 666.0C 12-10",
-    "kind": "call",
+    "label": "SPY 708.0P 12-10",
+    "kind": "put",
     "exp": "2026-12-10",
     "dte": 0,
-    "strike": 666.0,
-    "qty": 10,
-    "cost": 470.0,
-    "value": 470.0,
+    "strike": 708.0,
+    "qty": 1,
+    "cost": 102.0,
+    "value": 102.0,
     "pnl": 0.0
    }
   ]
- },
- {
-  "sym": "BC·SPY",
-  "shares": 1,
-  "cost": 6250.0,
-  "price": 6794.0,
-  "src": "paper",
-  "moons": []
- },
- {
-  "sym": "BFLY·QQQ",
-  "shares": 1,
-  "cost": 6250.0,
-  "price": 6342.5,
-  "src": "paper",
-  "moons": []
  }
 ]
