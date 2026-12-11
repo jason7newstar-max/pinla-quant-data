@@ -100,6 +100,26 @@
   ]
  },
  {
+  "sym": "MATCH_RUN",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1821.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "TSLA 342.5P 12-11",
+    "kind": "put",
+    "exp": "2026-12-11",
+    "dte": 0,
+    "strike": 342.5,
+    "qty": 1,
+    "cost": 123.0,
+    "value": 123.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_CUT",
   "shares": 1,
   "cost": 2000.0,
@@ -160,19 +180,23 @@
   ]
  },
  {
-  "sym": "BC·SPY",
+  "sym": "MATCH_FAR",
   "shares": 1,
-  "cost": 6250.0,
-  "price": 6794.0,
+  "cost": 2000.0,
+  "price": 1391.0,
   "src": "paper",
-  "moons": []
- },
- {
-  "sym": "BFLY·QQQ",
-  "shares": 1,
-  "cost": 6250.0,
-  "price": 6342.5,
-  "src": "paper",
-  "moons": []
+  "moons": [
+   {
+    "label": "TSLA 337.5P 12-11",
+    "kind": "put",
+    "exp": "2026-12-11",
+    "dte": 0,
+    "strike": 337.5,
+    "qty": 4,
+    "cost": 124.0,
+    "value": 124.0,
+    "pnl": 0.0
+   }
+  ]
  }
 ]
