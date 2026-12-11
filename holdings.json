@@ -60,6 +60,26 @@
   ]
  },
  {
+  "sym": "MATCH_ORB",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 2165.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 699.0P 12-11",
+    "kind": "put",
+    "exp": "2026-12-11",
+    "dte": 0,
+    "strike": 699.0,
+    "qty": 1,
+    "cost": 185.0,
+    "value": 185.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -75,6 +95,26 @@
     "qty": 2,
     "cost": 114.0,
     "value": 114.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_RUN",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1857.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "NVDA 123.0P 12-11",
+    "kind": "put",
+    "exp": "2026-12-11",
+    "dte": 0,
+    "strike": 123.0,
+    "qty": 3,
+    "cost": 174.0,
+    "value": 174.0,
     "pnl": 0.0
    }
   ]
@@ -158,33 +198,5 @@
     "pnl": 0.0
    }
   ]
- },
- {
-  "sym": "MATCH_BE3",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1546.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 122.0P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 122.0,
-    "qty": 2,
-    "cost": 112.0,
-    "value": 112.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "BC·SPY",
-  "shares": 1,
-  "cost": 6250.0,
-  "price": 6794.0,
-  "src": "paper",
-  "moons": []
  }
 ]
