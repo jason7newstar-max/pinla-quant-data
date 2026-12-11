@@ -40,26 +40,6 @@
   ]
  },
  {
-  "sym": "MATCH_NEA",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2167.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 123.0P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 123.0,
-    "qty": 5,
-    "cost": 215.0,
-    "value": 215.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -75,66 +55,6 @@
     "qty": 2,
     "cost": 114.0,
     "value": 114.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_ORB",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1967.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "SPY 710.0C 12-11",
-    "kind": "call",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 710.0,
-    "qty": 2,
-    "cost": 198.0,
-    "value": 198.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_RUN",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1821.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "TSLA 342.5P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 342.5,
-    "qty": 1,
-    "cost": 123.0,
-    "value": 123.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_CUT",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1686.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 123.0P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 123.0,
-    "qty": 3,
-    "cost": 147.0,
-    "value": 147.0,
     "pnl": 0.0
    }
   ]
@@ -160,21 +80,41 @@
   ]
  },
  {
-  "sym": "MATCH_BE3",
+  "sym": "MATCH_CUT",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1452.0,
+  "price": 1652.0,
   "src": "paper",
   "moons": [
    {
-    "label": "NVDA 123.0P 12-11",
+    "label": "TSLA 342.5P 12-11",
     "kind": "put",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 123.0,
-    "qty": 3,
-    "cost": 150.0,
-    "value": 150.0,
+    "strike": 342.5,
+    "qty": 1,
+    "cost": 106.0,
+    "value": 106.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_BE3",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1427.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "TSLA 342.5P 12-11",
+    "kind": "put",
+    "exp": "2026-12-11",
+    "dte": 0,
+    "strike": 342.5,
+    "qty": 1,
+    "cost": 100.0,
+    "value": 100.0,
     "pnl": 0.0
    }
   ]
@@ -198,5 +138,29 @@
     "pnl": 0.0
    }
   ]
+ },
+ {
+  "sym": "BC·SPY",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6794.0,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "BFLY·QQQ",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6342.5,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "IC_0DTE_S",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6311.0,
+  "src": "paper",
+  "moons": []
  }
 ]
