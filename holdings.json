@@ -60,26 +60,6 @@
   ]
  },
  {
-  "sym": "MATCH_ORB",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 2081.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "TSLA 340.0P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 340.0,
-    "qty": 2,
-    "cost": 176.0,
-    "value": 176.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
   "sym": "MATCH_RID",
   "shares": 1,
   "cost": 2000.0,
@@ -100,21 +80,21 @@
   ]
  },
  {
-  "sym": "MATCH_RUN",
+  "sym": "MATCH_ORB",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1857.0,
+  "price": 1967.0,
   "src": "paper",
   "moons": [
    {
-    "label": "NVDA 123.0P 12-11",
-    "kind": "put",
+    "label": "SPY 710.0C 12-11",
+    "kind": "call",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 123.0,
-    "qty": 3,
-    "cost": 174.0,
-    "value": 174.0,
+    "strike": 710.0,
+    "qty": 2,
+    "cost": 198.0,
+    "value": 198.0,
     "pnl": 0.0
    }
   ]
@@ -184,6 +164,14 @@
   "shares": 1,
   "cost": 6250.0,
   "price": 6794.0,
+  "src": "paper",
+  "moons": []
+ },
+ {
+  "sym": "BFLY·QQQ",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6342.5,
   "src": "paper",
   "moons": []
  }
