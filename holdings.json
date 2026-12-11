@@ -43,18 +43,18 @@
   "sym": "MATCH_NEA",
   "shares": 1,
   "cost": 2000.0,
-  "price": 2303.0,
+  "price": 2167.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 698.0P 12-11",
+    "label": "NVDA 123.0P 12-11",
     "kind": "put",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 698.0,
-    "qty": 1,
-    "cost": 159.0,
-    "value": 159.0,
+    "strike": 123.0,
+    "qty": 5,
+    "cost": 215.0,
+    "value": 215.0,
     "pnl": 0.0
    }
   ]
@@ -63,18 +63,18 @@
   "sym": "MATCH_ORB",
   "shares": 1,
   "cost": 2000.0,
-  "price": 2165.0,
+  "price": 2081.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 699.0P 12-11",
+    "label": "TSLA 340.0P 12-11",
     "kind": "put",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 699.0,
-    "qty": 1,
-    "cost": 185.0,
-    "value": 185.0,
+    "strike": 340.0,
+    "qty": 2,
+    "cost": 176.0,
+    "value": 176.0,
     "pnl": 0.0
    }
   ]
@@ -123,38 +123,18 @@
   "sym": "MATCH_CUT",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1749.0,
+  "price": 1686.0,
   "src": "paper",
   "moons": [
    {
-    "label": "NVDA 122.0P 12-11",
+    "label": "NVDA 123.0P 12-11",
     "kind": "put",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 122.0,
+    "strike": 123.0,
     "qty": 3,
-    "cost": 171.0,
-    "value": 171.0,
-    "pnl": 0.0
-   }
-  ]
- },
- {
-  "sym": "MATCH_EAR",
-  "shares": 1,
-  "cost": 2000.0,
-  "price": 1747.0,
-  "src": "paper",
-  "moons": [
-   {
-    "label": "NVDA 122.0P 12-11",
-    "kind": "put",
-    "exp": "2026-12-11",
-    "dte": 0,
-    "strike": 122.0,
-    "qty": 3,
-    "cost": 162.0,
-    "value": 162.0,
+    "cost": 147.0,
+    "value": 147.0,
     "pnl": 0.0
    }
   ]
@@ -180,23 +160,31 @@
   ]
  },
  {
-  "sym": "MATCH_FIL",
+  "sym": "MATCH_BE3",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1588.0,
+  "price": 1452.0,
   "src": "paper",
   "moons": [
    {
-    "label": "SPY 698.0P 12-11",
+    "label": "NVDA 123.0P 12-11",
     "kind": "put",
     "exp": "2026-12-11",
     "dte": 0,
-    "strike": 698.0,
-    "qty": 1,
-    "cost": 133.0,
-    "value": 133.0,
+    "strike": 123.0,
+    "qty": 3,
+    "cost": 150.0,
+    "value": 150.0,
     "pnl": 0.0
    }
   ]
+ },
+ {
+  "sym": "BC·SPY",
+  "shares": 1,
+  "cost": 6250.0,
+  "price": 6794.0,
+  "src": "paper",
+  "moons": []
  }
 ]
