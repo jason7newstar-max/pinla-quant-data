@@ -40,21 +40,41 @@
   ]
  },
  {
-  "sym": "PAPER_ORB",
+  "sym": "MATCH_ORB",
   "shares": 1,
   "cost": 2000.0,
-  "price": 1834.02,
+  "price": 2388.0,
   "src": "paper",
   "moons": [
    {
-    "label": "QQQ S",
-    "kind": "spread",
-    "exp": null,
-    "dte": null,
-    "strike": null,
+    "label": "SPY 688.0P 12-16",
+    "kind": "put",
+    "exp": "2026-12-16",
+    "dte": 0,
+    "strike": 688.0,
     "qty": 1,
-    "cost": 63578.0,
-    "value": 63578.0,
+    "cost": 139.0,
+    "value": 139.0,
+    "pnl": 0.0
+   }
+  ]
+ },
+ {
+  "sym": "MATCH_ORB",
+  "shares": 1,
+  "cost": 2000.0,
+  "price": 1828.0,
+  "src": "paper",
+  "moons": [
+   {
+    "label": "SPY 688.0P 12-16",
+    "kind": "put",
+    "exp": "2026-12-16",
+    "dte": 0,
+    "strike": 688.0,
+    "qty": 2,
+    "cost": 176.0,
+    "value": 176.0,
     "pnl": 0.0
    }
   ]
@@ -101,14 +121,6 @@
  },
  {
   "sym": "BWB·DALI",
-  "shares": 1,
-  "cost": 6250.0,
-  "price": 6250.0,
-  "src": "paper",
-  "moons": []
- },
- {
-  "sym": "CALENDAR",
   "shares": 1,
   "cost": 6250.0,
   "price": 6250.0,
