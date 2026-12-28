@@ -1,59 +1,59 @@
 {
-  "as_of": "2026-12-25T21:10:29.189888+00:00",
-  "market_open": false,
+  "as_of": "2026-12-28T14:40:23.369316+00:00",
+  "market_open": true,
   "spy": {
     "symbol": "SPY",
     "last": 740.11,
-    "bid": 739.78,
-    "ask": 740.23,
-    "volume": 28027348,
-    "mark": 740.005,
-    "change_pct": 0.772016774685469,
-    "close": 734.44
+    "bid": 736.76,
+    "ask": 736.81,
+    "volume": 1182275,
+    "mark": 736.785,
+    "change_pct": -0.016211177606960614,
+    "close": 740.23
   },
   "qqq": {
     "symbol": "QQQ",
     "last": 680.83,
-    "bid": 679.71,
-    "ask": 679.8,
-    "volume": 18498230,
-    "mark": 679.755,
-    "change_pct": 0.5271239996456383,
-    "close": 677.26
+    "bid": 676.18,
+    "ask": 676.25,
+    "volume": 1669126,
+    "mark": 676.2149999999999,
+    "change_pct": -0.001468773867574012,
+    "close": 680.84
   },
   "senate": {
-    "date": "2026-12-25",
-    "ts": "2026-12-25T14:26:43.183368+00:00",
-    "brief": "Date: 2026-12-25 (US market open).\nSPY $740.11 (+0.77% today, +6.3% 5d) \u2014 above 5d-MA, above 10d-MA, at 99% of 10d range\nQQQ $680.83 (+0.53% today, +6.6% 5d) \u2014 above 5d-MA, above 10d-MA, at 95% of 10d range\nIWM $268.09 (+0.49% today, +3.7% 5d) \u2014 above 5d-MA, above 10d-MA, at 84% of 10d range\nVIX 14.8 (falling vs 5d)\nRegime: broad uptrend (all 3 indices above 10d-MA); small-caps lagging (narrow); near 10d highs; VIX low & falling.\nCalendar: no remaining FOMC scheduled in 2026.",
+    "date": "2026-12-28",
+    "ts": "2026-12-28T14:26:18.105776+00:00",
+    "brief": "Date: 2026-12-28 (US market open).\nSPY $740.11 (-0.02% today, +2.9% 5d) \u2014 above 5d-MA, above 10d-MA, at 99% of 10d range\nQQQ $680.83 (-0.00% today, +2.0% 5d) \u2014 above 5d-MA, above 10d-MA, at 95% of 10d range\nIWM $268.09 (+0.01% today, +1.2% 5d) \u2014 above 5d-MA, above 10d-MA, at 94% of 10d range\nVIX 16.9 (flat vs 5d)\nRegime: broad uptrend (all 3 indices above 10d-MA); tech lagging; small-caps lagging (narrow); near 10d highs; VIX elevated & flat.\nCalendar: no remaining FOMC scheduled in 2026.",
     "votes": [
       {
         "direction": "bull",
-        "confidence": 70,
-        "reason": "Broad uptrend, indices near 10\u2011day highs, low VIX, no policy shocks",
+        "confidence": 65,
+        "reason": "Broad uptrend, indices near 10\u2011day highs, but tech/small\u2011caps lag; VIX elevated",
         "seat": "GPT-OSS-120B#1",
         "provider": "groq",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 78,
-        "reason": "Broad uptrend, indices near 10\u2011day highs, low VIX, no FOMC risk",
+        "confidence": 70,
+        "reason": "Broad uptrend, indices near 10\u2011day highs, low volatility, no policy shocks",
         "seat": "GPT-OSS-120B#2",
         "provider": "groq",
         "ok": true
       },
       {
-        "direction": "bull",
-        "confidence": 78,
-        "reason": "Broad uptrend, indices near 10\u2011day highs, low VIX, no near\u2011term policy risk",
+        "direction": "chop",
+        "confidence": 65,
+        "reason": "Broad uptrend but near 10\u2011day highs, elevated VIX, tech/small\u2011cap lag suggests limited upside",
         "seat": "GPT-OSS-120B#3",
         "provider": "groq",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 80,
-        "reason": "Uptrend, strong momentum, low volatility, no policy uncertainty.",
+        "confidence": 65,
+        "reason": "Uptrend persists, tech lagging but near 10d highs, VIX stable, no FOMC surprises.",
         "seat": "GPT-OSS-20B",
         "provider": "groq",
         "ok": true
@@ -65,25 +65,25 @@
         "error": "HTTP Error 404: Not Found"
       },
       {
-        "direction": "bull",
+        "direction": "chop",
         "confidence": 70,
-        "reason": "Momentum surge across SPY/QQQ, low VIX, no FOMC risk, seasonal thin liquidity favors drift continuation.",
+        "reason": "Indices pinned near 10d highs on low holiday vol with no catalysts; VIX elevated yet flat signals complacency.",
         "seat": "DeepSeek-V4P",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 68,
-        "reason": "Strong large-cap momentum, low falling volatility, uptrend intact; near highs limit upside but favor continuation.",
+        "confidence": 62,
+        "reason": "SPY uptrend near highs supports bullish drift, but lagging tech/small and flat VIX cap near-term conviction.",
         "seat": "Qwen3.8-Max",
         "provider": "openrouter",
         "ok": true
       },
       {
-        "direction": "bull",
-        "confidence": 75,
-        "reason": "Christmas rally, low VIX, near 10d highs",
+        "direction": "chop",
+        "confidence": 65,
+        "reason": "near 10d highs with elevated VIX, potential consolidation ahead.",
         "seat": "Mistral",
         "provider": "openrouter",
         "ok": true
@@ -91,7 +91,7 @@
       {
         "direction": "chop",
         "confidence": 58,
-        "reason": "Stretched at 10d highs after sharp 5d rally; uptrend intact but narrow.",
+        "reason": "Stretched at 10d highs, narrow breadth, VIX elevated; year-end pause likely.",
         "seat": "Grok-4.6",
         "provider": "openrouter",
         "ok": true
@@ -99,23 +99,23 @@
       {
         "direction": "chop",
         "confidence": 58,
-        "reason": "Uptrend intact but SPY at 99% of 10d range after +6.3% 5d with narrow breadth; expect near-term consolidation.",
+        "reason": "Uptrend intact but stretched at 10d highs, narrow breadth, elevated flat VIX \u2014 favor short-term consolidation.",
         "seat": "GLM-5.3",
         "provider": "openrouter",
         "ok": true
       },
       {
-        "direction": "bull",
-        "confidence": 75,
-        "reason": "Strong large-cap momentum, low falling VIX, and absence of macro catalysts favor continued upside drift.",
+        "direction": "chop",
+        "confidence": 65,
+        "reason": "Extended near 10-day highs after strong multi-day gains suggests short-term consolidation amid late-December low liquidity.",
         "seat": "Gemini-3.7F",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "chop",
-        "confidence": 70,
-        "reason": "Extreme overbought levels at 99% of 10-day range and lagging small-caps suggest 1-2 day consolidation.",
+        "confidence": 65,
+        "reason": "Overbought at 10d highs with narrow breadth and elevated, flat VIX favors near-term holiday consolidation.",
         "seat": "Gemini3-Pro",
         "provider": "openrouter",
         "ok": true
@@ -123,39 +123,39 @@
       {
         "direction": "chop",
         "confidence": 62,
-        "reason": "Broad uptrend supports bids, but near-term extension at 10d highs and narrow small-cap lag raise consolidation risk.",
+        "reason": "Broad uptrend but narrow leadership, near-range highs, and elevated flat VIX favor consolidation.",
         "seat": "GPT-5.6-Terra",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 62,
-        "reason": "Broad uptrend, falling VIX, Santa-week seasonality support drift higher despite extended short-term gains.",
+        "confidence": 55,
+        "reason": "Broad uptrend near highs with calm VIX and no event risk favors mild Santa-rally drift higher.",
         "seat": "Fable-5",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 62,
-        "reason": "Broad uptrend with low VIX and no FOMC overhang, but near 10d highs invite pullback risk.",
+        "confidence": 55,
+        "reason": "Uptrend intact but stretched at 10d highs with narrowing breadth and elevated VIX.",
         "seat": "MiniMax-M3",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 70,
-        "reason": "Broad uptrend intact, VIX falling, small-cap lag limits conviction",
+        "confidence": 65,
+        "reason": "Broad uptrend intact, near highs, low VIX, no event risk",
         "seat": "Nemotron-Ult",
         "provider": "openrouter",
         "ok": true
       },
       {
         "direction": "bull",
-        "confidence": 72,
-        "reason": "Strong momentum, low VIX, broad uptrend; small-cap lag only minor concern.",
+        "confidence": 62,
+        "reason": "Broad uptrend above moving averages near highs, but narrow breadth and elevated VIX cap conviction.",
         "seat": "Kimi-K3",
         "provider": "openrouter",
         "ok": true
@@ -182,24 +182,24 @@
     "seats_ok": 16,
     "seats_total": 20,
     "tally": {
-      "bull": 12,
+      "bull": 8,
       "bear": 0,
-      "chop": 4
+      "chop": 8
     },
-    "consensus": "bull",
-    "strength": 0.776,
-    "dispersion": 0.25,
+    "consensus": "chop",
+    "strength": 0.504,
+    "dispersion": 0.5,
     "mode": "live"
   },
   "sentiment": {
-    "date": "2026-12-25",
-    "ts": "2026-12-25T14:25:03.672012+00:00",
+    "date": "2026-12-28",
+    "ts": "2026-12-28T14:25:06.477850+00:00",
     "raw": {
       "fear_greed": {
-        "score": 54.2857142857143,
+        "score": 51.8,
         "rating": "neutral",
         "put_call_options": {
-          "score": 98,
+          "score": 80.6,
           "rating": "extreme greed"
         },
         "market_volatility_vix": {
@@ -216,93 +216,93 @@
         }
       },
       "stocktwits_trending": [
-        "VTI",
-        "GENI",
-        "AGLT",
-        "AXP",
-        "VG",
-        "ET",
-        "EBAY",
-        "CVX",
-        "BNB.X",
-        "LUNC.X",
-        "AMGN",
-        "PNUT.X"
+        "USAR",
+        "DIS",
+        "AAOI",
+        "ANT",
+        "LMT",
+        "NCLH",
+        "CRSP",
+        "BIDU",
+        "RGNX",
+        "SNDK",
+        "UUUU",
+        "MU"
       ],
       "wsb": {
         "tradestie": [
           {
             "t": "NVDA",
             "s": "Bullish",
-            "n": 9
+            "n": 24
           },
           {
             "t": "SPY",
             "s": "Bullish",
-            "n": 6
+            "n": 11
           },
           {
-            "t": "ASTS",
+            "t": "MU",
             "s": "Bearish",
             "n": 6
           },
           {
-            "t": "IREN",
+            "t": "QQQ",
+            "s": "Bearish",
+            "n": 4
+          },
+          {
+            "t": "MSTR",
             "s": "Bullish",
-            "n": 3
+            "n": 4
           },
           {
-            "t": "RKLB",
-            "s": "Bearish",
-            "n": 3
+            "t": "GOOG",
+            "s": "Neutral",
+            "n": 2
           },
           {
-            "t": "AMC",
+            "t": "SLS",
             "s": "Bullish",
             "n": 2
           },
           {
-            "t": "RIVN",
-            "s": "Bullish",
-            "n": 1
-          },
-          {
-            "t": "ZIM",
+            "t": "MSM",
             "s": "Bearish",
-            "n": 1
-          },
-          {
-            "t": "BOOM",
-            "s": "Neutral",
-            "n": 1
-          },
-          {
-            "t": "ASML",
-            "s": "Bearish",
-            "n": 1
+            "n": 2
           },
           {
             "t": "NBIS",
-            "s": "Neutral",
+            "s": "Bearish",
+            "n": 2
+          },
+          {
+            "t": "RTX",
+            "s": "Bullish",
+            "n": 2
+          },
+          {
+            "t": "GME",
+            "s": "Bearish",
             "n": 1
           },
           {
-            "t": "MELI",
-            "s": "Neutral",
-            "n": 1
-          },
-          {
-            "t": "OKLO",
-            "s": "Neutral",
-            "n": 1
-          },
-          {
-            "t": "SLS",
-            "s": "Neutral",
+            "t": "AMD",
+            "s": "Bearish",
             "n": 1
           },
           {
             "t": "BMNR",
+            "s": "Bullish",
+            "n": 1
+          },
+          {
+            "t": "III",
+            "s": "Bearish",
+            "n": 1
+          },
+          {
+            "t": "FAST",
             "s": "Bearish",
             "n": 1
           }
@@ -310,77 +310,77 @@
         "apewisdom": [
           {
             "t": "SPY",
-            "m": 126,
+            "m": 116,
             "r": 1
           },
           {
             "t": "NVDA",
-            "m": 91,
+            "m": 106,
             "r": 2
           },
           {
             "t": "MU",
-            "m": 78,
+            "m": 65,
             "r": 3
           },
           {
             "t": "QQQ",
-            "m": 48,
+            "m": 30,
             "r": 4
           },
           {
-            "t": "DTE",
-            "m": 30,
+            "t": "MSTR",
+            "m": 23,
             "r": 5
           },
           {
-            "t": "IT",
-            "m": 26,
+            "t": "GOOG",
+            "m": 17,
             "r": 6
           },
           {
-            "t": "TSLA",
-            "m": 21,
+            "t": "MAGA",
+            "m": 16,
             "r": 7
           },
           {
             "t": "SPCX",
-            "m": 21,
+            "m": 14,
             "r": 8
           },
           {
-            "t": "MSTR",
-            "m": 21,
+            "t": "EU",
+            "m": 14,
             "r": 9
           },
           {
-            "t": "AMD",
-            "m": 19,
+            "t": "ICE",
+            "m": 12,
             "r": 10
           },
           {
-            "t": "XRX",
-            "m": 16,
+            "t": "SOXL",
+            "m": 12,
             "r": 11
           },
           {
-            "t": "GOOG",
-            "m": 15,
+            "t": "SLS",
+            "m": 12,
             "r": 12
           },
           {
-            "t": "ET",
-            "m": 15,
+            "t": "NBIS",
+            "m": 12,
             "r": 13
           },
           {
-            "t": "SNDK",
-            "m": 15,
+            "t": "DTE",
+            "m": 11,
             "r": 14
           },
           {
-            "t": "AGI",
-            "m": 12,
+            "t": "USAR",
+            "m": 11,
             "r": 15
           }
         ]
@@ -390,17 +390,33 @@
       "mood": 42,
       "intensity": 78,
       "crowded": [
+        "USAR",
+        "DIS",
+        "AAOI",
+        "ANT",
+        "LMT",
+        "NCLH",
+        "CRSP",
+        "BIDU",
+        "RGNX",
+        "SNDK",
+        "UUUU",
+        "MU",
         "NVDA",
         "SPY",
-        "ASTS",
-        "MU",
         "QQQ",
-        "IREN",
-        "AMC",
-        "RIVN"
+        "MSTR",
+        "GOOG",
+        "SLS",
+        "RTX",
+        "GME",
+        "AMD",
+        "BMNR",
+        "III",
+        "FAST"
       ],
       "divergence": true,
-      "summary": "Retail shows strong risk\u2011on bias, especially on NVDA and SPY, outpacing neutral market signals."
+      "summary": "Retail exuberance spikes, driven by options and safe\u2011haven demand, outpacing modest market fundamentals."
     },
     "zone": "elevated",
     "mode": "live"
@@ -5188,7 +5204,7 @@
       "wins": 0
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "pnl": 0.0,
       "equity": 30744.5,
       "trades": 0,
