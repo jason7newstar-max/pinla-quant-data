@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-28T15:25:47.405845+00:00",
+  "as_of": "2026-12-28T15:40:25.659962+00:00",
   "market_open": true,
   "spy": {
     "symbol": "SPY",
-    "last": 736.3,
-    "bid": 736.32,
-    "ask": 736.34,
-    "volume": 5270013,
-    "mark": 736.33,
-    "change_pct": -0.5309160666279485,
+    "last": 736.8211,
+    "bid": 736.79,
+    "ask": 736.83,
+    "volume": 6325322,
+    "mark": 736.81,
+    "change_pct": -0.46051902786971843,
     "close": 740.23
   },
   "qqq": {
     "symbol": "QQQ",
-    "last": 675.57,
-    "bid": 675.58,
-    "ask": 675.59,
-    "volume": 6064791,
-    "mark": 675.585,
-    "change_pct": -0.7740438282122057,
+    "last": 675.73,
+    "bid": 675.73,
+    "ask": 675.77,
+    "volume": 10160331,
+    "mark": 675.75,
+    "change_pct": -0.7505434463310048,
     "close": 680.84
   },
   "senate": {
@@ -557,18 +557,19 @@
         "underlying_at_open": 139.5699,
         "expiration": "2026-12-28",
         "open_ts": "2026-12-28T15:23:44.780775+00:00",
-        "current_mid": 0.23,
-        "unrealized_pnl_dollar": -22.5,
-        "unrealized_pnl_pct": -0.1
+        "peak_bid": 0.4,
+        "current_mid": 0.24,
+        "unrealized_pnl_dollar": -4.5,
+        "unrealized_pnl_pct": -0.02
       },
       "closed_trades_total": 77,
       "closed_trades_today": 0,
       "wins": 29,
       "win_rate": 0.377,
-      "today_pnl": -18.0,
+      "today_pnl": -9.0,
       "cumulative_pnl": 259.0,
-      "portfolio_value": 2241.0,
-      "roi_pct": 0.1205,
+      "portfolio_value": 2250.0,
+      "roi_pct": 0.125,
       "status": "running"
     },
     "match_orbsp": {
@@ -591,7 +592,7 @@
         "underlying_at_open": 139.53,
         "expiration": "2026-12-28",
         "open_ts": "2026-12-28T15:18:32.133009+00:00",
-        "peak_bid": 0.19
+        "peak_bid": 0.22
       },
       "closed_trades_total": 18,
       "closed_trades_today": 0,
@@ -972,8 +973,8 @@
     },
     {
       "name": "match_orb",
-      "roi_pct": 0.1205,
-      "portfolio_value": 2241.0
+      "roi_pct": 0.125,
+      "portfolio_value": 2250.0
     },
     {
       "name": "bearcall_spy",
@@ -1112,6 +1113,342 @@
     }
   ],
   "events": [
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.24,
+      "ask": 0.25,
+      "pnl_pct": -0.04,
+      "reason": "holding -4%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:39:55.147777+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.25,
+      "reason": "holding -25%",
+      "peak_bid": 0.22,
+      "ts": "2026-12-28T15:39:38.543231+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.29,
+      "ask": 0.29,
+      "pnl_pct": 0.16,
+      "reason": "holding +16%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:38:54.640070+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.17,
+      "ask": 0.19,
+      "pnl_pct": 0.063,
+      "reason": "holding +6%",
+      "peak_bid": 0.22,
+      "ts": "2026-12-28T15:38:38.047979+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.31,
+      "ask": 0.32,
+      "pnl_pct": 0.24,
+      "reason": "holding +24%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:37:53.950275+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.16,
+      "ask": 0.18,
+      "pnl_pct": 0.0,
+      "reason": "holding +0%",
+      "peak_bid": 0.22,
+      "ts": "2026-12-28T15:37:37.926827+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.36,
+      "ask": 0.37,
+      "pnl_pct": 0.44,
+      "reason": "holding +44%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:36:53.524666+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.19,
+      "ask": 0.21,
+      "pnl_pct": 0.188,
+      "reason": "holding +19%",
+      "peak_bid": 0.22,
+      "ts": "2026-12-28T15:36:37.504668+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.36,
+      "ask": 0.37,
+      "pnl_pct": 0.44,
+      "reason": "holding +44%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:35:52.928714+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.21,
+      "pnl_pct": 0.125,
+      "reason": "holding +12%",
+      "peak_bid": 0.22,
+      "ts": "2026-12-28T15:35:37.029535+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.34,
+      "ask": 0.35,
+      "pnl_pct": 0.36,
+      "reason": "holding +36%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:34:51.930861+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.19,
+      "ask": 0.21,
+      "pnl_pct": 0.188,
+      "reason": "holding +19%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:34:36.986037+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.36,
+      "ask": 0.37,
+      "pnl_pct": 0.44,
+      "reason": "holding +44%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:33:51.536122+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.19,
+      "ask": 0.21,
+      "pnl_pct": 0.188,
+      "reason": "holding +19%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:33:36.440982+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.33,
+      "ask": 0.34,
+      "pnl_pct": 0.32,
+      "reason": "holding +32%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:32:50.447787+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.17,
+      "ask": 0.19,
+      "pnl_pct": 0.063,
+      "reason": "holding +6%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:32:35.442725+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.35,
+      "ask": 0.36,
+      "pnl_pct": 0.4,
+      "reason": "holding +40%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:31:49.469343+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.19,
+      "ask": 0.21,
+      "pnl_pct": 0.188,
+      "reason": "holding +19%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:31:35.055604+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.31,
+      "ask": 0.32,
+      "pnl_pct": 0.24,
+      "reason": "holding +24%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:30:49.056874+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.16,
+      "ask": 0.18,
+      "pnl_pct": 0.0,
+      "reason": "holding +0%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:30:35.029367+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.35,
+      "ask": 0.36,
+      "pnl_pct": 0.4,
+      "reason": "holding +40%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:29:48.542125+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.2,
+      "pnl_pct": 0.125,
+      "reason": "holding +12%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:29:34.951681+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.35,
+      "ask": 0.36,
+      "pnl_pct": 0.4,
+      "reason": "holding +40%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:28:47.514927+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.2,
+      "pnl_pct": 0.125,
+      "reason": "holding +12%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:28:34.556110+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.32,
+      "ask": 0.33,
+      "pnl_pct": 0.28,
+      "reason": "holding +28%",
+      "peak_bid": 0.4,
+      "ts": "2026-12-28T15:27:46.558144+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.2,
+      "pnl_pct": 0.125,
+      "reason": "holding +12%",
+      "peak_bid": 0.21,
+      "ts": "2026-12-28T15:27:34.508115+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.28,
+      "ask": 0.29,
+      "pnl_pct": 0.12,
+      "reason": "holding +12%",
+      "peak_bid": 0.33,
+      "ts": "2026-12-28T15:26:46.467281+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.15,
+      "ask": 0.17,
+      "pnl_pct": -0.063,
+      "reason": "holding -6%",
+      "peak_bid": 0.19,
+      "ts": "2026-12-28T15:26:34.505816+00:00",
+      "_strategy": "match_orbsp"
+    },
     {
       "action": "monitor",
       "src": "stream",
@@ -1285,1065 +1622,9 @@
       ],
       "ts": "2026-12-28T15:18:34.766872+00:00",
       "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.15,
-      "ask": 0.17,
-      "pnl_pct": -0.063,
-      "reason": "holding -6%",
-      "peak_bid": 0.16,
-      "ts": "2026-12-28T15:18:33.494913+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "open",
-      "symbol": "NVDA",
-      "side": "call",
-      "strike": 141.0,
-      "delta": 0.259,
-      "entry_price": 0.16,
-      "contracts": 15,
-      "short_strike": 142.0,
-      "short_delta": 0.14,
-      "long_ask_at_open": 0.3,
-      "short_bid_at_open": 0.14,
-      "width": 1.0,
-      "total_cost": 240.0,
-      "underlying_at_open": 139.53,
-      "expiration": "2026-12-28",
-      "open_ts": "2026-12-28T15:18:32.133009+00:00",
-      "ts": "2026-12-28T15:18:32.134733+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.89,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 674.71,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 380.12,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 139.23,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:13:26.704326+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.94,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 674.77,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 380.065,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 139.2,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:13:23.708961+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.6401,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 674.045,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 381.48,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 139.1,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:08:19.072256+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.59,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 674.06,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 381.45,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 139.14,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:08:15.186143+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.3479,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 673.35,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 382.205,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 138.38,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:03:12.817675+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "underlying_price": 735.38,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 737.34,
-          "prior_low": 734.78
-        },
-        {
-          "symbol": "QQQ",
-          "underlying_price": 673.385,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 676.44,
-          "prior_low": 672.19
-        },
-        {
-          "symbol": "TSLA",
-          "underlying_price": 382.09,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 391.25,
-          "prior_low": 380.13
-        },
-        {
-          "symbol": "NVDA",
-          "underlying_price": 138.4299,
-          "signal": null,
-          "level_kind": "opening_range",
-          "prior_high": 139.42,
-          "prior_low": 137.71
-        }
-      ],
-      "ts": "2026-12-28T15:03:04.750476+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:44:53.185681+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:44:44.501966+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:39:45.349441+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:39:34.529358+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:34:39.873420+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:34:27.150533+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:29:29.698966+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:29:16.383940+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:24:22.690335+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:24:10.019359+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:19:12.140183+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:19:01.960590+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:14:06.627179+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:13:54.518105+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:09:01.122757+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:08:45.845705+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:03:50.677864+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T19:03:41.651551+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T18:58:44.297255+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "no_signal",
-      "scanned": [
-        {
-          "symbol": "SPY",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "QQQ",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "TSLA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        },
-        {
-          "symbol": "NVDA",
-          "error": "Couldn't parse response: {'error_code': 'invalid_grant', 'error_description': 'Grant deactivated'}"
-        }
-      ],
-      "ts": "2026-12-23T18:58:35.388856+00:00",
-      "_strategy": "match_orbsp"
     }
   ],
   "chart_data": {
-    "NVDA": [
-      {
-        "t": 1798468200000,
-        "o": 138.655,
-        "h": 139.07,
-        "l": 137.71,
-        "c": 137.885,
-        "v": 2205347
-      },
-      {
-        "t": 1798468260000,
-        "o": 137.9,
-        "h": 139.15,
-        "l": 137.8304,
-        "c": 139.1,
-        "v": 700458
-      },
-      {
-        "t": 1798468320000,
-        "o": 139.085,
-        "h": 139.35,
-        "l": 138.53,
-        "c": 138.8601,
-        "v": 468855
-      },
-      {
-        "t": 1798468380000,
-        "o": 138.8173,
-        "h": 139.165,
-        "l": 138.4,
-        "c": 138.76,
-        "v": 514203
-      },
-      {
-        "t": 1798468440000,
-        "o": 138.74,
-        "h": 139.42,
-        "l": 138.7306,
-        "c": 139.4,
-        "v": 539192
-      },
-      {
-        "t": 1798468500000,
-        "o": 139.395,
-        "h": 139.395,
-        "l": 138.58,
-        "c": 138.59,
-        "v": 397570
-      },
-      {
-        "t": 1798468560000,
-        "o": 138.555,
-        "h": 138.64,
-        "l": 137.99,
-        "c": 138.025,
-        "v": 468638
-      },
-      {
-        "t": 1798468620000,
-        "o": 138.01,
-        "h": 138.58,
-        "l": 138.01,
-        "c": 138.555,
-        "v": 438206
-      },
-      {
-        "t": 1798468680000,
-        "o": 138.5571,
-        "h": 138.73,
-        "l": 138.36,
-        "c": 138.36,
-        "v": 357011
-      },
-      {
-        "t": 1798468740000,
-        "o": 138.38,
-        "h": 138.84,
-        "l": 138.295,
-        "c": 138.515,
-        "v": 383848
-      },
-      {
-        "t": 1798468800000,
-        "o": 138.53,
-        "h": 138.99,
-        "l": 138.46,
-        "c": 138.9694,
-        "v": 348437
-      },
-      {
-        "t": 1798468860000,
-        "o": 138.9308,
-        "h": 138.937,
-        "l": 138.474,
-        "c": 138.4853,
-        "v": 340099
-      },
-      {
-        "t": 1798468920000,
-        "o": 138.49,
-        "h": 138.62,
-        "l": 138.37,
-        "c": 138.5,
-        "v": 267605
-      },
-      {
-        "t": 1798468980000,
-        "o": 138.505,
-        "h": 138.79,
-        "l": 138.39,
-        "c": 138.4398,
-        "v": 231649
-      },
-      {
-        "t": 1798469040000,
-        "o": 138.44,
-        "h": 138.81,
-        "l": 138.43,
-        "c": 138.645,
-        "v": 223557
-      },
-      {
-        "t": 1798469100000,
-        "o": 138.62,
-        "h": 138.66,
-        "l": 138.22,
-        "c": 138.495,
-        "v": 337339
-      },
-      {
-        "t": 1798469160000,
-        "o": 138.51,
-        "h": 138.55,
-        "l": 138.2375,
-        "c": 138.29,
-        "v": 279233
-      },
-      {
-        "t": 1798469220000,
-        "o": 138.3002,
-        "h": 138.505,
-        "l": 138.195,
-        "c": 138.49,
-        "v": 339011
-      },
-      {
-        "t": 1798469280000,
-        "o": 138.4801,
-        "h": 138.625,
-        "l": 138.36,
-        "c": 138.58,
-        "v": 226746
-      },
-      {
-        "t": 1798469340000,
-        "o": 138.58,
-        "h": 138.62,
-        "l": 138.4268,
-        "c": 138.49,
-        "v": 178497
-      },
-      {
-        "t": 1798469400000,
-        "o": 138.465,
-        "h": 138.69,
-        "l": 138.16,
-        "c": 138.5486,
-        "v": 371511
-      },
-      {
-        "t": 1798469460000,
-        "o": 138.5499,
-        "h": 138.79,
-        "l": 138.45,
-        "c": 138.775,
-        "v": 302513
-      },
-      {
-        "t": 1798469520000,
-        "o": 138.7799,
-        "h": 139.14,
-        "l": 138.725,
-        "c": 139.11,
-        "v": 453136
-      },
-      {
-        "t": 1798469580000,
-        "o": 139.0932,
-        "h": 139.4,
-        "l": 139.0025,
-        "c": 139.375,
-        "v": 343766
-      },
-      {
-        "t": 1798469640000,
-        "o": 139.38,
-        "h": 139.46,
-        "l": 139.18,
-        "c": 139.25,
-        "v": 327669
-      },
-      {
-        "t": 1798469700000,
-        "o": 139.25,
-        "h": 139.2603,
-        "l": 138.94,
-        "c": 139.01,
-        "v": 337686
-      },
-      {
-        "t": 1798469760000,
-        "o": 139.025,
-        "h": 139.1,
-        "l": 138.83,
-        "c": 139.0365,
-        "v": 237748
-      },
-      {
-        "t": 1798469820000,
-        "o": 139.04,
-        "h": 139.1899,
-        "l": 139.0016,
-        "c": 139.0589,
-        "v": 195678
-      },
-      {
-        "t": 1798469880000,
-        "o": 139.055,
-        "h": 139.42,
-        "l": 138.915,
-        "c": 139.358,
-        "v": 293074
-      },
-      {
-        "t": 1798469940000,
-        "o": 139.3551,
-        "h": 139.41,
-        "l": 139.16,
-        "c": 139.18,
-        "v": 208109
-      },
-      {
-        "t": 1798470000000,
-        "o": 139.19,
-        "h": 139.5,
-        "l": 139.0,
-        "c": 139.39,
-        "v": 351993
-      },
-      {
-        "t": 1798470060000,
-        "o": 139.383,
-        "h": 139.58,
-        "l": 139.35,
-        "c": 139.51,
-        "v": 299808
-      },
-      {
-        "t": 1798470120000,
-        "o": 139.52,
-        "h": 139.72,
-        "l": 139.4906,
-        "c": 139.64,
-        "v": 362928
-      },
-      {
-        "t": 1798470180000,
-        "o": 139.64,
-        "h": 139.68,
-        "l": 139.4427,
-        "c": 139.53,
-        "v": 344741
-      },
-      {
-        "t": 1798470240000,
-        "o": 139.55,
-        "h": 139.83,
-        "l": 139.525,
-        "c": 139.7897,
-        "v": 319847
-      },
-      {
-        "t": 1798470300000,
-        "o": 139.78,
-        "h": 139.78,
-        "l": 139.57,
-        "c": 139.57,
-        "v": 231387
-      },
-      {
-        "t": 1798470360000,
-        "o": 139.575,
-        "h": 139.59,
-        "l": 139.365,
-        "c": 139.51,
-        "v": 285613
-      },
-      {
-        "t": 1798470420000,
-        "o": 139.525,
-        "h": 139.61,
-        "l": 139.3327,
-        "c": 139.44,
-        "v": 238043
-      },
-      {
-        "t": 1798470480000,
-        "o": 139.4318,
-        "h": 139.57,
-        "l": 139.41,
-        "c": 139.48,
-        "v": 169918
-      },
-      {
-        "t": 1798470540000,
-        "o": 139.48,
-        "h": 139.59,
-        "l": 139.4215,
-        "c": 139.455,
-        "v": 149843
-      },
-      {
-        "t": 1798470600000,
-        "o": 139.4536,
-        "h": 139.6995,
-        "l": 139.4423,
-        "c": 139.67,
-        "v": 151573
-      }
-    ],
     "SPY": [
       {
         "t": 1798468200000,
@@ -2668,10 +1949,580 @@
       {
         "t": 1798470600000,
         "o": 736.21,
-        "h": 736.6,
+        "h": 736.75,
         "l": 736.21,
-        "c": 736.6,
-        "v": 48829
+        "c": 736.695,
+        "v": 56386
+      },
+      {
+        "t": 1798470660000,
+        "o": 736.6925,
+        "h": 737.155,
+        "l": 736.6925,
+        "c": 737.155,
+        "v": 40431
+      },
+      {
+        "t": 1798470720000,
+        "o": 737.15,
+        "h": 737.428,
+        "l": 737.04,
+        "c": 737.17,
+        "v": 98655
+      },
+      {
+        "t": 1798470780000,
+        "o": 737.21,
+        "h": 737.5,
+        "l": 737.14,
+        "c": 737.335,
+        "v": 58660
+      },
+      {
+        "t": 1798470840000,
+        "o": 737.27,
+        "h": 737.57,
+        "l": 737.25,
+        "c": 737.53,
+        "v": 49131
+      },
+      {
+        "t": 1798470900000,
+        "o": 737.495,
+        "h": 737.69,
+        "l": 737.35,
+        "c": 737.66,
+        "v": 53070
+      },
+      {
+        "t": 1798470960000,
+        "o": 737.64,
+        "h": 737.64,
+        "l": 737.26,
+        "c": 737.26,
+        "v": 21158
+      },
+      {
+        "t": 1798471020000,
+        "o": 737.26,
+        "h": 737.44,
+        "l": 737.19,
+        "c": 737.19,
+        "v": 32403
+      },
+      {
+        "t": 1798471080000,
+        "o": 737.2199,
+        "h": 737.5,
+        "l": 737.1918,
+        "c": 737.24,
+        "v": 17727
+      },
+      {
+        "t": 1798471140000,
+        "o": 737.28,
+        "h": 737.33,
+        "l": 737.09,
+        "c": 737.33,
+        "v": 24634
+      },
+      {
+        "t": 1798471200000,
+        "o": 737.3,
+        "h": 737.46,
+        "l": 737.22,
+        "c": 737.46,
+        "v": 23086
+      },
+      {
+        "t": 1798471260000,
+        "o": 737.45,
+        "h": 737.45,
+        "l": 737.165,
+        "c": 737.165,
+        "v": 19715
+      },
+      {
+        "t": 1798471320000,
+        "o": 737.17,
+        "h": 737.26,
+        "l": 737.0,
+        "c": 737.0701,
+        "v": 36029
+      },
+      {
+        "t": 1798471380000,
+        "o": 737.07,
+        "h": 737.19,
+        "l": 736.8695,
+        "c": 736.8695,
+        "v": 29752
+      },
+      {
+        "t": 1798471440000,
+        "o": 736.88,
+        "h": 736.9,
+        "l": 736.68,
+        "c": 736.82,
+        "v": 30044
+      },
+      {
+        "t": 1798471500000,
+        "o": 736.815,
+        "h": 736.83,
+        "l": 736.79,
+        "c": 736.79,
+        "v": 1715
+      }
+    ],
+    "NVDA": [
+      {
+        "t": 1798468200000,
+        "o": 138.655,
+        "h": 139.07,
+        "l": 137.71,
+        "c": 137.885,
+        "v": 2205347
+      },
+      {
+        "t": 1798468260000,
+        "o": 137.9,
+        "h": 139.15,
+        "l": 137.8304,
+        "c": 139.1,
+        "v": 700458
+      },
+      {
+        "t": 1798468320000,
+        "o": 139.085,
+        "h": 139.35,
+        "l": 138.53,
+        "c": 138.8601,
+        "v": 468855
+      },
+      {
+        "t": 1798468380000,
+        "o": 138.8173,
+        "h": 139.165,
+        "l": 138.4,
+        "c": 138.76,
+        "v": 514203
+      },
+      {
+        "t": 1798468440000,
+        "o": 138.74,
+        "h": 139.42,
+        "l": 138.7306,
+        "c": 139.4,
+        "v": 539192
+      },
+      {
+        "t": 1798468500000,
+        "o": 139.395,
+        "h": 139.395,
+        "l": 138.58,
+        "c": 138.59,
+        "v": 397570
+      },
+      {
+        "t": 1798468560000,
+        "o": 138.555,
+        "h": 138.64,
+        "l": 137.99,
+        "c": 138.025,
+        "v": 468638
+      },
+      {
+        "t": 1798468620000,
+        "o": 138.01,
+        "h": 138.58,
+        "l": 138.01,
+        "c": 138.555,
+        "v": 438206
+      },
+      {
+        "t": 1798468680000,
+        "o": 138.5571,
+        "h": 138.73,
+        "l": 138.36,
+        "c": 138.36,
+        "v": 357011
+      },
+      {
+        "t": 1798468740000,
+        "o": 138.38,
+        "h": 138.84,
+        "l": 138.295,
+        "c": 138.515,
+        "v": 383848
+      },
+      {
+        "t": 1798468800000,
+        "o": 138.53,
+        "h": 138.99,
+        "l": 138.46,
+        "c": 138.9694,
+        "v": 348437
+      },
+      {
+        "t": 1798468860000,
+        "o": 138.9308,
+        "h": 138.937,
+        "l": 138.474,
+        "c": 138.4853,
+        "v": 340099
+      },
+      {
+        "t": 1798468920000,
+        "o": 138.49,
+        "h": 138.62,
+        "l": 138.37,
+        "c": 138.5,
+        "v": 267605
+      },
+      {
+        "t": 1798468980000,
+        "o": 138.505,
+        "h": 138.79,
+        "l": 138.39,
+        "c": 138.4398,
+        "v": 231649
+      },
+      {
+        "t": 1798469040000,
+        "o": 138.44,
+        "h": 138.81,
+        "l": 138.43,
+        "c": 138.645,
+        "v": 223557
+      },
+      {
+        "t": 1798469100000,
+        "o": 138.62,
+        "h": 138.66,
+        "l": 138.22,
+        "c": 138.495,
+        "v": 337339
+      },
+      {
+        "t": 1798469160000,
+        "o": 138.51,
+        "h": 138.55,
+        "l": 138.2375,
+        "c": 138.29,
+        "v": 279233
+      },
+      {
+        "t": 1798469220000,
+        "o": 138.3002,
+        "h": 138.505,
+        "l": 138.195,
+        "c": 138.49,
+        "v": 339011
+      },
+      {
+        "t": 1798469280000,
+        "o": 138.4801,
+        "h": 138.625,
+        "l": 138.36,
+        "c": 138.58,
+        "v": 226746
+      },
+      {
+        "t": 1798469340000,
+        "o": 138.58,
+        "h": 138.62,
+        "l": 138.4268,
+        "c": 138.49,
+        "v": 178497
+      },
+      {
+        "t": 1798469400000,
+        "o": 138.465,
+        "h": 138.69,
+        "l": 138.16,
+        "c": 138.5486,
+        "v": 371511
+      },
+      {
+        "t": 1798469460000,
+        "o": 138.5499,
+        "h": 138.79,
+        "l": 138.45,
+        "c": 138.775,
+        "v": 302513
+      },
+      {
+        "t": 1798469520000,
+        "o": 138.7799,
+        "h": 139.14,
+        "l": 138.725,
+        "c": 139.11,
+        "v": 453136
+      },
+      {
+        "t": 1798469580000,
+        "o": 139.0932,
+        "h": 139.4,
+        "l": 139.0025,
+        "c": 139.375,
+        "v": 343766
+      },
+      {
+        "t": 1798469640000,
+        "o": 139.38,
+        "h": 139.46,
+        "l": 139.18,
+        "c": 139.25,
+        "v": 327669
+      },
+      {
+        "t": 1798469700000,
+        "o": 139.25,
+        "h": 139.2603,
+        "l": 138.94,
+        "c": 139.01,
+        "v": 337686
+      },
+      {
+        "t": 1798469760000,
+        "o": 139.025,
+        "h": 139.1,
+        "l": 138.83,
+        "c": 139.0365,
+        "v": 237748
+      },
+      {
+        "t": 1798469820000,
+        "o": 139.04,
+        "h": 139.1899,
+        "l": 139.0016,
+        "c": 139.0589,
+        "v": 195678
+      },
+      {
+        "t": 1798469880000,
+        "o": 139.055,
+        "h": 139.42,
+        "l": 138.915,
+        "c": 139.358,
+        "v": 293074
+      },
+      {
+        "t": 1798469940000,
+        "o": 139.3551,
+        "h": 139.41,
+        "l": 139.16,
+        "c": 139.18,
+        "v": 208109
+      },
+      {
+        "t": 1798470000000,
+        "o": 139.19,
+        "h": 139.5,
+        "l": 139.0,
+        "c": 139.39,
+        "v": 351993
+      },
+      {
+        "t": 1798470060000,
+        "o": 139.383,
+        "h": 139.58,
+        "l": 139.35,
+        "c": 139.51,
+        "v": 299808
+      },
+      {
+        "t": 1798470120000,
+        "o": 139.52,
+        "h": 139.72,
+        "l": 139.4906,
+        "c": 139.64,
+        "v": 362928
+      },
+      {
+        "t": 1798470180000,
+        "o": 139.64,
+        "h": 139.68,
+        "l": 139.4427,
+        "c": 139.53,
+        "v": 344741
+      },
+      {
+        "t": 1798470240000,
+        "o": 139.55,
+        "h": 139.83,
+        "l": 139.525,
+        "c": 139.7897,
+        "v": 319847
+      },
+      {
+        "t": 1798470300000,
+        "o": 139.78,
+        "h": 139.78,
+        "l": 139.57,
+        "c": 139.57,
+        "v": 231387
+      },
+      {
+        "t": 1798470360000,
+        "o": 139.575,
+        "h": 139.59,
+        "l": 139.365,
+        "c": 139.51,
+        "v": 285613
+      },
+      {
+        "t": 1798470420000,
+        "o": 139.525,
+        "h": 139.61,
+        "l": 139.3327,
+        "c": 139.44,
+        "v": 238043
+      },
+      {
+        "t": 1798470480000,
+        "o": 139.4318,
+        "h": 139.57,
+        "l": 139.41,
+        "c": 139.48,
+        "v": 169918
+      },
+      {
+        "t": 1798470540000,
+        "o": 139.48,
+        "h": 139.59,
+        "l": 139.4215,
+        "c": 139.455,
+        "v": 149843
+      },
+      {
+        "t": 1798470600000,
+        "o": 139.4536,
+        "h": 139.79,
+        "l": 139.4423,
+        "c": 139.765,
+        "v": 330684
+      },
+      {
+        "t": 1798470660000,
+        "o": 139.7601,
+        "h": 139.96,
+        "l": 139.72,
+        "c": 139.8895,
+        "v": 332526
+      },
+      {
+        "t": 1798470720000,
+        "o": 139.885,
+        "h": 140.23,
+        "l": 139.85,
+        "c": 140.0136,
+        "v": 428635
+      },
+      {
+        "t": 1798470780000,
+        "o": 140.02,
+        "h": 140.1,
+        "l": 139.96,
+        "c": 139.98,
+        "v": 233372
+      },
+      {
+        "t": 1798470840000,
+        "o": 139.97,
+        "h": 140.1,
+        "l": 139.8601,
+        "c": 140.05,
+        "v": 263026
+      },
+      {
+        "t": 1798470900000,
+        "o": 140.05,
+        "h": 140.17,
+        "l": 139.895,
+        "c": 140.0705,
+        "v": 294499
+      },
+      {
+        "t": 1798470960000,
+        "o": 140.07,
+        "h": 140.14,
+        "l": 139.93,
+        "c": 140.07,
+        "v": 401752
+      },
+      {
+        "t": 1798471020000,
+        "o": 140.065,
+        "h": 140.19,
+        "l": 139.98,
+        "c": 139.98,
+        "v": 192731
+      },
+      {
+        "t": 1798471080000,
+        "o": 140.0,
+        "h": 140.19,
+        "l": 139.97,
+        "c": 140.0801,
+        "v": 255619
+      },
+      {
+        "t": 1798471140000,
+        "o": 140.091,
+        "h": 140.1595,
+        "l": 140.0035,
+        "c": 140.13,
+        "v": 158386
+      },
+      {
+        "t": 1798471200000,
+        "o": 140.13,
+        "h": 140.2988,
+        "l": 140.0501,
+        "c": 140.295,
+        "v": 209279
+      },
+      {
+        "t": 1798471260000,
+        "o": 140.295,
+        "h": 140.3,
+        "l": 140.11,
+        "c": 140.13,
+        "v": 248244
+      },
+      {
+        "t": 1798471320000,
+        "o": 140.1245,
+        "h": 140.15,
+        "l": 139.99,
+        "c": 140.08,
+        "v": 205198
+      },
+      {
+        "t": 1798471380000,
+        "o": 140.09,
+        "h": 140.11,
+        "l": 139.87,
+        "c": 139.8733,
+        "v": 242959
+      },
+      {
+        "t": 1798471440000,
+        "o": 139.865,
+        "h": 139.9,
+        "l": 139.745,
+        "c": 139.86,
+        "v": 280611
+      },
+      {
+        "t": 1798471500000,
+        "o": 139.86,
+        "h": 139.87,
+        "l": 139.8001,
+        "c": 139.845,
+        "v": 83006
       }
     ]
   },
