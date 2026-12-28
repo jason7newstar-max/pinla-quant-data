@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-28T17:10:36.389413+00:00",
+  "as_of": "2026-12-28T17:40:34.764848+00:00",
   "market_open": true,
   "spy": {
     "symbol": "SPY",
-    "last": 737.2,
-    "bid": 737.2,
-    "ask": 737.21,
-    "volume": 11432340,
-    "mark": 737.205,
-    "change_pct": -0.40933223457573625,
+    "last": 737.58,
+    "bid": 737.56,
+    "ask": 737.58,
+    "volume": 12807757,
+    "mark": 737.5699999999999,
+    "change_pct": -0.3579968388203636,
     "close": 740.23
   },
   "qqq": {
     "symbol": "QQQ",
-    "last": 675.89,
-    "bid": 675.85,
-    "ask": 675.88,
-    "volume": 14026506,
-    "mark": 675.865,
-    "change_pct": -0.7270430644498039,
+    "last": 676.2,
+    "bid": 676.17,
+    "ask": 676.19,
+    "volume": 14838966,
+    "mark": 676.1800000000001,
+    "change_pct": -0.6815110745549595,
     "close": 680.84
   },
   "senate": {
@@ -545,63 +545,31 @@
     "match_orb": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2164.0,
-      "open_position": {
-        "symbol": "NVDA",
-        "side": "call",
-        "strike": 142.0,
-        "delta": 0.176,
-        "entry_price": 0.15,
-        "contracts": 15,
-        "total_cost": 225.0,
-        "underlying_at_open": 140.625,
-        "expiration": "2026-12-28",
-        "open_ts": "2026-12-28T16:54:04.873189+00:00",
-        "peak_bid": 0.18,
-        "current_mid": 0.12,
-        "unrealized_pnl_dollar": -37.5,
-        "unrealized_pnl_pct": -0.167
-      },
-      "closed_trades_total": 79,
-      "closed_trades_today": 2,
+      "cash": 2269.0,
+      "open_position": null,
+      "closed_trades_total": 80,
+      "closed_trades_today": 3,
       "wins": 30,
-      "win_rate": 0.38,
-      "today_pnl": 85.0,
-      "cumulative_pnl": 389.0,
-      "portfolio_value": 2344.0,
-      "roi_pct": 0.172,
+      "win_rate": 0.375,
+      "today_pnl": 10.0,
+      "cumulative_pnl": 269.0,
+      "portfolio_value": 2269.0,
+      "roi_pct": 0.1345,
       "status": "running"
     },
     "match_orbsp": {
       "name": null,
       "starting_capital": 2000.0,
-      "cash": 2169.0,
-      "open_position": {
-        "symbol": "NVDA",
-        "side": "call",
-        "strike": 141.0,
-        "delta": 0.315,
-        "entry_price": 0.19,
-        "contracts": 12,
-        "short_strike": 142.0,
-        "short_delta": 0.145,
-        "long_ask_at_open": 0.31,
-        "short_bid_at_open": 0.12,
-        "width": 1.0,
-        "total_cost": 228.0,
-        "underlying_at_open": 140.4728,
-        "expiration": "2026-12-28",
-        "open_ts": "2026-12-28T16:49:53.513722+00:00",
-        "peak_bid": 0.28
-      },
-      "closed_trades_total": 19,
-      "closed_trades_today": 1,
+      "cash": 2277.0,
+      "open_position": null,
+      "closed_trades_total": 20,
+      "closed_trades_today": 2,
       "wins": 8,
-      "win_rate": 0.421,
-      "today_pnl": -120.0,
-      "cumulative_pnl": 397.0,
-      "portfolio_value": 2397.0,
-      "roi_pct": 0.1985,
+      "win_rate": 0.4,
+      "today_pnl": -240.0,
+      "cumulative_pnl": 277.0,
+      "portfolio_value": 2277.0,
+      "roi_pct": 0.1385,
       "status": "running"
     },
     "match_filt": {
@@ -962,19 +930,19 @@
       "portfolio_value": 2475.0
     },
     {
-      "name": "match_orbsp",
-      "roi_pct": 0.1985,
-      "portfolio_value": 2397.0
-    },
-    {
       "name": "match_trail10",
       "roi_pct": 0.174,
       "portfolio_value": 2348.0
     },
     {
+      "name": "match_orbsp",
+      "roi_pct": 0.1385,
+      "portfolio_value": 2277.0
+    },
+    {
       "name": "match_orb",
-      "roi_pct": 0.172,
-      "portfolio_value": 2344.0
+      "roi_pct": 0.1345,
+      "portfolio_value": 2269.0
     },
     {
       "name": "bearcall_spy",
@@ -1114,51 +1082,122 @@
   ],
   "events": [
     {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.11,
-      "ask": 0.12,
-      "pnl_pct": -0.267,
-      "reason": "holding -27%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:10:18.445670+00:00",
-      "_strategy": "match_orb"
+      "action": "day_stop",
+      "day_start_cash": 2517.0,
+      "cash": 2277.0,
+      "limit": 0.08,
+      "ts": "2026-12-28T17:39:54.407661+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "close",
+      "symbol": "NVDA",
+      "side": "call",
+      "strike": 141.0,
+      "delta": 0.315,
+      "entry_price": 0.19,
+      "contracts": 12,
+      "short_strike": 142.0,
+      "short_delta": 0.145,
+      "long_ask_at_open": 0.31,
+      "short_bid_at_open": 0.12,
+      "width": 1.0,
+      "total_cost": 228.0,
+      "underlying_at_open": 140.4728,
+      "expiration": "2026-12-28",
+      "open_ts": "2026-12-28T16:49:53.513722+00:00",
+      "peak_bid": 0.28,
+      "close_price": 0.09,
+      "close_proceeds": 108.0,
+      "pnl_dollar": -120.0,
+      "pnl_pct": -0.526,
+      "close_reason": "SL -53%",
+      "close_ts": "2026-12-28T17:35:46.461075+00:00",
+      "ts": "2026-12-28T17:35:46.461645+00:00",
+      "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
-      "close": false,
-      "exit_price": 0.2,
-      "ask": 0.23,
-      "pnl_pct": 0.053,
-      "reason": "holding +5%",
+      "close": true,
+      "exit_price": 0.09,
+      "ask": 0.11,
+      "pnl_pct": -0.526,
+      "reason": "SL -53%",
       "peak_bid": 0.28,
-      "ts": "2026-12-28T17:10:03.033063+00:00",
+      "ts": "2026-12-28T17:35:46.460967+00:00",
       "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.14,
-      "ask": 0.15,
-      "pnl_pct": -0.067,
-      "reason": "holding -7%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:09:17.940415+00:00",
-      "_strategy": "match_orb"
+      "exit_price": 0.1,
+      "ask": 0.12,
+      "pnl_pct": -0.474,
+      "reason": "holding -47%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:35:13.026944+00:00",
+      "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.23,
-      "ask": 0.25,
-      "pnl_pct": 0.211,
-      "reason": "holding +21%",
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
       "peak_bid": 0.28,
-      "ts": "2026-12-28T17:09:02.982097+00:00",
+      "ts": "2026-12-28T17:34:13.024821+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:33:12.972987+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:32:11.993645+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:31:11.483131+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:30:11.481706+00:00",
       "_strategy": "match_orbsp"
     },
     {
@@ -1166,239 +1205,23 @@
       "src": "stream",
       "close": false,
       "exit_price": 0.13,
-      "ask": 0.14,
-      "pnl_pct": -0.133,
-      "reason": "holding -13%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:08:17.006026+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.23,
-      "ask": 0.25,
-      "pnl_pct": 0.211,
-      "reason": "holding +21%",
+      "ask": 0.15,
+      "pnl_pct": -0.316,
+      "reason": "holding -32%",
       "peak_bid": 0.28,
-      "ts": "2026-12-28T17:08:02.057882+00:00",
+      "ts": "2026-12-28T17:29:10.993664+00:00",
       "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.15,
+      "exit_price": 0.14,
       "ask": 0.16,
-      "pnl_pct": 0.0,
-      "reason": "holding +0%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:07:16.051900+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.23,
-      "ask": 0.25,
-      "pnl_pct": 0.211,
-      "reason": "holding +21%",
+      "pnl_pct": -0.263,
+      "reason": "holding -26%",
       "peak_bid": 0.28,
-      "ts": "2026-12-28T17:07:02.052145+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.14,
-      "ask": 0.15,
-      "pnl_pct": -0.067,
-      "reason": "holding -7%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:06:15.976296+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.24,
-      "ask": 0.26,
-      "pnl_pct": 0.263,
-      "reason": "holding +26%",
-      "peak_bid": 0.28,
-      "ts": "2026-12-28T17:06:02.050271+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.16,
-      "ask": 0.17,
-      "pnl_pct": 0.067,
-      "reason": "holding +7%",
-      "peak_bid": 0.18,
-      "ts": "2026-12-28T17:05:15.056788+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.28,
-      "ask": 0.3,
-      "pnl_pct": 0.474,
-      "reason": "holding +47%",
-      "peak_bid": 0.28,
-      "ts": "2026-12-28T17:05:02.048218+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.17,
-      "ask": 0.18,
-      "pnl_pct": 0.133,
-      "reason": "holding +13%",
-      "peak_bid": 0.17,
-      "ts": "2026-12-28T17:04:14.060487+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.26,
-      "ask": 0.28,
-      "pnl_pct": 0.368,
-      "reason": "holding +37%",
-      "peak_bid": 0.26,
-      "ts": "2026-12-28T17:04:01.065910+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.13,
-      "ask": 0.14,
-      "pnl_pct": -0.133,
-      "reason": "holding -13%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T17:03:13.965788+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.22,
-      "ask": 0.24,
-      "pnl_pct": 0.158,
-      "reason": "holding +16%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T17:03:01.017674+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.12,
-      "ask": 0.13,
-      "pnl_pct": -0.2,
-      "reason": "holding -20%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T17:02:12.067605+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.2,
-      "ask": 0.22,
-      "pnl_pct": 0.053,
-      "reason": "holding +5%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T17:02:00.972781+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.1,
-      "ask": 0.11,
-      "pnl_pct": -0.333,
-      "reason": "holding -33%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T17:01:11.990092+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.17,
-      "ask": 0.19,
-      "pnl_pct": -0.105,
-      "reason": "holding -11%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T17:01:00.089904+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.13,
-      "ask": 0.14,
-      "pnl_pct": -0.133,
-      "reason": "holding -13%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T17:00:10.986838+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.21,
-      "ask": 0.23,
-      "pnl_pct": 0.105,
-      "reason": "holding +11%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T17:00:00.088434+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.12,
-      "ask": 0.13,
-      "pnl_pct": -0.2,
-      "reason": "holding -20%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:59:10.017271+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.21,
-      "ask": 0.23,
-      "pnl_pct": 0.105,
-      "reason": "holding +11%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:58:59.583570+00:00",
+      "ts": "2026-12-28T17:28:10.491574+00:00",
       "_strategy": "match_orbsp"
     },
     {
@@ -1406,111 +1229,39 @@
       "src": "stream",
       "close": false,
       "exit_price": 0.11,
-      "ask": 0.12,
-      "pnl_pct": -0.267,
-      "reason": "holding -27%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:58:09.088619+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.2,
-      "ask": 0.22,
-      "pnl_pct": 0.053,
-      "reason": "holding +5%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:57:59.487455+00:00",
+      "ask": 0.13,
+      "pnl_pct": -0.421,
+      "reason": "holding -42%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:27:10.034076+00:00",
       "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.13,
+      "exit_price": 0.12,
       "ask": 0.14,
-      "pnl_pct": -0.133,
-      "reason": "holding -13%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:57:08.091022+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.18,
-      "ask": 0.2,
-      "pnl_pct": -0.053,
-      "reason": "holding -5%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:56:59.093924+00:00",
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:26:09.515197+00:00",
       "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.11,
-      "ask": 0.12,
-      "pnl_pct": -0.267,
-      "reason": "holding -27%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:56:07.549865+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.16,
-      "ask": 0.19,
-      "pnl_pct": -0.158,
-      "reason": "holding -16%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:55:58.996079+00:00",
+      "exit_price": 0.12,
+      "ask": 0.14,
+      "pnl_pct": -0.368,
+      "reason": "holding -37%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:25:09.112801+00:00",
       "_strategy": "match_orbsp"
     },
     {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.1,
-      "ask": 0.11,
-      "pnl_pct": -0.333,
-      "reason": "holding -33%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:55:07.101386+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.16,
-      "ask": 0.18,
-      "pnl_pct": -0.158,
-      "reason": "holding -16%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:54:58.101028+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.14,
-      "ask": 0.15,
-      "pnl_pct": -0.067,
-      "reason": "holding -7%",
-      "peak_bid": 0.15,
-      "ts": "2026-12-28T16:54:06.110581+00:00",
-      "_strategy": "match_orb"
-    },
-    {
-      "action": "open",
+      "action": "close",
       "symbol": "NVDA",
       "side": "call",
       "strike": 142.0,
@@ -1521,7 +1272,254 @@
       "underlying_at_open": 140.625,
       "expiration": "2026-12-28",
       "open_ts": "2026-12-28T16:54:04.873189+00:00",
-      "ts": "2026-12-28T16:54:04.874525+00:00",
+      "peak_bid": 0.18,
+      "close_price": 0.07,
+      "close_proceeds": 105.0,
+      "pnl_dollar": -120.0,
+      "pnl_pct": -0.533,
+      "close_reason": "SL -53%",
+      "close_ts": "2026-12-28T17:24:51.085385+00:00",
+      "ts": "2026-12-28T17:24:51.086878+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": true,
+      "exit_price": 0.07,
+      "ask": 0.08,
+      "pnl_pct": -0.533,
+      "reason": "SL -53%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:24:51.085262+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.08,
+      "ask": 0.09,
+      "pnl_pct": -0.467,
+      "reason": "holding -47%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:24:28.108743+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.14,
+      "ask": 0.16,
+      "pnl_pct": -0.263,
+      "reason": "holding -26%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:24:08.591269+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.08,
+      "ask": 0.09,
+      "pnl_pct": -0.467,
+      "reason": "holding -47%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:23:28.028908+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.14,
+      "ask": 0.16,
+      "pnl_pct": -0.263,
+      "reason": "holding -26%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:23:08.587634+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.08,
+      "ask": 0.09,
+      "pnl_pct": -0.467,
+      "reason": "holding -47%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:22:26.094510+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.16,
+      "ask": 0.18,
+      "pnl_pct": -0.158,
+      "reason": "holding -16%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:22:08.073566+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.09,
+      "ask": 0.1,
+      "pnl_pct": -0.4,
+      "reason": "holding -40%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:21:25.578484+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.16,
+      "ask": 0.18,
+      "pnl_pct": -0.158,
+      "reason": "holding -16%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:21:08.070424+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.1,
+      "ask": 0.11,
+      "pnl_pct": -0.333,
+      "reason": "holding -33%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:20:25.128030+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.17,
+      "ask": 0.19,
+      "pnl_pct": -0.105,
+      "reason": "holding -11%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:20:08.066221+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.1,
+      "ask": 0.11,
+      "pnl_pct": -0.333,
+      "reason": "holding -33%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:19:25.029444+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.19,
+      "ask": 0.21,
+      "pnl_pct": 0.0,
+      "reason": "holding +0%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:19:08.063806+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.09,
+      "ask": 0.1,
+      "pnl_pct": -0.4,
+      "reason": "holding -40%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:18:24.141644+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.2,
+      "pnl_pct": -0.053,
+      "reason": "holding -5%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:18:07.139088+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.09,
+      "ask": 0.1,
+      "pnl_pct": -0.4,
+      "reason": "holding -40%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:17:24.041347+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.18,
+      "ask": 0.2,
+      "pnl_pct": -0.053,
+      "reason": "holding -5%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:17:07.038032+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.11,
+      "ask": 0.12,
+      "pnl_pct": -0.267,
+      "reason": "holding -27%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:16:23.102919+00:00",
+      "_strategy": "match_orb"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.22,
+      "ask": 0.24,
+      "pnl_pct": 0.158,
+      "reason": "holding +16%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:16:06.148932+00:00",
+      "_strategy": "match_orbsp"
+    },
+    {
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.11,
+      "ask": 0.12,
+      "pnl_pct": -0.267,
+      "reason": "holding -27%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:15:22.592071+00:00",
       "_strategy": "match_orb"
     },
     {
@@ -1532,1252 +1530,60 @@
       "ask": 0.23,
       "pnl_pct": 0.105,
       "reason": "holding +11%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:53:58.005285+00:00",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:15:06.112042+00:00",
       "_strategy": "match_orbsp"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.19,
-      "ask": 0.22,
-      "pnl_pct": 0.0,
-      "reason": "holding +0%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:52:57.109262+00:00",
-      "_strategy": "match_orbsp"
+      "exit_price": 0.11,
+      "ask": 0.12,
+      "pnl_pct": -0.267,
+      "reason": "holding -27%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:14:22.076415+00:00",
+      "_strategy": "match_orb"
     },
     {
       "action": "monitor",
       "src": "stream",
       "close": false,
-      "exit_price": 0.22,
-      "ask": 0.24,
-      "pnl_pct": 0.158,
-      "reason": "holding +16%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:51:57.093059+00:00",
-      "_strategy": "match_orbsp"
-    },
-    {
-      "action": "monitor",
-      "src": "stream",
-      "close": false,
-      "exit_price": 0.22,
+      "exit_price": 0.21,
       "ask": 0.23,
-      "pnl_pct": 0.158,
-      "reason": "holding +16%",
-      "peak_bid": 0.24,
-      "ts": "2026-12-28T16:50:57.090568+00:00",
+      "pnl_pct": 0.105,
+      "reason": "holding +11%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:14:04.920670+00:00",
       "_strategy": "match_orbsp"
     },
     {
-      "action": "close",
-      "symbol": "NVDA",
-      "side": "call",
-      "strike": 141.0,
-      "delta": 0.171,
-      "entry_price": 0.16,
-      "contracts": 13,
-      "total_cost": 208.0,
-      "underlying_at_open": 139.72,
-      "expiration": "2026-12-28",
-      "open_ts": "2026-12-28T16:08:56.471558+00:00",
-      "peak_bid": 0.35,
-      "close_price": 0.35,
-      "close_proceeds": 455.0,
-      "pnl_dollar": 247.0,
-      "pnl_pct": 1.188,
-      "close_reason": "TP +119%",
-      "close_ts": "2026-12-28T16:50:16.542629+00:00",
-      "ts": "2026-12-28T16:50:16.543896+00:00",
+      "action": "monitor",
+      "src": "stream",
+      "close": false,
+      "exit_price": 0.12,
+      "ask": 0.13,
+      "pnl_pct": -0.2,
+      "reason": "holding -20%",
+      "peak_bid": 0.18,
+      "ts": "2026-12-28T17:13:22.042430+00:00",
       "_strategy": "match_orb"
     },
     {
       "action": "monitor",
       "src": "stream",
-      "close": true,
-      "exit_price": 0.35,
-      "ask": 0.34,
-      "pnl_pct": 1.187,
-      "reason": "TP +119%",
-      "peak_bid": 0.35,
-      "ts": "2026-12-28T16:50:16.542511+00:00",
-      "_strategy": "match_orb"
+      "close": false,
+      "exit_price": 0.23,
+      "ask": 0.25,
+      "pnl_pct": 0.211,
+      "reason": "holding +21%",
+      "peak_bid": 0.28,
+      "ts": "2026-12-28T17:13:04.530202+00:00",
+      "_strategy": "match_orbsp"
     }
   ],
   "chart_data": {
-    "SPY": [
-      {
-        "t": 1798468200000,
-        "o": 736.53,
-        "h": 737.1599,
-        "l": 736.29,
-        "c": 736.76,
-        "v": 191120
-      },
-      {
-        "t": 1798468260000,
-        "o": 736.76,
-        "h": 737.31,
-        "l": 736.5,
-        "c": 737.31,
-        "v": 73881
-      },
-      {
-        "t": 1798468320000,
-        "o": 737.26,
-        "h": 737.34,
-        "l": 736.32,
-        "c": 736.44,
-        "v": 88988
-      },
-      {
-        "t": 1798468380000,
-        "o": 736.41,
-        "h": 736.7225,
-        "l": 736.09,
-        "c": 736.28,
-        "v": 57741
-      },
-      {
-        "t": 1798468440000,
-        "o": 736.33,
-        "h": 736.71,
-        "l": 736.18,
-        "c": 736.71,
-        "v": 40742
-      },
-      {
-        "t": 1798468500000,
-        "o": 736.7,
-        "h": 736.7,
-        "l": 735.89,
-        "c": 735.89,
-        "v": 52010
-      },
-      {
-        "t": 1798468560000,
-        "o": 735.89,
-        "h": 736.055,
-        "l": 735.51,
-        "c": 735.54,
-        "v": 48793
-      },
-      {
-        "t": 1798468620000,
-        "o": 735.54,
-        "h": 735.983,
-        "l": 735.495,
-        "c": 735.98,
-        "v": 37314
-      },
-      {
-        "t": 1798468680000,
-        "o": 735.96,
-        "h": 736.0,
-        "l": 735.3803,
-        "c": 735.39,
-        "v": 35595
-      },
-      {
-        "t": 1798468740000,
-        "o": 735.4,
-        "h": 735.72,
-        "l": 735.36,
-        "c": 735.37,
-        "v": 43452
-      },
-      {
-        "t": 1798468800000,
-        "o": 735.44,
-        "h": 735.58,
-        "l": 735.22,
-        "c": 735.36,
-        "v": 49646
-      },
-      {
-        "t": 1798468860000,
-        "o": 735.33,
-        "h": 735.34,
-        "l": 735.11,
-        "c": 735.3,
-        "v": 47671
-      },
-      {
-        "t": 1798468920000,
-        "o": 735.295,
-        "h": 735.44,
-        "l": 735.17,
-        "c": 735.3158,
-        "v": 27948
-      },
-      {
-        "t": 1798468980000,
-        "o": 735.26,
-        "h": 735.34,
-        "l": 734.78,
-        "c": 734.79,
-        "v": 58984
-      },
-      {
-        "t": 1798469040000,
-        "o": 734.8,
-        "h": 735.23,
-        "l": 734.78,
-        "c": 734.92,
-        "v": 42423
-      },
-      {
-        "t": 1798469100000,
-        "o": 734.91,
-        "h": 735.45,
-        "l": 734.78,
-        "c": 735.355,
-        "v": 103557
-      },
-      {
-        "t": 1798469160000,
-        "o": 735.3725,
-        "h": 735.6,
-        "l": 735.29,
-        "c": 735.3101,
-        "v": 35961
-      },
-      {
-        "t": 1798469220000,
-        "o": 735.335,
-        "h": 735.7,
-        "l": 735.2405,
-        "c": 735.69,
-        "v": 47138
-      },
-      {
-        "t": 1798469280000,
-        "o": 735.69,
-        "h": 735.74,
-        "l": 735.4126,
-        "c": 735.7,
-        "v": 38317
-      },
-      {
-        "t": 1798469340000,
-        "o": 735.71,
-        "h": 735.8205,
-        "l": 735.54,
-        "c": 735.69,
-        "v": 35040
-      },
-      {
-        "t": 1798469400000,
-        "o": 735.64,
-        "h": 735.85,
-        "l": 735.35,
-        "c": 735.6,
-        "v": 34994
-      },
-      {
-        "t": 1798469460000,
-        "o": 735.59,
-        "h": 735.6975,
-        "l": 735.44,
-        "c": 735.69,
-        "v": 36927
-      },
-      {
-        "t": 1798469520000,
-        "o": 735.65,
-        "h": 735.83,
-        "l": 735.54,
-        "c": 735.64,
-        "v": 33445
-      },
-      {
-        "t": 1798469580000,
-        "o": 735.65,
-        "h": 736.12,
-        "l": 735.56,
-        "c": 736.08,
-        "v": 47629
-      },
-      {
-        "t": 1798469640000,
-        "o": 736.09,
-        "h": 736.2098,
-        "l": 735.98,
-        "c": 736.15,
-        "v": 32312
-      },
-      {
-        "t": 1798469700000,
-        "o": 736.1,
-        "h": 736.165,
-        "l": 735.88,
-        "c": 735.9001,
-        "v": 24585
-      },
-      {
-        "t": 1798469760000,
-        "o": 735.9001,
-        "h": 735.96,
-        "l": 735.71,
-        "c": 735.95,
-        "v": 33605
-      },
-      {
-        "t": 1798469820000,
-        "o": 735.95,
-        "h": 736.0,
-        "l": 735.78,
-        "c": 735.86,
-        "v": 21197
-      },
-      {
-        "t": 1798469880000,
-        "o": 735.84,
-        "h": 736.04,
-        "l": 735.78,
-        "c": 735.96,
-        "v": 18362
-      },
-      {
-        "t": 1798469940000,
-        "o": 735.96,
-        "h": 736.05,
-        "l": 735.84,
-        "c": 735.84,
-        "v": 14920
-      },
-      {
-        "t": 1798470000000,
-        "o": 735.82,
-        "h": 736.04,
-        "l": 735.468,
-        "c": 735.468,
-        "v": 42585
-      },
-      {
-        "t": 1798470060000,
-        "o": 735.5,
-        "h": 735.691,
-        "l": 735.5,
-        "c": 735.58,
-        "v": 17923
-      },
-      {
-        "t": 1798470120000,
-        "o": 735.62,
-        "h": 735.84,
-        "l": 735.6,
-        "c": 735.82,
-        "v": 28126
-      },
-      {
-        "t": 1798470180000,
-        "o": 735.8,
-        "h": 735.8897,
-        "l": 735.61,
-        "c": 735.652,
-        "v": 27187
-      },
-      {
-        "t": 1798470240000,
-        "o": 735.68,
-        "h": 736.05,
-        "l": 735.66,
-        "c": 736.01,
-        "v": 32090
-      },
-      {
-        "t": 1798470300000,
-        "o": 736.03,
-        "h": 736.07,
-        "l": 735.8401,
-        "c": 735.89,
-        "v": 27322
-      },
-      {
-        "t": 1798470360000,
-        "o": 735.92,
-        "h": 736.07,
-        "l": 735.7701,
-        "c": 736.04,
-        "v": 6810
-      },
-      {
-        "t": 1798470420000,
-        "o": 736.05,
-        "h": 736.18,
-        "l": 735.921,
-        "c": 736.08,
-        "v": 21371
-      },
-      {
-        "t": 1798470480000,
-        "o": 736.06,
-        "h": 736.075,
-        "l": 735.96,
-        "c": 736.0,
-        "v": 15024
-      },
-      {
-        "t": 1798470540000,
-        "o": 735.98,
-        "h": 736.31,
-        "l": 735.97,
-        "c": 736.19,
-        "v": 25551
-      },
-      {
-        "t": 1798470600000,
-        "o": 736.21,
-        "h": 736.75,
-        "l": 736.21,
-        "c": 736.695,
-        "v": 56386
-      },
-      {
-        "t": 1798470660000,
-        "o": 736.6925,
-        "h": 737.155,
-        "l": 736.6925,
-        "c": 737.155,
-        "v": 40431
-      },
-      {
-        "t": 1798470720000,
-        "o": 737.15,
-        "h": 737.428,
-        "l": 737.04,
-        "c": 737.17,
-        "v": 98655
-      },
-      {
-        "t": 1798470780000,
-        "o": 737.21,
-        "h": 737.5,
-        "l": 737.14,
-        "c": 737.335,
-        "v": 58660
-      },
-      {
-        "t": 1798470840000,
-        "o": 737.27,
-        "h": 737.57,
-        "l": 737.25,
-        "c": 737.53,
-        "v": 49131
-      },
-      {
-        "t": 1798470900000,
-        "o": 737.495,
-        "h": 737.69,
-        "l": 737.35,
-        "c": 737.66,
-        "v": 53070
-      },
-      {
-        "t": 1798470960000,
-        "o": 737.64,
-        "h": 737.64,
-        "l": 737.26,
-        "c": 737.26,
-        "v": 21158
-      },
-      {
-        "t": 1798471020000,
-        "o": 737.26,
-        "h": 737.44,
-        "l": 737.19,
-        "c": 737.19,
-        "v": 32403
-      },
-      {
-        "t": 1798471080000,
-        "o": 737.2199,
-        "h": 737.5,
-        "l": 737.1918,
-        "c": 737.24,
-        "v": 17727
-      },
-      {
-        "t": 1798471140000,
-        "o": 737.28,
-        "h": 737.33,
-        "l": 737.09,
-        "c": 737.33,
-        "v": 24634
-      },
-      {
-        "t": 1798471200000,
-        "o": 737.3,
-        "h": 737.46,
-        "l": 737.22,
-        "c": 737.46,
-        "v": 23086
-      },
-      {
-        "t": 1798471260000,
-        "o": 737.45,
-        "h": 737.45,
-        "l": 737.165,
-        "c": 737.165,
-        "v": 19715
-      },
-      {
-        "t": 1798471320000,
-        "o": 737.17,
-        "h": 737.26,
-        "l": 737.0,
-        "c": 737.0701,
-        "v": 36029
-      },
-      {
-        "t": 1798471380000,
-        "o": 737.07,
-        "h": 737.19,
-        "l": 736.8695,
-        "c": 736.8695,
-        "v": 29752
-      },
-      {
-        "t": 1798471440000,
-        "o": 736.88,
-        "h": 736.9,
-        "l": 736.68,
-        "c": 736.82,
-        "v": 30044
-      },
-      {
-        "t": 1798471500000,
-        "o": 736.815,
-        "h": 737.19,
-        "l": 736.71,
-        "c": 737.13,
-        "v": 15641
-      },
-      {
-        "t": 1798471560000,
-        "o": 737.14,
-        "h": 737.14,
-        "l": 736.79,
-        "c": 736.79,
-        "v": 10382
-      },
-      {
-        "t": 1798471620000,
-        "o": 736.7951,
-        "h": 737.2,
-        "l": 736.79,
-        "c": 737.135,
-        "v": 19020
-      },
-      {
-        "t": 1798471680000,
-        "o": 737.15,
-        "h": 737.24,
-        "l": 737.02,
-        "c": 737.11,
-        "v": 15875
-      },
-      {
-        "t": 1798471740000,
-        "o": 737.12,
-        "h": 737.36,
-        "l": 737.11,
-        "c": 737.32,
-        "v": 25276
-      },
-      {
-        "t": 1798471800000,
-        "o": 737.305,
-        "h": 737.4,
-        "l": 737.2,
-        "c": 737.3717,
-        "v": 27448
-      },
-      {
-        "t": 1798471860000,
-        "o": 737.4,
-        "h": 737.4,
-        "l": 737.165,
-        "c": 737.23,
-        "v": 22890
-      },
-      {
-        "t": 1798471920000,
-        "o": 737.235,
-        "h": 737.255,
-        "l": 736.94,
-        "c": 736.94,
-        "v": 10906
-      },
-      {
-        "t": 1798471980000,
-        "o": 736.97,
-        "h": 737.2,
-        "l": 736.97,
-        "c": 737.16,
-        "v": 12090
-      },
-      {
-        "t": 1798472040000,
-        "o": 737.1701,
-        "h": 737.21,
-        "l": 737.11,
-        "c": 737.14,
-        "v": 15377
-      },
-      {
-        "t": 1798472100000,
-        "o": 737.13,
-        "h": 737.18,
-        "l": 736.89,
-        "c": 736.89,
-        "v": 15079
-      },
-      {
-        "t": 1798472160000,
-        "o": 736.9068,
-        "h": 737.05,
-        "l": 736.85,
-        "c": 736.93,
-        "v": 19649
-      },
-      {
-        "t": 1798472220000,
-        "o": 736.94,
-        "h": 737.07,
-        "l": 736.87,
-        "c": 737.03,
-        "v": 22037
-      },
-      {
-        "t": 1798472280000,
-        "o": 737.0301,
-        "h": 737.07,
-        "l": 736.98,
-        "c": 737.027966,
-        "v": 9776
-      },
-      {
-        "t": 1798472340000,
-        "o": 737.015,
-        "h": 737.05,
-        "l": 736.7,
-        "c": 736.85,
-        "v": 36154
-      },
-      {
-        "t": 1798472400000,
-        "o": 736.83,
-        "h": 736.91,
-        "l": 736.739,
-        "c": 736.82,
-        "v": 16194
-      },
-      {
-        "t": 1798472460000,
-        "o": 736.7998,
-        "h": 736.84,
-        "l": 736.56,
-        "c": 736.5899,
-        "v": 22788
-      },
-      {
-        "t": 1798472520000,
-        "o": 736.5799,
-        "h": 736.6608,
-        "l": 736.54,
-        "c": 736.555,
-        "v": 30647
-      },
-      {
-        "t": 1798472580000,
-        "o": 736.56,
-        "h": 736.6499,
-        "l": 736.5308,
-        "c": 736.57,
-        "v": 26871
-      },
-      {
-        "t": 1798472640000,
-        "o": 736.5611,
-        "h": 736.58,
-        "l": 736.164,
-        "c": 736.185,
-        "v": 36458
-      },
-      {
-        "t": 1798472700000,
-        "o": 736.18,
-        "h": 736.365,
-        "l": 736.0776,
-        "c": 736.269,
-        "v": 53662
-      },
-      {
-        "t": 1798472760000,
-        "o": 736.26,
-        "h": 736.319,
-        "l": 735.955,
-        "c": 735.955,
-        "v": 31020
-      },
-      {
-        "t": 1798472820000,
-        "o": 735.92,
-        "h": 736.09,
-        "l": 735.8901,
-        "c": 735.8978,
-        "v": 37475
-      },
-      {
-        "t": 1798472880000,
-        "o": 735.9201,
-        "h": 736.1538,
-        "l": 735.89,
-        "c": 736.12,
-        "v": 30793
-      },
-      {
-        "t": 1798472940000,
-        "o": 736.12,
-        "h": 736.64,
-        "l": 736.12,
-        "c": 736.6,
-        "v": 48137
-      },
-      {
-        "t": 1798473000000,
-        "o": 736.59,
-        "h": 736.6,
-        "l": 736.18,
-        "c": 736.2,
-        "v": 29268
-      },
-      {
-        "t": 1798473060000,
-        "o": 736.205,
-        "h": 736.34,
-        "l": 736.18,
-        "c": 736.21,
-        "v": 14520
-      },
-      {
-        "t": 1798473120000,
-        "o": 736.2399,
-        "h": 736.28,
-        "l": 736.16,
-        "c": 736.19,
-        "v": 8872
-      },
-      {
-        "t": 1798473180000,
-        "o": 736.23,
-        "h": 736.3648,
-        "l": 736.17,
-        "c": 736.335,
-        "v": 20186
-      },
-      {
-        "t": 1798473240000,
-        "o": 736.32,
-        "h": 736.4599,
-        "l": 736.32,
-        "c": 736.37,
-        "v": 19105
-      },
-      {
-        "t": 1798473300000,
-        "o": 736.31,
-        "h": 736.31,
-        "l": 736.17,
-        "c": 736.1722,
-        "v": 8517
-      },
-      {
-        "t": 1798473360000,
-        "o": 736.1752,
-        "h": 736.2095,
-        "l": 735.9301,
-        "c": 736.0,
-        "v": 15595
-      },
-      {
-        "t": 1798473420000,
-        "o": 736.0,
-        "h": 736.11,
-        "l": 735.9601,
-        "c": 735.97,
-        "v": 12204
-      },
-      {
-        "t": 1798473480000,
-        "o": 735.99,
-        "h": 736.12,
-        "l": 735.98,
-        "c": 736.0,
-        "v": 12141
-      },
-      {
-        "t": 1798473540000,
-        "o": 736.0008,
-        "h": 736.1,
-        "l": 735.84,
-        "c": 736.1,
-        "v": 10669
-      },
-      {
-        "t": 1798473600000,
-        "o": 736.1,
-        "h": 736.14,
-        "l": 735.86,
-        "c": 736.0301,
-        "v": 23440
-      },
-      {
-        "t": 1798473660000,
-        "o": 736.0,
-        "h": 736.2,
-        "l": 735.96,
-        "c": 736.02,
-        "v": 25428
-      },
-      {
-        "t": 1798473720000,
-        "o": 736.092,
-        "h": 736.092,
-        "l": 735.9,
-        "c": 735.98,
-        "v": 14790
-      },
-      {
-        "t": 1798473780000,
-        "o": 735.97,
-        "h": 735.97,
-        "l": 735.72,
-        "c": 735.7351,
-        "v": 15263
-      },
-      {
-        "t": 1798473840000,
-        "o": 735.75,
-        "h": 735.905,
-        "l": 735.72,
-        "c": 735.85,
-        "v": 30346
-      },
-      {
-        "t": 1798473900000,
-        "o": 735.85,
-        "h": 735.86,
-        "l": 735.7415,
-        "c": 735.8192,
-        "v": 11556
-      },
-      {
-        "t": 1798473960000,
-        "o": 735.81,
-        "h": 735.83,
-        "l": 735.67,
-        "c": 735.79,
-        "v": 11457
-      },
-      {
-        "t": 1798474020000,
-        "o": 735.8,
-        "h": 735.85,
-        "l": 735.6118,
-        "c": 735.7,
-        "v": 14460
-      },
-      {
-        "t": 1798474080000,
-        "o": 735.71,
-        "h": 735.74,
-        "l": 735.58,
-        "c": 735.73,
-        "v": 12139
-      },
-      {
-        "t": 1798474140000,
-        "o": 735.76,
-        "h": 735.935,
-        "l": 735.72,
-        "c": 735.75,
-        "v": 21907
-      },
-      {
-        "t": 1798474200000,
-        "o": 735.75,
-        "h": 736.15,
-        "l": 735.74,
-        "c": 736.09,
-        "v": 21510
-      },
-      {
-        "t": 1798474260000,
-        "o": 736.08,
-        "h": 736.09,
-        "l": 735.93,
-        "c": 735.93,
-        "v": 13990
-      },
-      {
-        "t": 1798474320000,
-        "o": 735.95,
-        "h": 736.25,
-        "l": 735.93,
-        "c": 736.2,
-        "v": 27253
-      },
-      {
-        "t": 1798474380000,
-        "o": 736.21,
-        "h": 736.295,
-        "l": 736.09,
-        "c": 736.13,
-        "v": 32158
-      },
-      {
-        "t": 1798474440000,
-        "o": 736.11,
-        "h": 736.22,
-        "l": 736.05,
-        "c": 736.22,
-        "v": 12136
-      },
-      {
-        "t": 1798474500000,
-        "o": 736.23,
-        "h": 736.28,
-        "l": 736.12,
-        "c": 736.155,
-        "v": 22975
-      },
-      {
-        "t": 1798474560000,
-        "o": 736.155,
-        "h": 736.31,
-        "l": 736.12,
-        "c": 736.3,
-        "v": 22747
-      },
-      {
-        "t": 1798474620000,
-        "o": 736.3,
-        "h": 736.33,
-        "l": 736.1306,
-        "c": 736.1306,
-        "v": 16585
-      },
-      {
-        "t": 1798474680000,
-        "o": 736.17,
-        "h": 736.365,
-        "l": 736.17,
-        "c": 736.35,
-        "v": 11106
-      },
-      {
-        "t": 1798474740000,
-        "o": 736.32,
-        "h": 736.44,
-        "l": 736.31,
-        "c": 736.31,
-        "v": 17249
-      },
-      {
-        "t": 1798474800000,
-        "o": 736.31,
-        "h": 736.36,
-        "l": 736.2,
-        "c": 736.27,
-        "v": 22884
-      },
-      {
-        "t": 1798474860000,
-        "o": 736.25,
-        "h": 736.35,
-        "l": 736.21,
-        "c": 736.29,
-        "v": 6682
-      },
-      {
-        "t": 1798474920000,
-        "o": 736.23,
-        "h": 736.31,
-        "l": 736.2,
-        "c": 736.28,
-        "v": 67948
-      },
-      {
-        "t": 1798474980000,
-        "o": 736.27,
-        "h": 736.28,
-        "l": 736.05,
-        "c": 736.11,
-        "v": 58859
-      },
-      {
-        "t": 1798475040000,
-        "o": 736.13,
-        "h": 736.29,
-        "l": 736.11,
-        "c": 736.18,
-        "v": 17671
-      },
-      {
-        "t": 1798475100000,
-        "o": 736.18,
-        "h": 736.2598,
-        "l": 735.96,
-        "c": 736.01,
-        "v": 19992
-      },
-      {
-        "t": 1798475160000,
-        "o": 736.01,
-        "h": 736.13,
-        "l": 735.98,
-        "c": 736.09,
-        "v": 15350
-      },
-      {
-        "t": 1798475220000,
-        "o": 736.09,
-        "h": 736.21,
-        "l": 736.02,
-        "c": 736.1,
-        "v": 11671
-      },
-      {
-        "t": 1798475280000,
-        "o": 736.11,
-        "h": 736.36,
-        "l": 736.07,
-        "c": 736.36,
-        "v": 11815
-      },
-      {
-        "t": 1798475340000,
-        "o": 736.36,
-        "h": 736.475,
-        "l": 736.22,
-        "c": 736.23,
-        "v": 27310
-      },
-      {
-        "t": 1798475400000,
-        "o": 736.24,
-        "h": 736.34,
-        "l": 736.155,
-        "c": 736.295,
-        "v": 21607
-      },
-      {
-        "t": 1798475460000,
-        "o": 736.32,
-        "h": 736.52,
-        "l": 736.275,
-        "c": 736.52,
-        "v": 9687
-      },
-      {
-        "t": 1798475520000,
-        "o": 736.52,
-        "h": 736.74,
-        "l": 736.47,
-        "c": 736.68,
-        "v": 61262
-      },
-      {
-        "t": 1798475580000,
-        "o": 736.68,
-        "h": 736.72,
-        "l": 736.58,
-        "c": 736.67,
-        "v": 22808
-      },
-      {
-        "t": 1798475640000,
-        "o": 736.665,
-        "h": 736.75,
-        "l": 736.5705,
-        "c": 736.75,
-        "v": 16822
-      },
-      {
-        "t": 1798475700000,
-        "o": 736.74,
-        "h": 736.85,
-        "l": 736.52,
-        "c": 736.54,
-        "v": 32132
-      },
-      {
-        "t": 1798475760000,
-        "o": 736.53,
-        "h": 736.74,
-        "l": 736.47,
-        "c": 736.74,
-        "v": 12441
-      },
-      {
-        "t": 1798475820000,
-        "o": 736.74,
-        "h": 736.74,
-        "l": 736.5009,
-        "c": 736.6019,
-        "v": 19086
-      },
-      {
-        "t": 1798475880000,
-        "o": 736.6,
-        "h": 736.655,
-        "l": 736.56,
-        "c": 736.61,
-        "v": 11051
-      },
-      {
-        "t": 1798475940000,
-        "o": 736.59,
-        "h": 736.6599,
-        "l": 736.38,
-        "c": 736.39,
-        "v": 16007
-      },
-      {
-        "t": 1798476000000,
-        "o": 736.38,
-        "h": 736.561,
-        "l": 736.38,
-        "c": 736.43,
-        "v": 55942
-      },
-      {
-        "t": 1798476060000,
-        "o": 736.445,
-        "h": 736.575,
-        "l": 736.41,
-        "c": 736.49,
-        "v": 13680
-      },
-      {
-        "t": 1798476120000,
-        "o": 736.47,
-        "h": 736.63,
-        "l": 736.39,
-        "c": 736.6173,
-        "v": 33821
-      },
-      {
-        "t": 1798476180000,
-        "o": 736.61,
-        "h": 736.72,
-        "l": 736.51,
-        "c": 736.715,
-        "v": 394745
-      },
-      {
-        "t": 1798476240000,
-        "o": 736.72,
-        "h": 736.73,
-        "l": 736.53,
-        "c": 736.72,
-        "v": 17300
-      },
-      {
-        "t": 1798476300000,
-        "o": 736.72,
-        "h": 736.74,
-        "l": 736.4897,
-        "c": 736.4897,
-        "v": 14608
-      },
-      {
-        "t": 1798476360000,
-        "o": 736.51,
-        "h": 736.9,
-        "l": 736.5,
-        "c": 736.85,
-        "v": 27708
-      },
-      {
-        "t": 1798476420000,
-        "o": 736.86,
-        "h": 736.99,
-        "l": 736.85,
-        "c": 736.98,
-        "v": 60028
-      },
-      {
-        "t": 1798476480000,
-        "o": 736.98,
-        "h": 737.3,
-        "l": 736.955,
-        "c": 737.26,
-        "v": 51927
-      },
-      {
-        "t": 1798476540000,
-        "o": 737.24,
-        "h": 737.35,
-        "l": 737.155,
-        "c": 737.3,
-        "v": 53652
-      },
-      {
-        "t": 1798476600000,
-        "o": 737.31,
-        "h": 737.34,
-        "l": 737.11,
-        "c": 737.24,
-        "v": 36494
-      },
-      {
-        "t": 1798476660000,
-        "o": 737.23,
-        "h": 737.34,
-        "l": 737.1804,
-        "c": 737.33,
-        "v": 16560
-      },
-      {
-        "t": 1798476720000,
-        "o": 737.34,
-        "h": 737.38,
-        "l": 737.16,
-        "c": 737.24,
-        "v": 34400
-      },
-      {
-        "t": 1798476780000,
-        "o": 737.25,
-        "h": 737.41,
-        "l": 737.21,
-        "c": 737.4005,
-        "v": 41386
-      },
-      {
-        "t": 1798476840000,
-        "o": 737.3963,
-        "h": 737.4001,
-        "l": 737.15,
-        "c": 737.17,
-        "v": 19390
-      },
-      {
-        "t": 1798476900000,
-        "o": 737.18,
-        "h": 737.27,
-        "l": 737.1005,
-        "c": 737.27,
-        "v": 10438
-      }
-    ],
     "NVDA": [
       {
         "t": 1798468200000,
@@ -3945,7 +2751,1657 @@
         "h": 140.73,
         "l": 140.64,
         "c": 140.72,
-        "v": 79144
+        "v": 112692
+      },
+      {
+        "t": 1798476960000,
+        "o": 140.72,
+        "h": 140.76,
+        "l": 140.69,
+        "c": 140.7391,
+        "v": 78014
+      },
+      {
+        "t": 1798477020000,
+        "o": 140.73,
+        "h": 140.79,
+        "l": 140.67,
+        "c": 140.782,
+        "v": 138712
+      },
+      {
+        "t": 1798477080000,
+        "o": 140.78,
+        "h": 140.78,
+        "l": 140.675,
+        "c": 140.6997,
+        "v": 112343
+      },
+      {
+        "t": 1798477140000,
+        "o": 140.685,
+        "h": 140.76,
+        "l": 140.6801,
+        "c": 140.735,
+        "v": 77747
+      },
+      {
+        "t": 1798477200000,
+        "o": 140.74,
+        "h": 140.75,
+        "l": 140.68,
+        "c": 140.725,
+        "v": 121456
+      },
+      {
+        "t": 1798477260000,
+        "o": 140.725,
+        "h": 140.7251,
+        "l": 140.61,
+        "c": 140.62,
+        "v": 136253
+      },
+      {
+        "t": 1798477320000,
+        "o": 140.61,
+        "h": 140.62,
+        "l": 140.51,
+        "c": 140.565,
+        "v": 155387
+      },
+      {
+        "t": 1798477380000,
+        "o": 140.5685,
+        "h": 140.65,
+        "l": 140.54,
+        "c": 140.605,
+        "v": 98365
+      },
+      {
+        "t": 1798477440000,
+        "o": 140.605,
+        "h": 140.68,
+        "l": 140.5709,
+        "c": 140.5766,
+        "v": 114434
+      },
+      {
+        "t": 1798477500000,
+        "o": 140.575,
+        "h": 140.61,
+        "l": 140.46,
+        "c": 140.465,
+        "v": 186653
+      },
+      {
+        "t": 1798477560000,
+        "o": 140.4689,
+        "h": 140.58,
+        "l": 140.45,
+        "c": 140.5091,
+        "v": 184409
+      },
+      {
+        "t": 1798477620000,
+        "o": 140.505,
+        "h": 140.53,
+        "l": 140.43,
+        "c": 140.4301,
+        "v": 149352
+      },
+      {
+        "t": 1798477680000,
+        "o": 140.4389,
+        "h": 140.47,
+        "l": 140.41,
+        "c": 140.435,
+        "v": 107034
+      },
+      {
+        "t": 1798477740000,
+        "o": 140.435,
+        "h": 140.53,
+        "l": 140.35,
+        "c": 140.3688,
+        "v": 126016
+      },
+      {
+        "t": 1798477800000,
+        "o": 140.355,
+        "h": 140.36,
+        "l": 140.245,
+        "c": 140.31,
+        "v": 178038
+      },
+      {
+        "t": 1798477860000,
+        "o": 140.31,
+        "h": 140.3564,
+        "l": 140.285,
+        "c": 140.3018,
+        "v": 88899
+      },
+      {
+        "t": 1798477920000,
+        "o": 140.3,
+        "h": 140.389,
+        "l": 140.28,
+        "c": 140.389,
+        "v": 117894
+      },
+      {
+        "t": 1798477980000,
+        "o": 140.38,
+        "h": 140.415,
+        "l": 140.36,
+        "c": 140.395,
+        "v": 117102
+      },
+      {
+        "t": 1798478040000,
+        "o": 140.39,
+        "h": 140.39,
+        "l": 140.34,
+        "c": 140.345,
+        "v": 69435
+      },
+      {
+        "t": 1798478100000,
+        "o": 140.345,
+        "h": 140.41,
+        "l": 140.3327,
+        "c": 140.355,
+        "v": 94371
+      },
+      {
+        "t": 1798478160000,
+        "o": 140.355,
+        "h": 140.45,
+        "l": 140.35,
+        "c": 140.415,
+        "v": 113726
+      },
+      {
+        "t": 1798478220000,
+        "o": 140.415,
+        "h": 140.42,
+        "l": 140.35,
+        "c": 140.375,
+        "v": 100146
+      },
+      {
+        "t": 1798478280000,
+        "o": 140.375,
+        "h": 140.42,
+        "l": 140.355,
+        "c": 140.405,
+        "v": 72759
+      },
+      {
+        "t": 1798478340000,
+        "o": 140.405,
+        "h": 140.425,
+        "l": 140.31,
+        "c": 140.325,
+        "v": 123955
+      },
+      {
+        "t": 1798478400000,
+        "o": 140.3201,
+        "h": 140.36,
+        "l": 140.25,
+        "c": 140.31,
+        "v": 114466
+      },
+      {
+        "t": 1798478460000,
+        "o": 140.305,
+        "h": 140.31,
+        "l": 140.26,
+        "c": 140.305,
+        "v": 93491
+      },
+      {
+        "t": 1798478520000,
+        "o": 140.305,
+        "h": 140.33,
+        "l": 140.2931,
+        "c": 140.305,
+        "v": 81206
+      },
+      {
+        "t": 1798478580000,
+        "o": 140.31,
+        "h": 140.36,
+        "l": 140.305,
+        "c": 140.359,
+        "v": 56849
+      },
+      {
+        "t": 1798478640000,
+        "o": 140.355,
+        "h": 140.37,
+        "l": 140.32,
+        "c": 140.33,
+        "v": 79834
+      },
+      {
+        "t": 1798478700000,
+        "o": 140.325,
+        "h": 140.33,
+        "l": 140.3,
+        "c": 140.31,
+        "v": 25379
+      }
+    ],
+    "SPY": [
+      {
+        "t": 1798468200000,
+        "o": 736.53,
+        "h": 737.1599,
+        "l": 736.29,
+        "c": 736.76,
+        "v": 191120
+      },
+      {
+        "t": 1798468260000,
+        "o": 736.76,
+        "h": 737.31,
+        "l": 736.5,
+        "c": 737.31,
+        "v": 73881
+      },
+      {
+        "t": 1798468320000,
+        "o": 737.26,
+        "h": 737.34,
+        "l": 736.32,
+        "c": 736.44,
+        "v": 88988
+      },
+      {
+        "t": 1798468380000,
+        "o": 736.41,
+        "h": 736.7225,
+        "l": 736.09,
+        "c": 736.28,
+        "v": 57741
+      },
+      {
+        "t": 1798468440000,
+        "o": 736.33,
+        "h": 736.71,
+        "l": 736.18,
+        "c": 736.71,
+        "v": 40742
+      },
+      {
+        "t": 1798468500000,
+        "o": 736.7,
+        "h": 736.7,
+        "l": 735.89,
+        "c": 735.89,
+        "v": 52010
+      },
+      {
+        "t": 1798468560000,
+        "o": 735.89,
+        "h": 736.055,
+        "l": 735.51,
+        "c": 735.54,
+        "v": 48793
+      },
+      {
+        "t": 1798468620000,
+        "o": 735.54,
+        "h": 735.983,
+        "l": 735.495,
+        "c": 735.98,
+        "v": 37314
+      },
+      {
+        "t": 1798468680000,
+        "o": 735.96,
+        "h": 736.0,
+        "l": 735.3803,
+        "c": 735.39,
+        "v": 35595
+      },
+      {
+        "t": 1798468740000,
+        "o": 735.4,
+        "h": 735.72,
+        "l": 735.36,
+        "c": 735.37,
+        "v": 43452
+      },
+      {
+        "t": 1798468800000,
+        "o": 735.44,
+        "h": 735.58,
+        "l": 735.22,
+        "c": 735.36,
+        "v": 49646
+      },
+      {
+        "t": 1798468860000,
+        "o": 735.33,
+        "h": 735.34,
+        "l": 735.11,
+        "c": 735.3,
+        "v": 47671
+      },
+      {
+        "t": 1798468920000,
+        "o": 735.295,
+        "h": 735.44,
+        "l": 735.17,
+        "c": 735.3158,
+        "v": 27948
+      },
+      {
+        "t": 1798468980000,
+        "o": 735.26,
+        "h": 735.34,
+        "l": 734.78,
+        "c": 734.79,
+        "v": 58984
+      },
+      {
+        "t": 1798469040000,
+        "o": 734.8,
+        "h": 735.23,
+        "l": 734.78,
+        "c": 734.92,
+        "v": 42423
+      },
+      {
+        "t": 1798469100000,
+        "o": 734.91,
+        "h": 735.45,
+        "l": 734.78,
+        "c": 735.355,
+        "v": 103557
+      },
+      {
+        "t": 1798469160000,
+        "o": 735.3725,
+        "h": 735.6,
+        "l": 735.29,
+        "c": 735.3101,
+        "v": 35961
+      },
+      {
+        "t": 1798469220000,
+        "o": 735.335,
+        "h": 735.7,
+        "l": 735.2405,
+        "c": 735.69,
+        "v": 47138
+      },
+      {
+        "t": 1798469280000,
+        "o": 735.69,
+        "h": 735.74,
+        "l": 735.4126,
+        "c": 735.7,
+        "v": 38317
+      },
+      {
+        "t": 1798469340000,
+        "o": 735.71,
+        "h": 735.8205,
+        "l": 735.54,
+        "c": 735.69,
+        "v": 35040
+      },
+      {
+        "t": 1798469400000,
+        "o": 735.64,
+        "h": 735.85,
+        "l": 735.35,
+        "c": 735.6,
+        "v": 34994
+      },
+      {
+        "t": 1798469460000,
+        "o": 735.59,
+        "h": 735.6975,
+        "l": 735.44,
+        "c": 735.69,
+        "v": 36927
+      },
+      {
+        "t": 1798469520000,
+        "o": 735.65,
+        "h": 735.83,
+        "l": 735.54,
+        "c": 735.64,
+        "v": 33445
+      },
+      {
+        "t": 1798469580000,
+        "o": 735.65,
+        "h": 736.12,
+        "l": 735.56,
+        "c": 736.08,
+        "v": 47629
+      },
+      {
+        "t": 1798469640000,
+        "o": 736.09,
+        "h": 736.2098,
+        "l": 735.98,
+        "c": 736.15,
+        "v": 32312
+      },
+      {
+        "t": 1798469700000,
+        "o": 736.1,
+        "h": 736.165,
+        "l": 735.88,
+        "c": 735.9001,
+        "v": 24585
+      },
+      {
+        "t": 1798469760000,
+        "o": 735.9001,
+        "h": 735.96,
+        "l": 735.71,
+        "c": 735.95,
+        "v": 33605
+      },
+      {
+        "t": 1798469820000,
+        "o": 735.95,
+        "h": 736.0,
+        "l": 735.78,
+        "c": 735.86,
+        "v": 21197
+      },
+      {
+        "t": 1798469880000,
+        "o": 735.84,
+        "h": 736.04,
+        "l": 735.78,
+        "c": 735.96,
+        "v": 18362
+      },
+      {
+        "t": 1798469940000,
+        "o": 735.96,
+        "h": 736.05,
+        "l": 735.84,
+        "c": 735.84,
+        "v": 14920
+      },
+      {
+        "t": 1798470000000,
+        "o": 735.82,
+        "h": 736.04,
+        "l": 735.468,
+        "c": 735.468,
+        "v": 42585
+      },
+      {
+        "t": 1798470060000,
+        "o": 735.5,
+        "h": 735.691,
+        "l": 735.5,
+        "c": 735.58,
+        "v": 17923
+      },
+      {
+        "t": 1798470120000,
+        "o": 735.62,
+        "h": 735.84,
+        "l": 735.6,
+        "c": 735.82,
+        "v": 28126
+      },
+      {
+        "t": 1798470180000,
+        "o": 735.8,
+        "h": 735.8897,
+        "l": 735.61,
+        "c": 735.652,
+        "v": 27187
+      },
+      {
+        "t": 1798470240000,
+        "o": 735.68,
+        "h": 736.05,
+        "l": 735.66,
+        "c": 736.01,
+        "v": 32090
+      },
+      {
+        "t": 1798470300000,
+        "o": 736.03,
+        "h": 736.07,
+        "l": 735.8401,
+        "c": 735.89,
+        "v": 27322
+      },
+      {
+        "t": 1798470360000,
+        "o": 735.92,
+        "h": 736.07,
+        "l": 735.7701,
+        "c": 736.04,
+        "v": 6810
+      },
+      {
+        "t": 1798470420000,
+        "o": 736.05,
+        "h": 736.18,
+        "l": 735.921,
+        "c": 736.08,
+        "v": 21371
+      },
+      {
+        "t": 1798470480000,
+        "o": 736.06,
+        "h": 736.075,
+        "l": 735.96,
+        "c": 736.0,
+        "v": 15024
+      },
+      {
+        "t": 1798470540000,
+        "o": 735.98,
+        "h": 736.31,
+        "l": 735.97,
+        "c": 736.19,
+        "v": 25551
+      },
+      {
+        "t": 1798470600000,
+        "o": 736.21,
+        "h": 736.75,
+        "l": 736.21,
+        "c": 736.695,
+        "v": 56386
+      },
+      {
+        "t": 1798470660000,
+        "o": 736.6925,
+        "h": 737.155,
+        "l": 736.6925,
+        "c": 737.155,
+        "v": 40431
+      },
+      {
+        "t": 1798470720000,
+        "o": 737.15,
+        "h": 737.428,
+        "l": 737.04,
+        "c": 737.17,
+        "v": 98655
+      },
+      {
+        "t": 1798470780000,
+        "o": 737.21,
+        "h": 737.5,
+        "l": 737.14,
+        "c": 737.335,
+        "v": 58660
+      },
+      {
+        "t": 1798470840000,
+        "o": 737.27,
+        "h": 737.57,
+        "l": 737.25,
+        "c": 737.53,
+        "v": 49131
+      },
+      {
+        "t": 1798470900000,
+        "o": 737.495,
+        "h": 737.69,
+        "l": 737.35,
+        "c": 737.66,
+        "v": 53070
+      },
+      {
+        "t": 1798470960000,
+        "o": 737.64,
+        "h": 737.64,
+        "l": 737.26,
+        "c": 737.26,
+        "v": 21158
+      },
+      {
+        "t": 1798471020000,
+        "o": 737.26,
+        "h": 737.44,
+        "l": 737.19,
+        "c": 737.19,
+        "v": 32403
+      },
+      {
+        "t": 1798471080000,
+        "o": 737.2199,
+        "h": 737.5,
+        "l": 737.1918,
+        "c": 737.24,
+        "v": 17727
+      },
+      {
+        "t": 1798471140000,
+        "o": 737.28,
+        "h": 737.33,
+        "l": 737.09,
+        "c": 737.33,
+        "v": 24634
+      },
+      {
+        "t": 1798471200000,
+        "o": 737.3,
+        "h": 737.46,
+        "l": 737.22,
+        "c": 737.46,
+        "v": 23086
+      },
+      {
+        "t": 1798471260000,
+        "o": 737.45,
+        "h": 737.45,
+        "l": 737.165,
+        "c": 737.165,
+        "v": 19715
+      },
+      {
+        "t": 1798471320000,
+        "o": 737.17,
+        "h": 737.26,
+        "l": 737.0,
+        "c": 737.0701,
+        "v": 36029
+      },
+      {
+        "t": 1798471380000,
+        "o": 737.07,
+        "h": 737.19,
+        "l": 736.8695,
+        "c": 736.8695,
+        "v": 29752
+      },
+      {
+        "t": 1798471440000,
+        "o": 736.88,
+        "h": 736.9,
+        "l": 736.68,
+        "c": 736.82,
+        "v": 30044
+      },
+      {
+        "t": 1798471500000,
+        "o": 736.815,
+        "h": 737.19,
+        "l": 736.71,
+        "c": 737.13,
+        "v": 15641
+      },
+      {
+        "t": 1798471560000,
+        "o": 737.14,
+        "h": 737.14,
+        "l": 736.79,
+        "c": 736.79,
+        "v": 10382
+      },
+      {
+        "t": 1798471620000,
+        "o": 736.7951,
+        "h": 737.2,
+        "l": 736.79,
+        "c": 737.135,
+        "v": 19020
+      },
+      {
+        "t": 1798471680000,
+        "o": 737.15,
+        "h": 737.24,
+        "l": 737.02,
+        "c": 737.11,
+        "v": 15875
+      },
+      {
+        "t": 1798471740000,
+        "o": 737.12,
+        "h": 737.36,
+        "l": 737.11,
+        "c": 737.32,
+        "v": 25276
+      },
+      {
+        "t": 1798471800000,
+        "o": 737.305,
+        "h": 737.4,
+        "l": 737.2,
+        "c": 737.3717,
+        "v": 27448
+      },
+      {
+        "t": 1798471860000,
+        "o": 737.4,
+        "h": 737.4,
+        "l": 737.165,
+        "c": 737.23,
+        "v": 22890
+      },
+      {
+        "t": 1798471920000,
+        "o": 737.235,
+        "h": 737.255,
+        "l": 736.94,
+        "c": 736.94,
+        "v": 10906
+      },
+      {
+        "t": 1798471980000,
+        "o": 736.97,
+        "h": 737.2,
+        "l": 736.97,
+        "c": 737.16,
+        "v": 12090
+      },
+      {
+        "t": 1798472040000,
+        "o": 737.1701,
+        "h": 737.21,
+        "l": 737.11,
+        "c": 737.14,
+        "v": 15377
+      },
+      {
+        "t": 1798472100000,
+        "o": 737.13,
+        "h": 737.18,
+        "l": 736.89,
+        "c": 736.89,
+        "v": 15079
+      },
+      {
+        "t": 1798472160000,
+        "o": 736.9068,
+        "h": 737.05,
+        "l": 736.85,
+        "c": 736.93,
+        "v": 19649
+      },
+      {
+        "t": 1798472220000,
+        "o": 736.94,
+        "h": 737.07,
+        "l": 736.87,
+        "c": 737.03,
+        "v": 22037
+      },
+      {
+        "t": 1798472280000,
+        "o": 737.0301,
+        "h": 737.07,
+        "l": 736.98,
+        "c": 737.027966,
+        "v": 9776
+      },
+      {
+        "t": 1798472340000,
+        "o": 737.015,
+        "h": 737.05,
+        "l": 736.7,
+        "c": 736.85,
+        "v": 36154
+      },
+      {
+        "t": 1798472400000,
+        "o": 736.83,
+        "h": 736.91,
+        "l": 736.739,
+        "c": 736.82,
+        "v": 16194
+      },
+      {
+        "t": 1798472460000,
+        "o": 736.7998,
+        "h": 736.84,
+        "l": 736.56,
+        "c": 736.5899,
+        "v": 22788
+      },
+      {
+        "t": 1798472520000,
+        "o": 736.5799,
+        "h": 736.6608,
+        "l": 736.54,
+        "c": 736.555,
+        "v": 30647
+      },
+      {
+        "t": 1798472580000,
+        "o": 736.56,
+        "h": 736.6499,
+        "l": 736.5308,
+        "c": 736.57,
+        "v": 26871
+      },
+      {
+        "t": 1798472640000,
+        "o": 736.5611,
+        "h": 736.58,
+        "l": 736.164,
+        "c": 736.185,
+        "v": 36458
+      },
+      {
+        "t": 1798472700000,
+        "o": 736.18,
+        "h": 736.365,
+        "l": 736.0776,
+        "c": 736.269,
+        "v": 53662
+      },
+      {
+        "t": 1798472760000,
+        "o": 736.26,
+        "h": 736.319,
+        "l": 735.955,
+        "c": 735.955,
+        "v": 31020
+      },
+      {
+        "t": 1798472820000,
+        "o": 735.92,
+        "h": 736.09,
+        "l": 735.8901,
+        "c": 735.8978,
+        "v": 37475
+      },
+      {
+        "t": 1798472880000,
+        "o": 735.9201,
+        "h": 736.1538,
+        "l": 735.89,
+        "c": 736.12,
+        "v": 30793
+      },
+      {
+        "t": 1798472940000,
+        "o": 736.12,
+        "h": 736.64,
+        "l": 736.12,
+        "c": 736.6,
+        "v": 48137
+      },
+      {
+        "t": 1798473000000,
+        "o": 736.59,
+        "h": 736.6,
+        "l": 736.18,
+        "c": 736.2,
+        "v": 29268
+      },
+      {
+        "t": 1798473060000,
+        "o": 736.205,
+        "h": 736.34,
+        "l": 736.18,
+        "c": 736.21,
+        "v": 14520
+      },
+      {
+        "t": 1798473120000,
+        "o": 736.2399,
+        "h": 736.28,
+        "l": 736.16,
+        "c": 736.19,
+        "v": 8872
+      },
+      {
+        "t": 1798473180000,
+        "o": 736.23,
+        "h": 736.3648,
+        "l": 736.17,
+        "c": 736.335,
+        "v": 20186
+      },
+      {
+        "t": 1798473240000,
+        "o": 736.32,
+        "h": 736.4599,
+        "l": 736.32,
+        "c": 736.37,
+        "v": 19105
+      },
+      {
+        "t": 1798473300000,
+        "o": 736.31,
+        "h": 736.31,
+        "l": 736.17,
+        "c": 736.1722,
+        "v": 8517
+      },
+      {
+        "t": 1798473360000,
+        "o": 736.1752,
+        "h": 736.2095,
+        "l": 735.9301,
+        "c": 736.0,
+        "v": 15595
+      },
+      {
+        "t": 1798473420000,
+        "o": 736.0,
+        "h": 736.11,
+        "l": 735.9601,
+        "c": 735.97,
+        "v": 12204
+      },
+      {
+        "t": 1798473480000,
+        "o": 735.99,
+        "h": 736.12,
+        "l": 735.98,
+        "c": 736.0,
+        "v": 12141
+      },
+      {
+        "t": 1798473540000,
+        "o": 736.0008,
+        "h": 736.1,
+        "l": 735.84,
+        "c": 736.1,
+        "v": 10669
+      },
+      {
+        "t": 1798473600000,
+        "o": 736.1,
+        "h": 736.14,
+        "l": 735.86,
+        "c": 736.0301,
+        "v": 23440
+      },
+      {
+        "t": 1798473660000,
+        "o": 736.0,
+        "h": 736.2,
+        "l": 735.96,
+        "c": 736.02,
+        "v": 25428
+      },
+      {
+        "t": 1798473720000,
+        "o": 736.092,
+        "h": 736.092,
+        "l": 735.9,
+        "c": 735.98,
+        "v": 14790
+      },
+      {
+        "t": 1798473780000,
+        "o": 735.97,
+        "h": 735.97,
+        "l": 735.72,
+        "c": 735.7351,
+        "v": 15263
+      },
+      {
+        "t": 1798473840000,
+        "o": 735.75,
+        "h": 735.905,
+        "l": 735.72,
+        "c": 735.85,
+        "v": 30346
+      },
+      {
+        "t": 1798473900000,
+        "o": 735.85,
+        "h": 735.86,
+        "l": 735.7415,
+        "c": 735.8192,
+        "v": 11556
+      },
+      {
+        "t": 1798473960000,
+        "o": 735.81,
+        "h": 735.83,
+        "l": 735.67,
+        "c": 735.79,
+        "v": 11457
+      },
+      {
+        "t": 1798474020000,
+        "o": 735.8,
+        "h": 735.85,
+        "l": 735.6118,
+        "c": 735.7,
+        "v": 14460
+      },
+      {
+        "t": 1798474080000,
+        "o": 735.71,
+        "h": 735.74,
+        "l": 735.58,
+        "c": 735.73,
+        "v": 12139
+      },
+      {
+        "t": 1798474140000,
+        "o": 735.76,
+        "h": 735.935,
+        "l": 735.72,
+        "c": 735.75,
+        "v": 21907
+      },
+      {
+        "t": 1798474200000,
+        "o": 735.75,
+        "h": 736.15,
+        "l": 735.74,
+        "c": 736.09,
+        "v": 21510
+      },
+      {
+        "t": 1798474260000,
+        "o": 736.08,
+        "h": 736.09,
+        "l": 735.93,
+        "c": 735.93,
+        "v": 13990
+      },
+      {
+        "t": 1798474320000,
+        "o": 735.95,
+        "h": 736.25,
+        "l": 735.93,
+        "c": 736.2,
+        "v": 27253
+      },
+      {
+        "t": 1798474380000,
+        "o": 736.21,
+        "h": 736.295,
+        "l": 736.09,
+        "c": 736.13,
+        "v": 32158
+      },
+      {
+        "t": 1798474440000,
+        "o": 736.11,
+        "h": 736.22,
+        "l": 736.05,
+        "c": 736.22,
+        "v": 12136
+      },
+      {
+        "t": 1798474500000,
+        "o": 736.23,
+        "h": 736.28,
+        "l": 736.12,
+        "c": 736.155,
+        "v": 22975
+      },
+      {
+        "t": 1798474560000,
+        "o": 736.155,
+        "h": 736.31,
+        "l": 736.12,
+        "c": 736.3,
+        "v": 22747
+      },
+      {
+        "t": 1798474620000,
+        "o": 736.3,
+        "h": 736.33,
+        "l": 736.1306,
+        "c": 736.1306,
+        "v": 16585
+      },
+      {
+        "t": 1798474680000,
+        "o": 736.17,
+        "h": 736.365,
+        "l": 736.17,
+        "c": 736.35,
+        "v": 11106
+      },
+      {
+        "t": 1798474740000,
+        "o": 736.32,
+        "h": 736.44,
+        "l": 736.31,
+        "c": 736.31,
+        "v": 17249
+      },
+      {
+        "t": 1798474800000,
+        "o": 736.31,
+        "h": 736.36,
+        "l": 736.2,
+        "c": 736.27,
+        "v": 22884
+      },
+      {
+        "t": 1798474860000,
+        "o": 736.25,
+        "h": 736.35,
+        "l": 736.21,
+        "c": 736.29,
+        "v": 6682
+      },
+      {
+        "t": 1798474920000,
+        "o": 736.23,
+        "h": 736.31,
+        "l": 736.2,
+        "c": 736.28,
+        "v": 67948
+      },
+      {
+        "t": 1798474980000,
+        "o": 736.27,
+        "h": 736.28,
+        "l": 736.05,
+        "c": 736.11,
+        "v": 58859
+      },
+      {
+        "t": 1798475040000,
+        "o": 736.13,
+        "h": 736.29,
+        "l": 736.11,
+        "c": 736.18,
+        "v": 17671
+      },
+      {
+        "t": 1798475100000,
+        "o": 736.18,
+        "h": 736.2598,
+        "l": 735.96,
+        "c": 736.01,
+        "v": 19992
+      },
+      {
+        "t": 1798475160000,
+        "o": 736.01,
+        "h": 736.13,
+        "l": 735.98,
+        "c": 736.09,
+        "v": 15350
+      },
+      {
+        "t": 1798475220000,
+        "o": 736.09,
+        "h": 736.21,
+        "l": 736.02,
+        "c": 736.1,
+        "v": 11671
+      },
+      {
+        "t": 1798475280000,
+        "o": 736.11,
+        "h": 736.36,
+        "l": 736.07,
+        "c": 736.36,
+        "v": 11815
+      },
+      {
+        "t": 1798475340000,
+        "o": 736.36,
+        "h": 736.475,
+        "l": 736.22,
+        "c": 736.23,
+        "v": 27310
+      },
+      {
+        "t": 1798475400000,
+        "o": 736.24,
+        "h": 736.34,
+        "l": 736.155,
+        "c": 736.295,
+        "v": 21607
+      },
+      {
+        "t": 1798475460000,
+        "o": 736.32,
+        "h": 736.52,
+        "l": 736.275,
+        "c": 736.52,
+        "v": 9687
+      },
+      {
+        "t": 1798475520000,
+        "o": 736.52,
+        "h": 736.74,
+        "l": 736.47,
+        "c": 736.68,
+        "v": 61262
+      },
+      {
+        "t": 1798475580000,
+        "o": 736.68,
+        "h": 736.72,
+        "l": 736.58,
+        "c": 736.67,
+        "v": 22808
+      },
+      {
+        "t": 1798475640000,
+        "o": 736.665,
+        "h": 736.75,
+        "l": 736.5705,
+        "c": 736.75,
+        "v": 16822
+      },
+      {
+        "t": 1798475700000,
+        "o": 736.74,
+        "h": 736.85,
+        "l": 736.52,
+        "c": 736.54,
+        "v": 32132
+      },
+      {
+        "t": 1798475760000,
+        "o": 736.53,
+        "h": 736.74,
+        "l": 736.47,
+        "c": 736.74,
+        "v": 12441
+      },
+      {
+        "t": 1798475820000,
+        "o": 736.74,
+        "h": 736.74,
+        "l": 736.5009,
+        "c": 736.6019,
+        "v": 19086
+      },
+      {
+        "t": 1798475880000,
+        "o": 736.6,
+        "h": 736.655,
+        "l": 736.56,
+        "c": 736.61,
+        "v": 11051
+      },
+      {
+        "t": 1798475940000,
+        "o": 736.59,
+        "h": 736.6599,
+        "l": 736.38,
+        "c": 736.39,
+        "v": 16007
+      },
+      {
+        "t": 1798476000000,
+        "o": 736.38,
+        "h": 736.561,
+        "l": 736.38,
+        "c": 736.43,
+        "v": 55942
+      },
+      {
+        "t": 1798476060000,
+        "o": 736.445,
+        "h": 736.575,
+        "l": 736.41,
+        "c": 736.49,
+        "v": 13680
+      },
+      {
+        "t": 1798476120000,
+        "o": 736.47,
+        "h": 736.63,
+        "l": 736.39,
+        "c": 736.6173,
+        "v": 33821
+      },
+      {
+        "t": 1798476180000,
+        "o": 736.61,
+        "h": 736.72,
+        "l": 736.51,
+        "c": 736.715,
+        "v": 394745
+      },
+      {
+        "t": 1798476240000,
+        "o": 736.72,
+        "h": 736.73,
+        "l": 736.53,
+        "c": 736.72,
+        "v": 17300
+      },
+      {
+        "t": 1798476300000,
+        "o": 736.72,
+        "h": 736.74,
+        "l": 736.4897,
+        "c": 736.4897,
+        "v": 14608
+      },
+      {
+        "t": 1798476360000,
+        "o": 736.51,
+        "h": 736.9,
+        "l": 736.5,
+        "c": 736.85,
+        "v": 27708
+      },
+      {
+        "t": 1798476420000,
+        "o": 736.86,
+        "h": 736.99,
+        "l": 736.85,
+        "c": 736.98,
+        "v": 60028
+      },
+      {
+        "t": 1798476480000,
+        "o": 736.98,
+        "h": 737.3,
+        "l": 736.955,
+        "c": 737.26,
+        "v": 51927
+      },
+      {
+        "t": 1798476540000,
+        "o": 737.24,
+        "h": 737.35,
+        "l": 737.155,
+        "c": 737.3,
+        "v": 53652
+      },
+      {
+        "t": 1798476600000,
+        "o": 737.31,
+        "h": 737.34,
+        "l": 737.11,
+        "c": 737.24,
+        "v": 36494
+      },
+      {
+        "t": 1798476660000,
+        "o": 737.23,
+        "h": 737.34,
+        "l": 737.1804,
+        "c": 737.33,
+        "v": 16560
+      },
+      {
+        "t": 1798476720000,
+        "o": 737.34,
+        "h": 737.38,
+        "l": 737.16,
+        "c": 737.24,
+        "v": 34400
+      },
+      {
+        "t": 1798476780000,
+        "o": 737.25,
+        "h": 737.41,
+        "l": 737.21,
+        "c": 737.4005,
+        "v": 41386
+      },
+      {
+        "t": 1798476840000,
+        "o": 737.3963,
+        "h": 737.4001,
+        "l": 737.15,
+        "c": 737.17,
+        "v": 19390
+      },
+      {
+        "t": 1798476900000,
+        "o": 737.18,
+        "h": 737.2896,
+        "l": 737.1005,
+        "c": 737.25,
+        "v": 18927
+      },
+      {
+        "t": 1798476960000,
+        "o": 737.26,
+        "h": 737.33,
+        "l": 737.23,
+        "c": 737.29,
+        "v": 32695
+      },
+      {
+        "t": 1798477020000,
+        "o": 737.3,
+        "h": 737.47,
+        "l": 737.26,
+        "c": 737.435,
+        "v": 29545
+      },
+      {
+        "t": 1798477080000,
+        "o": 737.4201,
+        "h": 737.49,
+        "l": 737.35,
+        "c": 737.47,
+        "v": 12665
+      },
+      {
+        "t": 1798477140000,
+        "o": 737.46,
+        "h": 737.64,
+        "l": 737.4,
+        "c": 737.6314,
+        "v": 40058
+      },
+      {
+        "t": 1798477200000,
+        "o": 737.635,
+        "h": 737.64,
+        "l": 737.42,
+        "c": 737.52,
+        "v": 48082
+      },
+      {
+        "t": 1798477260000,
+        "o": 737.53,
+        "h": 737.53,
+        "l": 737.21,
+        "c": 737.285,
+        "v": 40915
+      },
+      {
+        "t": 1798477320000,
+        "o": 737.26,
+        "h": 737.3,
+        "l": 737.14,
+        "c": 737.3,
+        "v": 16303
+      },
+      {
+        "t": 1798477380000,
+        "o": 737.2951,
+        "h": 737.375,
+        "l": 737.22,
+        "c": 737.3686,
+        "v": 16024
+      },
+      {
+        "t": 1798477440000,
+        "o": 737.36,
+        "h": 737.36,
+        "l": 737.28,
+        "c": 737.28,
+        "v": 7058
+      },
+      {
+        "t": 1798477500000,
+        "o": 737.29,
+        "h": 737.37,
+        "l": 737.16,
+        "c": 737.1899,
+        "v": 15506
+      },
+      {
+        "t": 1798477560000,
+        "o": 737.19,
+        "h": 737.37,
+        "l": 737.18,
+        "c": 737.29,
+        "v": 16377
+      },
+      {
+        "t": 1798477620000,
+        "o": 737.29,
+        "h": 737.32,
+        "l": 737.27,
+        "c": 737.27,
+        "v": 14149
+      },
+      {
+        "t": 1798477680000,
+        "o": 737.28,
+        "h": 737.31,
+        "l": 737.15,
+        "c": 737.215,
+        "v": 17568
+      },
+      {
+        "t": 1798477740000,
+        "o": 737.23,
+        "h": 737.31,
+        "l": 737.11,
+        "c": 737.12,
+        "v": 11580
+      },
+      {
+        "t": 1798477800000,
+        "o": 737.1,
+        "h": 737.22,
+        "l": 737.04,
+        "c": 737.22,
+        "v": 25242
+      },
+      {
+        "t": 1798477860000,
+        "o": 737.24,
+        "h": 737.27,
+        "l": 737.16,
+        "c": 737.18,
+        "v": 13703
+      },
+      {
+        "t": 1798477920000,
+        "o": 737.18,
+        "h": 737.42,
+        "l": 737.1674,
+        "c": 737.42,
+        "v": 20445
+      },
+      {
+        "t": 1798477980000,
+        "o": 737.43,
+        "h": 737.51,
+        "l": 737.3543,
+        "c": 737.51,
+        "v": 43378
+      },
+      {
+        "t": 1798478040000,
+        "o": 737.49,
+        "h": 737.49,
+        "l": 737.38,
+        "c": 737.38,
+        "v": 10879
+      },
+      {
+        "t": 1798478100000,
+        "o": 737.39,
+        "h": 737.555,
+        "l": 737.385,
+        "c": 737.52,
+        "v": 15288
+      },
+      {
+        "t": 1798478160000,
+        "o": 737.52,
+        "h": 737.58,
+        "l": 737.47,
+        "c": 737.54,
+        "v": 23007
+      },
+      {
+        "t": 1798478220000,
+        "o": 737.51,
+        "h": 737.52,
+        "l": 737.44,
+        "c": 737.45,
+        "v": 11336
+      },
+      {
+        "t": 1798478280000,
+        "o": 737.43,
+        "h": 737.5,
+        "l": 737.41,
+        "c": 737.49,
+        "v": 10556
+      },
+      {
+        "t": 1798478340000,
+        "o": 737.5005,
+        "h": 737.52,
+        "l": 737.43,
+        "c": 737.51,
+        "v": 6555
+      },
+      {
+        "t": 1798478400000,
+        "o": 737.51,
+        "h": 737.545,
+        "l": 737.44,
+        "c": 737.5,
+        "v": 11736
+      },
+      {
+        "t": 1798478460000,
+        "o": 737.48,
+        "h": 737.57,
+        "l": 737.47,
+        "c": 737.515,
+        "v": 9760
+      },
+      {
+        "t": 1798478520000,
+        "o": 737.52,
+        "h": 737.66,
+        "l": 737.5,
+        "c": 737.57,
+        "v": 15128
+      },
+      {
+        "t": 1798478580000,
+        "o": 737.575,
+        "h": 737.64,
+        "l": 737.54,
+        "c": 737.55,
+        "v": 9574
+      },
+      {
+        "t": 1798478640000,
+        "o": 737.5601,
+        "h": 737.61,
+        "l": 737.555,
+        "c": 737.6,
+        "v": 18820
+      },
+      {
+        "t": 1798478700000,
+        "o": 737.59,
+        "h": 737.59,
+        "l": 737.48,
+        "c": 737.48,
+        "v": 5300
       }
     ]
   },
@@ -5334,6 +5790,10 @@
       {
         "t": "2026-12-28T16:50:16.542629+00:00",
         "v": 2389.0
+      },
+      {
+        "t": "2026-12-28T17:24:51.085385+00:00",
+        "v": 2269.0
       }
     ],
     "match_orbsp": [
@@ -5416,6 +5876,10 @@
       {
         "t": "2026-12-28T15:54:24.582194+00:00",
         "v": 2397.0
+      },
+      {
+        "t": "2026-12-28T17:35:46.461075+00:00",
+        "v": 2277.0
       }
     ],
     "match_filt": [
@@ -6928,18 +7392,18 @@
   "performance": {
     "since": "2026-11-10",
     "starting_capital": 35000.0,
-    "net_liquidation": 30754.5,
-    "net_pnl": -4245.5,
-    "total_return_pct": -12.13,
+    "net_liquidation": 30514.5,
+    "net_pnl": -4485.5,
+    "total_return_pct": -12.816,
     "max_drawdown_pct": -35.308,
     "active_days": 30,
-    "win_days_pct": 33.3,
-    "sharpe_ann": -0.78,
+    "win_days_pct": 30.0,
+    "sharpe_ann": -0.86,
     "vol_ann_pct": 90.0,
     "best_day": 8212.0,
     "worst_day": -2849.5,
-    "avg_daily_pnl": -141.52,
-    "return_over_maxdd": -0.34,
+    "avg_daily_pnl": -149.52,
+    "return_over_maxdd": -0.36,
     "monthly": [
       {
         "month": "2026-11",
@@ -6948,12 +7412,12 @@
       },
       {
         "month": "2026-12",
-        "pnl": -7255.5,
-        "pct": -19.09
+        "pnl": -7495.5,
+        "pct": -19.72
       }
     ],
-    "trades_total": 661,
-    "win_rate_pct": 33.7
+    "trades_total": 663,
+    "win_rate_pct": 33.6
   },
   "daily": [
     {
@@ -7161,13 +7625,47 @@
     },
     {
       "date": "2026-12-28",
-      "pnl": 10.0,
-      "equity": 30754.5,
-      "trades": 3,
+      "pnl": -230.0,
+      "equity": 30514.5,
+      "trades": 5,
       "wins": 1
     }
   ],
   "trades": [
+    {
+      "strategy": "match_orbsp",
+      "underlying": "NVDA",
+      "kind": "call",
+      "strike": 141.0,
+      "strikes": null,
+      "exp": "2026-12-28",
+      "open_ts": "2026-12-28T16:49:53.513722+00:00",
+      "close_ts": "2026-12-28T17:35:46.461075+00:00",
+      "cost": 228.0,
+      "contracts": 12,
+      "entry": 0.19,
+      "exit": 0.09,
+      "pnl": -120.0,
+      "pnl_pct": -0.526,
+      "reason": "SL -53%"
+    },
+    {
+      "strategy": "match_orb",
+      "underlying": "NVDA",
+      "kind": "call",
+      "strike": 142.0,
+      "strikes": null,
+      "exp": "2026-12-28",
+      "open_ts": "2026-12-28T16:54:04.873189+00:00",
+      "close_ts": "2026-12-28T17:24:51.085385+00:00",
+      "cost": 225.0,
+      "contracts": 15,
+      "entry": 0.15,
+      "exit": 0.07,
+      "pnl": -120.0,
+      "pnl_pct": -0.533,
+      "reason": "SL -53%"
+    },
     {
       "strategy": "match_orb",
       "underlying": "NVDA",
@@ -12233,40 +12731,6 @@
       "pnl": -159.0,
       "pnl_pct": -0.981,
       "reason": "EOD close at bid"
-    },
-    {
-      "strategy": "match_far",
-      "underlying": "NVDA",
-      "kind": "put",
-      "strike": 147.0,
-      "strikes": null,
-      "exp": "2026-12-02",
-      "open_ts": "2026-12-02T16:24:05.635622+00:00",
-      "close_ts": "2026-12-02T17:47:28.027487+00:00",
-      "cost": 260.0,
-      "contracts": 20,
-      "entry": 0.13,
-      "exit": 0.03,
-      "pnl": -200.0,
-      "pnl_pct": -0.769,
-      "reason": "SL -77%"
-    },
-    {
-      "strategy": "match_filt",
-      "underlying": "NVDA",
-      "kind": "put",
-      "strike": 149.0,
-      "strikes": null,
-      "exp": "2026-12-02",
-      "open_ts": "2026-12-02T16:13:45.058097+00:00",
-      "close_ts": "2026-12-02T16:32:32.629246+00:00",
-      "cost": 195.0,
-      "contracts": 5,
-      "entry": 0.39,
-      "exit": 0.19,
-      "pnl": -100.0,
-      "pnl_pct": -0.513,
-      "reason": "SL -51%"
     }
   ],
   "legacy": {
